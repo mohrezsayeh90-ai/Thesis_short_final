@@ -1,0 +1,406 @@
+group,case,component,error_bin,count
+inlet_fields,beta,u,0–1,714
+inlet_fields,beta,u,1–3,175
+inlet_fields,beta,u,3–5,36
+inlet_fields,beta,u,5–10,16
+inlet_fields,beta,u,10–20,11
+inlet_fields,beta,u,20–50,24
+inlet_fields,beta,u,50–100,11
+inlet_fields,beta,u,≥100,13
+inlet_fields,beta,u,Near zero,0
+inlet_fields,beta,v,0–1,24
+inlet_fields,beta,v,1–3,53
+inlet_fields,beta,v,3–5,57
+inlet_fields,beta,v,5–10,136
+inlet_fields,beta,v,10–20,180
+inlet_fields,beta,v,20–50,121
+inlet_fields,beta,v,50–100,59
+inlet_fields,beta,v,≥100,370
+inlet_fields,beta,v,Near zero,0
+inlet_fields,beta,p,0–1,276
+inlet_fields,beta,p,1–3,138
+inlet_fields,beta,p,3–5,71
+inlet_fields,beta,p,5–10,515
+inlet_fields,beta,p,10–20,0
+inlet_fields,beta,p,20–50,0
+inlet_fields,beta,p,50–100,0
+inlet_fields,beta,p,≥100,0
+inlet_fields,beta,p,Near zero,0
+flow_paths,beta,x,0–1,1000
+flow_paths,beta,x,1–3,0
+flow_paths,beta,x,3–5,0
+flow_paths,beta,x,5–10,0
+flow_paths,beta,x,10–20,0
+flow_paths,beta,x,20–50,0
+flow_paths,beta,x,50–100,0
+flow_paths,beta,x,≥100,0
+flow_paths,beta,x,Near zero,0
+flow_paths,beta,y,0–1,1000
+flow_paths,beta,y,1–3,0
+flow_paths,beta,y,3–5,0
+flow_paths,beta,y,5–10,0
+flow_paths,beta,y,10–20,0
+flow_paths,beta,y,20–50,0
+flow_paths,beta,y,50–100,0
+flow_paths,beta,y,≥100,0
+flow_paths,beta,y,Near zero,0
+flow_paths,beta,position,0–1,1000
+flow_paths,beta,position,1–3,0
+flow_paths,beta,position,3–5,0
+flow_paths,beta,position,5–10,0
+flow_paths,beta,position,10–20,0
+flow_paths,beta,position,20–50,0
+flow_paths,beta,position,50–100,0
+flow_paths,beta,position,≥100,0
+flow_paths,beta,position,Near zero,0
+inlet_fields,flat,u,0–1,681
+inlet_fields,flat,u,1–3,195
+inlet_fields,flat,u,3–5,57
+inlet_fields,flat,u,5–10,46
+inlet_fields,flat,u,10–20,16
+inlet_fields,flat,u,20–50,5
+inlet_fields,flat,u,50–100,0
+inlet_fields,flat,u,≥100,0
+inlet_fields,flat,u,Near zero,0
+inlet_fields,flat,v,0–1,16
+inlet_fields,flat,v,1–3,37
+inlet_fields,flat,v,3–5,44
+inlet_fields,flat,v,5–10,78
+inlet_fields,flat,v,10–20,159
+inlet_fields,flat,v,20–50,331
+inlet_fields,flat,v,50–100,191
+inlet_fields,flat,v,≥100,144
+inlet_fields,flat,v,Near zero,0
+inlet_fields,flat,p,0–1,195
+inlet_fields,flat,p,1–3,424
+inlet_fields,flat,p,3–5,230
+inlet_fields,flat,p,5–10,151
+inlet_fields,flat,p,10–20,0
+inlet_fields,flat,p,20–50,0
+inlet_fields,flat,p,50–100,0
+inlet_fields,flat,p,≥100,0
+inlet_fields,flat,p,Near zero,0
+flow_paths,flat,x,0–1,856
+flow_paths,flat,x,1–3,144
+flow_paths,flat,x,3–5,0
+flow_paths,flat,x,5–10,0
+flow_paths,flat,x,10–20,0
+flow_paths,flat,x,20–50,0
+flow_paths,flat,x,50–100,0
+flow_paths,flat,x,≥100,0
+flow_paths,flat,x,Near zero,0
+flow_paths,flat,y,0–1,896
+flow_paths,flat,y,1–3,104
+flow_paths,flat,y,3–5,0
+flow_paths,flat,y,5–10,0
+flow_paths,flat,y,10–20,0
+flow_paths,flat,y,20–50,0
+flow_paths,flat,y,50–100,0
+flow_paths,flat,y,≥100,0
+flow_paths,flat,y,Near zero,0
+flow_paths,flat,position,0–1,863
+flow_paths,flat,position,1–3,137
+flow_paths,flat,position,3–5,0
+flow_paths,flat,position,5–10,0
+flow_paths,flat,position,10–20,0
+flow_paths,flat,position,20–50,0
+flow_paths,flat,position,50–100,0
+flow_paths,flat,position,≥100,0
+flow_paths,flat,position,Near zero,0
+inlet_fields,asymmetric,u,0–1,351
+inlet_fields,asymmetric,u,1–3,127
+inlet_fields,asymmetric,u,3–5,85
+inlet_fields,asymmetric,u,5–10,203
+inlet_fields,asymmetric,u,10–20,187
+inlet_fields,asymmetric,u,20–50,47
+inlet_fields,asymmetric,u,50–100,0
+inlet_fields,asymmetric,u,≥100,0
+inlet_fields,asymmetric,u,Near zero,0
+inlet_fields,asymmetric,v,0–1,8
+inlet_fields,asymmetric,v,1–3,9
+inlet_fields,asymmetric,v,3–5,17
+inlet_fields,asymmetric,v,5–10,30
+inlet_fields,asymmetric,v,10–20,68
+inlet_fields,asymmetric,v,20–50,336
+inlet_fields,asymmetric,v,50–100,284
+inlet_fields,asymmetric,v,≥100,248
+inlet_fields,asymmetric,v,Near zero,0
+inlet_fields,asymmetric,p,0–1,5
+inlet_fields,asymmetric,p,1–3,159
+inlet_fields,asymmetric,p,3–5,209
+inlet_fields,asymmetric,p,5–10,407
+inlet_fields,asymmetric,p,10–20,220
+inlet_fields,asymmetric,p,20–50,0
+inlet_fields,asymmetric,p,50–100,0
+inlet_fields,asymmetric,p,≥100,0
+inlet_fields,asymmetric,p,Near zero,0
+flow_paths,asymmetric,x,0–1,770
+flow_paths,asymmetric,x,1–3,221
+flow_paths,asymmetric,x,3–5,9
+flow_paths,asymmetric,x,5–10,0
+flow_paths,asymmetric,x,10–20,0
+flow_paths,asymmetric,x,20–50,0
+flow_paths,asymmetric,x,50–100,0
+flow_paths,asymmetric,x,≥100,0
+flow_paths,asymmetric,x,Near zero,0
+flow_paths,asymmetric,y,0–1,695
+flow_paths,asymmetric,y,1–3,186
+flow_paths,asymmetric,y,3–5,119
+flow_paths,asymmetric,y,5–10,0
+flow_paths,asymmetric,y,10–20,0
+flow_paths,asymmetric,y,20–50,0
+flow_paths,asymmetric,y,50–100,0
+flow_paths,asymmetric,y,≥100,0
+flow_paths,asymmetric,y,Near zero,0
+flow_paths,asymmetric,position,0–1,695
+flow_paths,asymmetric,position,1–3,305
+flow_paths,asymmetric,position,3–5,0
+flow_paths,asymmetric,position,5–10,0
+flow_paths,asymmetric,position,10–20,0
+flow_paths,asymmetric,position,20–50,0
+flow_paths,asymmetric,position,50–100,0
+flow_paths,asymmetric,position,≥100,0
+flow_paths,asymmetric,position,Near zero,0
+wall_fields,14,u,0–1,457
+wall_fields,14,u,1–3,230
+wall_fields,14,u,3–5,122
+wall_fields,14,u,5–10,84
+wall_fields,14,u,10–20,65
+wall_fields,14,u,20–50,34
+wall_fields,14,u,50–100,8
+wall_fields,14,u,≥100,0
+wall_fields,14,u,Near zero,0
+wall_fields,14,v,0–1,45
+wall_fields,14,v,1–3,94
+wall_fields,14,v,3–5,69
+wall_fields,14,v,5–10,159
+wall_fields,14,v,10–20,284
+wall_fields,14,v,20–50,235
+wall_fields,14,v,50–100,77
+wall_fields,14,v,≥100,37
+wall_fields,14,v,Near zero,0
+wall_fields,14,p,0–1,44
+wall_fields,14,p,1–3,460
+wall_fields,14,p,3–5,199
+wall_fields,14,p,5–10,67
+wall_fields,14,p,10–20,116
+wall_fields,14,p,20–50,74
+wall_fields,14,p,50–100,19
+wall_fields,14,p,≥100,21
+wall_fields,14,p,Near zero,0
+wall_fields,15,u,0–1,461
+wall_fields,15,u,1–3,292
+wall_fields,15,u,3–5,77
+wall_fields,15,u,5–10,91
+wall_fields,15,u,10–20,56
+wall_fields,15,u,20–50,22
+wall_fields,15,u,50–100,1
+wall_fields,15,u,≥100,0
+wall_fields,15,u,Near zero,0
+wall_fields,15,v,0–1,41
+wall_fields,15,v,1–3,70
+wall_fields,15,v,3–5,83
+wall_fields,15,v,5–10,162
+wall_fields,15,v,10–20,225
+wall_fields,15,v,20–50,257
+wall_fields,15,v,50–100,115
+wall_fields,15,v,≥100,47
+wall_fields,15,v,Near zero,0
+wall_fields,15,p,0–1,379
+wall_fields,15,p,1–3,256
+wall_fields,15,p,3–5,159
+wall_fields,15,p,5–10,108
+wall_fields,15,p,10–20,51
+wall_fields,15,p,20–50,27
+wall_fields,15,p,50–100,16
+wall_fields,15,p,≥100,4
+wall_fields,15,p,Near zero,0
+wall_fields,17,u,0–1,549
+wall_fields,17,u,1–3,248
+wall_fields,17,u,3–5,87
+wall_fields,17,u,5–10,79
+wall_fields,17,u,10–20,28
+wall_fields,17,u,20–50,7
+wall_fields,17,u,50–100,2
+wall_fields,17,u,≥100,0
+wall_fields,17,u,Near zero,0
+wall_fields,17,v,0–1,22
+wall_fields,17,v,1–3,25
+wall_fields,17,v,3–5,34
+wall_fields,17,v,5–10,90
+wall_fields,17,v,10–20,86
+wall_fields,17,v,20–50,152
+wall_fields,17,v,50–100,95
+wall_fields,17,v,≥100,496
+wall_fields,17,v,Near zero,0
+wall_fields,17,p,0–1,238
+wall_fields,17,p,1–3,599
+wall_fields,17,p,3–5,122
+wall_fields,17,p,5–10,19
+wall_fields,17,p,10–20,10
+wall_fields,17,p,20–50,7
+wall_fields,17,p,50–100,5
+wall_fields,17,p,≥100,0
+wall_fields,17,p,Near zero,0
+wall_fields,19,u,0–1,834
+wall_fields,19,u,1–3,105
+wall_fields,19,u,3–5,18
+wall_fields,19,u,5–10,20
+wall_fields,19,u,10–20,15
+wall_fields,19,u,20–50,2
+wall_fields,19,u,50–100,4
+wall_fields,19,u,≥100,2
+wall_fields,19,u,Near zero,0
+wall_fields,19,v,0–1,33
+wall_fields,19,v,1–3,45
+wall_fields,19,v,3–5,43
+wall_fields,19,v,5–10,96
+wall_fields,19,v,10–20,132
+wall_fields,19,v,20–50,185
+wall_fields,19,v,50–100,144
+wall_fields,19,v,≥100,322
+wall_fields,19,v,Near zero,0
+wall_fields,19,p,0–1,706
+wall_fields,19,p,1–3,202
+wall_fields,19,p,3–5,49
+wall_fields,19,p,5–10,22
+wall_fields,19,p,10–20,12
+wall_fields,19,p,20–50,2
+wall_fields,19,p,50–100,7
+wall_fields,19,p,≥100,0
+wall_fields,19,p,Near zero,0
+wall_fields,20,u,0–1,535
+wall_fields,20,u,1–3,204
+wall_fields,20,u,3–5,80
+wall_fields,20,u,5–10,114
+wall_fields,20,u,10–20,38
+wall_fields,20,u,20–50,18
+wall_fields,20,u,50–100,5
+wall_fields,20,u,≥100,6
+wall_fields,20,u,Near zero,0
+wall_fields,20,v,0–1,24
+wall_fields,20,v,1–3,48
+wall_fields,20,v,3–5,34
+wall_fields,20,v,5–10,98
+wall_fields,20,v,10–20,129
+wall_fields,20,v,20–50,191
+wall_fields,20,v,50–100,183
+wall_fields,20,v,≥100,293
+wall_fields,20,v,Near zero,0
+wall_fields,20,p,0–1,559
+wall_fields,20,p,1–3,212
+wall_fields,20,p,3–5,113
+wall_fields,20,p,5–10,57
+wall_fields,20,p,10–20,21
+wall_fields,20,p,20–50,22
+wall_fields,20,p,50–100,3
+wall_fields,20,p,≥100,13
+wall_fields,20,p,Near zero,0
+magnetic_paths,03_gaussian_pulse,X,0–1,465
+magnetic_paths,03_gaussian_pulse,X,1–3,287
+magnetic_paths,03_gaussian_pulse,X,3–5,0
+magnetic_paths,03_gaussian_pulse,X,5–10,0
+magnetic_paths,03_gaussian_pulse,X,10–20,0
+magnetic_paths,03_gaussian_pulse,X,20–50,0
+magnetic_paths,03_gaussian_pulse,X,50–100,0
+magnetic_paths,03_gaussian_pulse,X,≥100,0
+magnetic_paths,03_gaussian_pulse,X,Near zero,248
+magnetic_paths,03_gaussian_pulse,Z,0–1,1000
+magnetic_paths,03_gaussian_pulse,Z,1–3,0
+magnetic_paths,03_gaussian_pulse,Z,3–5,0
+magnetic_paths,03_gaussian_pulse,Z,5–10,0
+magnetic_paths,03_gaussian_pulse,Z,10–20,0
+magnetic_paths,03_gaussian_pulse,Z,20–50,0
+magnetic_paths,03_gaussian_pulse,Z,50–100,0
+magnetic_paths,03_gaussian_pulse,Z,≥100,0
+magnetic_paths,03_gaussian_pulse,Z,Near zero,0
+magnetic_paths,03_gaussian_pulse,position,0–1,1000
+magnetic_paths,03_gaussian_pulse,position,1–3,0
+magnetic_paths,03_gaussian_pulse,position,3–5,0
+magnetic_paths,03_gaussian_pulse,position,5–10,0
+magnetic_paths,03_gaussian_pulse,position,10–20,0
+magnetic_paths,03_gaussian_pulse,position,20–50,0
+magnetic_paths,03_gaussian_pulse,position,50–100,0
+magnetic_paths,03_gaussian_pulse,position,≥100,0
+magnetic_paths,03_gaussian_pulse,position,Near zero,0
+magnetic_paths,05_source_switch,X,0–1,986
+magnetic_paths,05_source_switch,X,1–3,11
+magnetic_paths,05_source_switch,X,3–5,2
+magnetic_paths,05_source_switch,X,5–10,0
+magnetic_paths,05_source_switch,X,10–20,0
+magnetic_paths,05_source_switch,X,20–50,0
+magnetic_paths,05_source_switch,X,50–100,1
+magnetic_paths,05_source_switch,X,≥100,0
+magnetic_paths,05_source_switch,X,Near zero,0
+magnetic_paths,05_source_switch,Z,0–1,1000
+magnetic_paths,05_source_switch,Z,1–3,0
+magnetic_paths,05_source_switch,Z,3–5,0
+magnetic_paths,05_source_switch,Z,5–10,0
+magnetic_paths,05_source_switch,Z,10–20,0
+magnetic_paths,05_source_switch,Z,20–50,0
+magnetic_paths,05_source_switch,Z,50–100,0
+magnetic_paths,05_source_switch,Z,≥100,0
+magnetic_paths,05_source_switch,Z,Near zero,0
+magnetic_paths,05_source_switch,position,0–1,1000
+magnetic_paths,05_source_switch,position,1–3,0
+magnetic_paths,05_source_switch,position,3–5,0
+magnetic_paths,05_source_switch,position,5–10,0
+magnetic_paths,05_source_switch,position,10–20,0
+magnetic_paths,05_source_switch,position,20–50,0
+magnetic_paths,05_source_switch,position,50–100,0
+magnetic_paths,05_source_switch,position,≥100,0
+magnetic_paths,05_source_switch,position,Near zero,0
+magnetic_paths,06_two_source_chirp,X,0–1,735
+magnetic_paths,06_two_source_chirp,X,1–3,154
+magnetic_paths,06_two_source_chirp,X,3–5,70
+magnetic_paths,06_two_source_chirp,X,5–10,23
+magnetic_paths,06_two_source_chirp,X,10–20,7
+magnetic_paths,06_two_source_chirp,X,20–50,3
+magnetic_paths,06_two_source_chirp,X,50–100,1
+magnetic_paths,06_two_source_chirp,X,≥100,6
+magnetic_paths,06_two_source_chirp,X,Near zero,1
+magnetic_paths,06_two_source_chirp,Z,0–1,999
+magnetic_paths,06_two_source_chirp,Z,1–3,1
+magnetic_paths,06_two_source_chirp,Z,3–5,0
+magnetic_paths,06_two_source_chirp,Z,5–10,0
+magnetic_paths,06_two_source_chirp,Z,10–20,0
+magnetic_paths,06_two_source_chirp,Z,20–50,0
+magnetic_paths,06_two_source_chirp,Z,50–100,0
+magnetic_paths,06_two_source_chirp,Z,≥100,0
+magnetic_paths,06_two_source_chirp,Z,Near zero,0
+magnetic_paths,06_two_source_chirp,position,0–1,1000
+magnetic_paths,06_two_source_chirp,position,1–3,0
+magnetic_paths,06_two_source_chirp,position,3–5,0
+magnetic_paths,06_two_source_chirp,position,5–10,0
+magnetic_paths,06_two_source_chirp,position,10–20,0
+magnetic_paths,06_two_source_chirp,position,20–50,0
+magnetic_paths,06_two_source_chirp,position,50–100,0
+magnetic_paths,06_two_source_chirp,position,≥100,0
+magnetic_paths,06_two_source_chirp,position,Near zero,0
+magnetic_paths,07_offset_alternating,X,0–1,1000
+magnetic_paths,07_offset_alternating,X,1–3,0
+magnetic_paths,07_offset_alternating,X,3–5,0
+magnetic_paths,07_offset_alternating,X,5–10,0
+magnetic_paths,07_offset_alternating,X,10–20,0
+magnetic_paths,07_offset_alternating,X,20–50,0
+magnetic_paths,07_offset_alternating,X,50–100,0
+magnetic_paths,07_offset_alternating,X,≥100,0
+magnetic_paths,07_offset_alternating,X,Near zero,0
+magnetic_paths,07_offset_alternating,Z,0–1,995
+magnetic_paths,07_offset_alternating,Z,1–3,2
+magnetic_paths,07_offset_alternating,Z,3–5,1
+magnetic_paths,07_offset_alternating,Z,5–10,2
+magnetic_paths,07_offset_alternating,Z,10–20,0
+magnetic_paths,07_offset_alternating,Z,20–50,0
+magnetic_paths,07_offset_alternating,Z,50–100,0
+magnetic_paths,07_offset_alternating,Z,≥100,0
+magnetic_paths,07_offset_alternating,Z,Near zero,0
+magnetic_paths,07_offset_alternating,position,0–1,1000
+magnetic_paths,07_offset_alternating,position,1–3,0
+magnetic_paths,07_offset_alternating,position,3–5,0
+magnetic_paths,07_offset_alternating,position,5–10,0
+magnetic_paths,07_offset_alternating,position,10–20,0
+magnetic_paths,07_offset_alternating,position,20–50,0
+magnetic_paths,07_offset_alternating,position,50–100,0
+magnetic_paths,07_offset_alternating,position,≥100,0
+magnetic_paths,07_offset_alternating,position,Near zero,0

@@ -1,0 +1,1136 @@
+{
+  "seed": 20261201,
+  "samples_per_case": 1000,
+  "bins_percent": [
+    0.0,
+    1.0,
+    3.0,
+    5.0,
+    10.0,
+    20.0,
+    50.0,
+    100.0
+  ],
+  "near_zero_relative_cutoff": 1e-12,
+  "cases": [
+    {
+      "group": "inlet_fields",
+      "case": "beta",
+      "title": "Beta \u00b7 Re 30",
+      "draws": 1000,
+      "available": 7081,
+      "unique_draws": 1000,
+      "replacement": false,
+      "source": {
+        "path": "validation/flow_refresh_314000/forward/beta.npz",
+        "sha256": "ab781a1c40ed277b61226f553ad66acd6da808659af5b6cc7b090b20978d76a2"
+      },
+      "sample_file": "inlet_fields_beta.csv",
+      "components": [
+        {
+          "component": "u",
+          "counts": [
+            714,
+            175,
+            36,
+            16,
+            11,
+            24,
+            11,
+            13,
+            0
+          ],
+          "valid": 1000,
+          "above_five": 75,
+          "median_percent": 0.29630186104659106,
+          "p95_percent": 14.82769891725602,
+          "maximum_percent": 2779.3811451430324
+        },
+        {
+          "component": "v",
+          "counts": [
+            24,
+            53,
+            57,
+            136,
+            180,
+            121,
+            59,
+            370,
+            0
+          ],
+          "valid": 1000,
+          "above_five": 866,
+          "median_percent": 28.46992913750036,
+          "p95_percent": 3095.638144318476,
+          "maximum_percent": 40348966.160095185
+        },
+        {
+          "component": "p",
+          "counts": [
+            276,
+            138,
+            71,
+            515,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "valid": 1000,
+          "above_five": 515,
+          "median_percent": 5.473559012537994,
+          "p95_percent": 8.159742279112363,
+          "maximum_percent": 9.686631144893362
+        }
+      ]
+    },
+    {
+      "group": "flow_paths",
+      "case": "beta",
+      "title": "Beta \u00b7 Re 30",
+      "draws": 1000,
+      "available": 12006,
+      "unique_draws": 1000,
+      "replacement": false,
+      "source": {
+        "path": "validation/flow_refresh_314000/forward/beta.npz",
+        "sha256": "ab781a1c40ed277b61226f553ad66acd6da808659af5b6cc7b090b20978d76a2"
+      },
+      "sample_file": "flow_paths_beta.csv",
+      "components": [
+        {
+          "component": "x",
+          "counts": [
+            1000,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "valid": 1000,
+          "above_five": 0,
+          "median_percent": 0.045509076980948936,
+          "p95_percent": 0.7128100914217127,
+          "maximum_percent": 0.9545608879702421
+        },
+        {
+          "component": "y",
+          "counts": [
+            1000,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "valid": 1000,
+          "above_five": 0,
+          "median_percent": 0.06444825151724694,
+          "p95_percent": 0.6639779313969071,
+          "maximum_percent": 0.6906278428292139
+        },
+        {
+          "component": "position",
+          "counts": [
+            1000,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "valid": 1000,
+          "above_five": 0,
+          "median_percent": 0.06054840582394321,
+          "p95_percent": 0.7081676952708484,
+          "maximum_percent": 0.9476801487421496
+        }
+      ]
+    },
+    {
+      "group": "inlet_fields",
+      "case": "flat",
+      "title": "Near-flat \u00b7 Re 70",
+      "draws": 1000,
+      "available": 7081,
+      "unique_draws": 1000,
+      "replacement": false,
+      "source": {
+        "path": "validation/flow_refresh_314000/forward/flat.npz",
+        "sha256": "0c8fa8efd68138c58166d189403d30ea5879e84ede97a63b9bf87c0eb62528d6"
+      },
+      "sample_file": "inlet_fields_flat.csv",
+      "components": [
+        {
+          "component": "u",
+          "counts": [
+            681,
+            195,
+            57,
+            46,
+            16,
+            5,
+            0,
+            0,
+            0
+          ],
+          "valid": 1000,
+          "above_five": 67,
+          "median_percent": 0.5057030019842959,
+          "p95_percent": 6.195959004981097,
+          "maximum_percent": 27.602553176913368
+        },
+        {
+          "component": "v",
+          "counts": [
+            16,
+            37,
+            44,
+            78,
+            159,
+            331,
+            191,
+            144,
+            0
+          ],
+          "valid": 1000,
+          "above_five": 903,
+          "median_percent": 31.854043491181603,
+          "p95_percent": 239.9447593724566,
+          "maximum_percent": 630399669.410902
+        },
+        {
+          "component": "p",
+          "counts": [
+            195,
+            424,
+            230,
+            151,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "valid": 1000,
+          "above_five": 151,
+          "median_percent": 2.1365808363981706,
+          "p95_percent": 6.4930752141739,
+          "maximum_percent": 9.577424264671828
+        }
+      ]
+    },
+    {
+      "group": "flow_paths",
+      "case": "flat",
+      "title": "Near-flat \u00b7 Re 70",
+      "draws": 1000,
+      "available": 12006,
+      "unique_draws": 1000,
+      "replacement": false,
+      "source": {
+        "path": "validation/flow_refresh_314000/forward/flat.npz",
+        "sha256": "0c8fa8efd68138c58166d189403d30ea5879e84ede97a63b9bf87c0eb62528d6"
+      },
+      "sample_file": "flow_paths_flat.csv",
+      "components": [
+        {
+          "component": "x",
+          "counts": [
+            856,
+            144,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "valid": 1000,
+          "above_five": 0,
+          "median_percent": 0.19844914346209908,
+          "p95_percent": 2.216227911322728,
+          "maximum_percent": 2.804862735102723
+        },
+        {
+          "component": "y",
+          "counts": [
+            896,
+            104,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "valid": 1000,
+          "above_five": 0,
+          "median_percent": 0.1358738355756714,
+          "p95_percent": 1.5750304950227572,
+          "maximum_percent": 1.7116312018560007
+        },
+        {
+          "component": "position",
+          "counts": [
+            863,
+            137,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "valid": 1000,
+          "above_five": 0,
+          "median_percent": 0.2382145190261787,
+          "p95_percent": 1.7427891963427267,
+          "maximum_percent": 2.4364589723451187
+        }
+      ]
+    },
+    {
+      "group": "inlet_fields",
+      "case": "asymmetric",
+      "title": "Asymmetric \u00b7 Re 100",
+      "draws": 1000,
+      "available": 7081,
+      "unique_draws": 1000,
+      "replacement": false,
+      "source": {
+        "path": "validation/flow_refresh_314000/forward/asymmetric.npz",
+        "sha256": "a09e13337c8b59158cfcf9587e8ed2ff3ef7c8a0778c1f00580296b01d2264e2"
+      },
+      "sample_file": "inlet_fields_asymmetric.csv",
+      "components": [
+        {
+          "component": "u",
+          "counts": [
+            351,
+            127,
+            85,
+            203,
+            187,
+            47,
+            0,
+            0,
+            0
+          ],
+          "valid": 1000,
+          "above_five": 437,
+          "median_percent": 3.506542337167773,
+          "p95_percent": 19.50532482294769,
+          "maximum_percent": 34.19636954234744
+        },
+        {
+          "component": "v",
+          "counts": [
+            8,
+            9,
+            17,
+            30,
+            68,
+            336,
+            284,
+            248,
+            0
+          ],
+          "valid": 1000,
+          "above_five": 966,
+          "median_percent": 52.88168339096007,
+          "p95_percent": 433.37586220527646,
+          "maximum_percent": 25020.234140340846
+        },
+        {
+          "component": "p",
+          "counts": [
+            5,
+            159,
+            209,
+            407,
+            220,
+            0,
+            0,
+            0,
+            0
+          ],
+          "valid": 1000,
+          "above_five": 627,
+          "median_percent": 6.362603525895679,
+          "p95_percent": 15.81323081532099,
+          "maximum_percent": 19.12728141864623
+        }
+      ]
+    },
+    {
+      "group": "flow_paths",
+      "case": "asymmetric",
+      "title": "Asymmetric \u00b7 Re 100",
+      "draws": 1000,
+      "available": 12006,
+      "unique_draws": 1000,
+      "replacement": false,
+      "source": {
+        "path": "validation/flow_refresh_314000/forward/asymmetric.npz",
+        "sha256": "a09e13337c8b59158cfcf9587e8ed2ff3ef7c8a0778c1f00580296b01d2264e2"
+      },
+      "sample_file": "flow_paths_asymmetric.csv",
+      "components": [
+        {
+          "component": "x",
+          "counts": [
+            770,
+            221,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "valid": 1000,
+          "above_five": 0,
+          "median_percent": 0.504311939573457,
+          "p95_percent": 2.12186217820416,
+          "maximum_percent": 3.2864758302543655
+        },
+        {
+          "component": "y",
+          "counts": [
+            695,
+            186,
+            119,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "valid": 1000,
+          "above_five": 0,
+          "median_percent": 0.44207868747889717,
+          "p95_percent": 4.180587194516159,
+          "maximum_percent": 4.9219726629617
+        },
+        {
+          "component": "position",
+          "counts": [
+            695,
+            305,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "valid": 1000,
+          "above_five": 0,
+          "median_percent": 0.7050563511435292,
+          "p95_percent": 1.9151571017805884,
+          "maximum_percent": 2.5033093668893147
+        }
+      ]
+    },
+    {
+      "group": "wall_fields",
+      "case": "14",
+      "title": "Asymmetric waves",
+      "draws": 1000,
+      "available": 1144,
+      "unique_draws": 1000,
+      "replacement": false,
+      "source": {
+        "path": "validation/wall_geometry_442400/selected-fields.npz",
+        "sha256": "d49ca8526b7b9ae8b129abde9ac3970dea64403677a152503497c7d3f454cb69"
+      },
+      "sample_file": "wall_fields_14.csv",
+      "components": [
+        {
+          "component": "u",
+          "counts": [
+            457,
+            230,
+            122,
+            84,
+            65,
+            34,
+            8,
+            0,
+            0
+          ],
+          "valid": 1000,
+          "above_five": 191,
+          "median_percent": 1.2676601977745,
+          "p95_percent": 18.141043577562435,
+          "maximum_percent": 95.48670388491232
+        },
+        {
+          "component": "v",
+          "counts": [
+            45,
+            94,
+            69,
+            159,
+            284,
+            235,
+            77,
+            37,
+            0
+          ],
+          "valid": 1000,
+          "above_five": 792,
+          "median_percent": 14.32102019472013,
+          "p95_percent": 82.86417932396894,
+          "maximum_percent": 12140.611801591256
+        },
+        {
+          "component": "p",
+          "counts": [
+            44,
+            460,
+            199,
+            67,
+            116,
+            74,
+            19,
+            21,
+            0
+          ],
+          "valid": 1000,
+          "above_five": 297,
+          "median_percent": 2.9887756181804828,
+          "p95_percent": 43.01017715256031,
+          "maximum_percent": 693.2294775398814
+        }
+      ]
+    },
+    {
+      "group": "wall_fields",
+      "case": "15",
+      "title": "Multiscale walls",
+      "draws": 1000,
+      "available": 1146,
+      "unique_draws": 1000,
+      "replacement": false,
+      "source": {
+        "path": "validation/wall_geometry_442400/selected-fields.npz",
+        "sha256": "d49ca8526b7b9ae8b129abde9ac3970dea64403677a152503497c7d3f454cb69"
+      },
+      "sample_file": "wall_fields_15.csv",
+      "components": [
+        {
+          "component": "u",
+          "counts": [
+            461,
+            292,
+            77,
+            91,
+            56,
+            22,
+            1,
+            0,
+            0
+          ],
+          "valid": 1000,
+          "above_five": 170,
+          "median_percent": 1.1130676874187346,
+          "p95_percent": 12.631313237766317,
+          "maximum_percent": 58.2233243552275
+        },
+        {
+          "component": "v",
+          "counts": [
+            41,
+            70,
+            83,
+            162,
+            225,
+            257,
+            115,
+            47,
+            0
+          ],
+          "valid": 1000,
+          "above_five": 806,
+          "median_percent": 15.766841136428406,
+          "p95_percent": 95.66996193663073,
+          "maximum_percent": 5190.450143156487
+        },
+        {
+          "component": "p",
+          "counts": [
+            379,
+            256,
+            159,
+            108,
+            51,
+            27,
+            16,
+            4,
+            0
+          ],
+          "valid": 1000,
+          "above_five": 206,
+          "median_percent": 2.1213430402527877,
+          "p95_percent": 17.433007408745958,
+          "maximum_percent": 1126.911252882704
+        }
+      ]
+    },
+    {
+      "group": "wall_fields",
+      "case": "17",
+      "title": "Variable wavelength",
+      "draws": 1000,
+      "available": 1146,
+      "unique_draws": 1000,
+      "replacement": false,
+      "source": {
+        "path": "validation/wall_geometry_442400/selected-fields.npz",
+        "sha256": "d49ca8526b7b9ae8b129abde9ac3970dea64403677a152503497c7d3f454cb69"
+      },
+      "sample_file": "wall_fields_17.csv",
+      "components": [
+        {
+          "component": "u",
+          "counts": [
+            549,
+            248,
+            87,
+            79,
+            28,
+            7,
+            2,
+            0,
+            0
+          ],
+          "valid": 1000,
+          "above_five": 116,
+          "median_percent": 0.881309604816298,
+          "p95_percent": 8.429545490922006,
+          "maximum_percent": 92.74000204606504
+        },
+        {
+          "component": "v",
+          "counts": [
+            22,
+            25,
+            34,
+            90,
+            86,
+            152,
+            95,
+            496,
+            0
+          ],
+          "valid": 1000,
+          "above_five": 919,
+          "median_percent": 95.7272026038025,
+          "p95_percent": 1093.7597485636222,
+          "maximum_percent": 24142.554640815182
+        },
+        {
+          "component": "p",
+          "counts": [
+            238,
+            599,
+            122,
+            19,
+            10,
+            7,
+            5,
+            0,
+            0
+          ],
+          "valid": 1000,
+          "above_five": 41,
+          "median_percent": 2.2584284738520344,
+          "p95_percent": 4.524963017627894,
+          "maximum_percent": 95.3663705991534
+        }
+      ]
+    },
+    {
+      "group": "wall_fields",
+      "case": "19",
+      "title": "Irregular splines",
+      "draws": 1000,
+      "available": 1151,
+      "unique_draws": 1000,
+      "replacement": false,
+      "source": {
+        "path": "validation/wall_geometry_442400/selected-fields.npz",
+        "sha256": "d49ca8526b7b9ae8b129abde9ac3970dea64403677a152503497c7d3f454cb69"
+      },
+      "sample_file": "wall_fields_19.csv",
+      "components": [
+        {
+          "component": "u",
+          "counts": [
+            834,
+            105,
+            18,
+            20,
+            15,
+            2,
+            4,
+            2,
+            0
+          ],
+          "valid": 1000,
+          "above_five": 43,
+          "median_percent": 0.28298806237302276,
+          "p95_percent": 3.614353118755536,
+          "maximum_percent": 164.09686339910252
+        },
+        {
+          "component": "v",
+          "counts": [
+            33,
+            45,
+            43,
+            96,
+            132,
+            185,
+            144,
+            322,
+            0
+          ],
+          "valid": 1000,
+          "above_five": 879,
+          "median_percent": 41.66544977713905,
+          "p95_percent": 1134.9873743956243,
+          "maximum_percent": 17478.014331408925
+        },
+        {
+          "component": "p",
+          "counts": [
+            706,
+            202,
+            49,
+            22,
+            12,
+            2,
+            7,
+            0,
+            0
+          ],
+          "valid": 1000,
+          "above_five": 43,
+          "median_percent": 0.3996311543748191,
+          "p95_percent": 4.44849861517609,
+          "maximum_percent": 94.55681369550854
+        }
+      ]
+    },
+    {
+      "group": "wall_fields",
+      "case": "20",
+      "title": "Irregular Fourier walls",
+      "draws": 1000,
+      "available": 1148,
+      "unique_draws": 1000,
+      "replacement": false,
+      "source": {
+        "path": "validation/wall_geometry_442400/selected-fields.npz",
+        "sha256": "d49ca8526b7b9ae8b129abde9ac3970dea64403677a152503497c7d3f454cb69"
+      },
+      "sample_file": "wall_fields_20.csv",
+      "components": [
+        {
+          "component": "u",
+          "counts": [
+            535,
+            204,
+            80,
+            114,
+            38,
+            18,
+            5,
+            6,
+            0
+          ],
+          "valid": 1000,
+          "above_five": 181,
+          "median_percent": 0.8514949801942383,
+          "p95_percent": 12.51278594201557,
+          "maximum_percent": 461.7273421635277
+        },
+        {
+          "component": "v",
+          "counts": [
+            24,
+            48,
+            34,
+            98,
+            129,
+            191,
+            183,
+            293,
+            0
+          ],
+          "valid": 1000,
+          "above_five": 894,
+          "median_percent": 44.42356313966421,
+          "p95_percent": 514.0644108539522,
+          "maximum_percent": 10336.566138803162
+        },
+        {
+          "component": "p",
+          "counts": [
+            559,
+            212,
+            113,
+            57,
+            21,
+            22,
+            3,
+            13,
+            0
+          ],
+          "valid": 1000,
+          "above_five": 116,
+          "median_percent": 0.629056841612384,
+          "p95_percent": 11.830503686580574,
+          "maximum_percent": 338.1820049663526
+        }
+      ]
+    },
+    {
+      "group": "magnetic_paths",
+      "case": "03_gaussian_pulse",
+      "title": "Gaussian Pulse",
+      "draws": 1000,
+      "available": 801,
+      "unique_draws": 570,
+      "replacement": true,
+      "source": {
+        "path": "validation/random_error_distributions/inputs/magnetic/03_gaussian_pulse.csv",
+        "sha256": "25e7051f2b6de128a516cd246892fdb56dcb2d4108bd34e356d4970dd3144a26"
+      },
+      "sample_file": "magnetic_paths_03_gaussian_pulse.csv",
+      "components": [
+        {
+          "component": "X",
+          "counts": [
+            465,
+            287,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            248
+          ],
+          "valid": 752,
+          "above_five": 0,
+          "median_percent": 0.08089717992209279,
+          "p95_percent": 1.9715307157596218,
+          "maximum_percent": 2.0654968665499496
+        },
+        {
+          "component": "Z",
+          "counts": [
+            1000,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "valid": 1000,
+          "above_five": 0,
+          "median_percent": 2.2687944884332596e-06,
+          "p95_percent": 0.00208460085196756,
+          "maximum_percent": 0.05178952274595391
+        },
+        {
+          "component": "position",
+          "counts": [
+            1000,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "valid": 1000,
+          "above_five": 0,
+          "median_percent": 0.00028078872281942933,
+          "p95_percent": 0.051475620653884585,
+          "maximum_percent": 0.06491003218578588
+        }
+      ]
+    },
+    {
+      "group": "magnetic_paths",
+      "case": "05_source_switch",
+      "title": "Source Switch",
+      "draws": 1000,
+      "available": 801,
+      "unique_draws": 567,
+      "replacement": true,
+      "source": {
+        "path": "validation/random_error_distributions/inputs/magnetic/05_source_switch.csv",
+        "sha256": "d674a2446a13ad8829fb4cdf737a7d61e844ebc3f1795b630fceac89237f84be"
+      },
+      "sample_file": "magnetic_paths_05_source_switch.csv",
+      "components": [
+        {
+          "component": "X",
+          "counts": [
+            986,
+            11,
+            2,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "valid": 1000,
+          "above_five": 1,
+          "median_percent": 0.10187548894826196,
+          "p95_percent": 0.44282463760986734,
+          "maximum_percent": 74.9176639151564
+        },
+        {
+          "component": "Z",
+          "counts": [
+            1000,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "valid": 1000,
+          "above_five": 0,
+          "median_percent": 0.000494063249165204,
+          "p95_percent": 0.007025185801937472,
+          "maximum_percent": 0.30437821320427255
+        },
+        {
+          "component": "position",
+          "counts": [
+            1000,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "valid": 1000,
+          "above_five": 0,
+          "median_percent": 0.0009468128485739693,
+          "p95_percent": 0.022133474503701112,
+          "maximum_percent": 0.02548502583836356
+        }
+      ]
+    },
+    {
+      "group": "magnetic_paths",
+      "case": "06_two_source_chirp",
+      "title": "Two Source Chirp",
+      "draws": 1000,
+      "available": 801,
+      "unique_draws": 584,
+      "replacement": true,
+      "source": {
+        "path": "validation/random_error_distributions/inputs/magnetic/06_two_source_chirp.csv",
+        "sha256": "0e09104ecc9b52d87d402955787a6165bf228a6516768c54a3fd3f4e416bc4d5"
+      },
+      "sample_file": "magnetic_paths_06_two_source_chirp.csv",
+      "components": [
+        {
+          "component": "X",
+          "counts": [
+            735,
+            154,
+            70,
+            23,
+            7,
+            3,
+            1,
+            6,
+            1
+          ],
+          "valid": 999,
+          "above_five": 40,
+          "median_percent": 0.2162386925393837,
+          "p95_percent": 4.445209375833148,
+          "maximum_percent": 181.32859570511908
+        },
+        {
+          "component": "Z",
+          "counts": [
+            999,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "valid": 1000,
+          "above_five": 0,
+          "median_percent": 0.00027295361135838084,
+          "p95_percent": 0.012570540598668908,
+          "maximum_percent": 1.692310831544124
+        },
+        {
+          "component": "position",
+          "counts": [
+            1000,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "valid": 1000,
+          "above_five": 0,
+          "median_percent": 0.0006237948635758378,
+          "p95_percent": 0.03268803773694355,
+          "maximum_percent": 0.127637672537511
+        }
+      ]
+    },
+    {
+      "group": "magnetic_paths",
+      "case": "07_offset_alternating",
+      "title": "Offset Alternating",
+      "draws": 1000,
+      "available": 801,
+      "unique_draws": 566,
+      "replacement": true,
+      "source": {
+        "path": "validation/random_error_distributions/inputs/magnetic/07_offset_alternating.csv",
+        "sha256": "eca61829039fd7b674c1c7301d7fd1feefd165b0934e37509ae387ac06685149"
+      },
+      "sample_file": "magnetic_paths_07_offset_alternating.csv",
+      "components": [
+        {
+          "component": "X",
+          "counts": [
+            1000,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "valid": 1000,
+          "above_five": 0,
+          "median_percent": 0.004889615875474666,
+          "p95_percent": 0.018655380121390095,
+          "maximum_percent": 0.01983932068413463
+        },
+        {
+          "component": "Z",
+          "counts": [
+            995,
+            2,
+            1,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "valid": 1000,
+          "above_five": 2,
+          "median_percent": 0.0016512540546113198,
+          "p95_percent": 0.11010679243166234,
+          "maximum_percent": 5.528283368385416
+        },
+        {
+          "component": "position",
+          "counts": [
+            1000,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "valid": 1000,
+          "above_five": 0,
+          "median_percent": 0.0026230110096794232,
+          "p95_percent": 0.01696968789567476,
+          "maximum_percent": 0.01777478400974585
+        }
+      ]
+    }
+  ],
+  "trajectory_refinement_max_distance_H": {
+    "beta": 1.4948165079855928e-06,
+    "flat": 1.2539742023335057e-06,
+    "asymmetric": 9.758174223264543e-07
+  },
+  "magnetic_coordinate_scales_m": {
+    "X": 7.5e-05,
+    "Z": 0.04
+  },
+  "flow_trajectory_method": "DOP853 on bilinearly interpolated archived fields; St=0.42",
+  "model_provenance": {
+    "inlet": {
+      "step": 314000,
+      "checkpoint_sha256": "e46687f8d50818329072eca1af7c70136fb9e3d314207f89e9427ccc140dfbf9"
+    },
+    "wall": {
+      "step": 442400,
+      "checkpoint_sha256": "722df80b9524c2fc517a2a8d01360f2f5da62a6d895b7e090dcd0b02e13fad62"
+    },
+    "magnetic": {
+      "revision": "a4fc9d722487a5af09b9a05c745f5184d1c87b22",
+      "checkpoint_sha256": "080b7e5dd76c98a75fca7f92cc4ec314907a7f7340c809b739b1e2eabc0e3133"
+    }
+  }
+}
