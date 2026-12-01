@@ -1,0 +1,211 @@
+{
+  "seed": 20261202,
+  "samples_per_phase": 1000,
+  "sampling": "Uniform pooled rows without replacement",
+  "condition_selection": "Existing aggregate relative L2 velocity and pressure <=5%; path position L2 <=5%",
+  "field_error": "100*abs(pred-ref)/S; shared S=max(norm(reference velocity)) for u,v; S=max(abs(reference pressure)) for p, per condition",
+  "field_joint": "RMS of the three full-scale component errors per sampled point",
+  "path_joint": "100*norm(pred-ref)/max(norm(reference)) per condition in dimensionless coordinates",
+  "bins": "Nine equal-width central bins up to pooled percentile 98, then one unbounded tail bin",
+  "phases": [
+    {
+      "name": "inlet",
+      "cases": [
+        {
+          "case": "flat",
+          "points": 7081,
+          "scales": [
+            1.4978278534577643,
+            1.4978278534577643,
+            1.3712022746405912
+          ],
+          "source": "validation/flow_refresh_314000/forward/flat.npz",
+          "source_sha256": "0c8fa8efd68138c58166d189403d30ea5879e84ede97a63b9bf87c0eb62528d6"
+        }
+      ],
+      "allocations": {
+        "flat": 1000
+      },
+      "pool_size": 7081,
+      "components": [
+        "u",
+        "v",
+        "p"
+      ]
+    },
+    {
+      "name": "wall",
+      "cases": [
+        {
+          "case": "14",
+          "points": 1144,
+          "scales": [
+            1.8059723707528725,
+            1.8059723707528725,
+            2.4850017684507106
+          ],
+          "source": "validation/wall_geometry_442400/selected-fields.npz",
+          "source_sha256": "d49ca8526b7b9ae8b129abde9ac3970dea64403677a152503497c7d3f454cb69"
+        },
+        {
+          "case": "15",
+          "points": 1146,
+          "scales": [
+            1.9188299649524403,
+            1.9188299649524403,
+            2.7171146883011605
+          ],
+          "source": "validation/wall_geometry_442400/selected-fields.npz",
+          "source_sha256": "d49ca8526b7b9ae8b129abde9ac3970dea64403677a152503497c7d3f454cb69"
+        },
+        {
+          "case": "17",
+          "points": 1146,
+          "scales": [
+            1.7506166235800222,
+            1.7506166235800222,
+            2.214310567022334
+          ],
+          "source": "validation/wall_geometry_442400/selected-fields.npz",
+          "source_sha256": "d49ca8526b7b9ae8b129abde9ac3970dea64403677a152503497c7d3f454cb69"
+        },
+        {
+          "case": "19",
+          "points": 1151,
+          "scales": [
+            1.5576937658006074,
+            1.5576937658006074,
+            2.0704341645720223
+          ],
+          "source": "validation/wall_geometry_442400/selected-fields.npz",
+          "source_sha256": "d49ca8526b7b9ae8b129abde9ac3970dea64403677a152503497c7d3f454cb69"
+        },
+        {
+          "case": "20",
+          "points": 1148,
+          "scales": [
+            2.1052000252876653,
+            2.1052000252876653,
+            2.765930798340735
+          ],
+          "source": "validation/wall_geometry_442400/selected-fields.npz",
+          "source_sha256": "d49ca8526b7b9ae8b129abde9ac3970dea64403677a152503497c7d3f454cb69"
+        }
+      ],
+      "allocations": {
+        "14": 216,
+        "15": 199,
+        "17": 211,
+        "19": 198,
+        "20": 176
+      },
+      "pool_size": 5735,
+      "components": [
+        "u",
+        "v",
+        "p"
+      ]
+    },
+    {
+      "name": "flow_paths",
+      "cases": [
+        {
+          "case": "beta",
+          "points": 12006,
+          "scales": [
+            4.9,
+            0.97
+          ],
+          "source": "validation/random_error_distributions/flow_paths_beta_paired.npz",
+          "source_sha256": "7194a512039deeb3ee966b4636929a149786ee3e652f2db5e4fcd6b57bacd865"
+        },
+        {
+          "case": "flat",
+          "points": 12006,
+          "scales": [
+            4.9,
+            0.97
+          ],
+          "source": "validation/random_error_distributions/flow_paths_flat_paired.npz",
+          "source_sha256": "5ffcb9bcf35aac00d7ff0f20490622c4939a90b29cacd3f08ae4edc87d84cf3b"
+        },
+        {
+          "case": "asymmetric",
+          "points": 12006,
+          "scales": [
+            4.9,
+            0.97
+          ],
+          "source": "validation/random_error_distributions/flow_paths_asymmetric_paired.npz",
+          "source_sha256": "ed6a82eed5a5af94ebb0d7ca851457333ea71cafedb255b764f6ad3f75aa81b0"
+        }
+      ],
+      "allocations": {
+        "beta": 353,
+        "flat": 324,
+        "asymmetric": 323
+      },
+      "pool_size": 36018,
+      "components": [
+        "x",
+        "y"
+      ]
+    },
+    {
+      "name": "magnetic_paths",
+      "cases": [
+        {
+          "case": "03_gaussian_pulse",
+          "points": 801,
+          "scales": [
+            0.049273491382271724,
+            2.0
+          ],
+          "source": "validation/random_error_distributions/inputs/magnetic/03_gaussian_pulse.csv",
+          "source_sha256": "25e7051f2b6de128a516cd246892fdb56dcb2d4108bd34e356d4970dd3144a26"
+        },
+        {
+          "case": "05_source_switch",
+          "points": 801,
+          "scales": [
+            0.15462421665119433,
+            2.0
+          ],
+          "source": "validation/random_error_distributions/inputs/magnetic/05_source_switch.csv",
+          "source_sha256": "d674a2446a13ad8829fb4cdf737a7d61e844ebc3f1795b630fceac89237f84be"
+        },
+        {
+          "case": "06_two_source_chirp",
+          "points": 801,
+          "scales": [
+            0.014931738747953152,
+            2.0
+          ],
+          "source": "validation/random_error_distributions/inputs/magnetic/06_two_source_chirp.csv",
+          "source_sha256": "0e09104ecc9b52d87d402955787a6165bf228a6516768c54a3fd3f4e416bc4d5"
+        },
+        {
+          "case": "07_offset_alternating",
+          "points": 801,
+          "scales": [
+            0.36848364618924007,
+            1.0
+          ],
+          "source": "validation/random_error_distributions/inputs/magnetic/07_offset_alternating.csv",
+          "source_sha256": "eca61829039fd7b674c1c7301d7fd1feefd165b0934e37509ae387ac06685149"
+        }
+      ],
+      "allocations": {
+        "03_gaussian_pulse": 249,
+        "05_source_switch": 254,
+        "06_two_source_chirp": 241,
+        "07_offset_alternating": 256
+      },
+      "pool_size": 3204,
+      "components": [
+        "X",
+        "Z"
+      ]
+    }
+  ]
+}
