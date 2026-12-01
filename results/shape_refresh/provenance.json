@@ -1,0 +1,32 @@
+{
+  "research_repository": "https://github.com/mohrezsayeh90-ai/Particle_Shape_Reconstruction",
+  "research_commit": "323458e38b9fb8d08f3c97219820a29c1ee6ede2",
+  "base_thesis_commit": "651b479df84cf77367226654ab096907b336346e",
+  "checkpoint_sha256": "29d4d0a4784330a2543f83ade8bc0bb1f3f5c6085950b62ed4156bf293d1e51a",
+  "python": "3.12.14",
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "torch": "2.6.0+cpu",
+    "numba": "0.68.1",
+    "shapely": "2.2.0",
+    "matplotlib": "3.10.8"
+  },
+  "source_sha256": {
+    "model.py": "9646d3c66a5113fdfda4b533524f80f5229b7fd96b10bf65f6b21a3ad59b67f6",
+    "config.json": "4b58ac64c2540f460cd322f74cb10d334b92a8d87c6bd77899ed9a93f9c6bbab",
+    "domain.py": "a2c63fc361175ad350cac27f3e16f9e13a3a501eec979b89ecb460814aa1bca5",
+    "inference.py": "17f0985103ddb4044574687d636f82a9c4793ef2e4a0687b1475384935c96b3f",
+    "validate.py": "038eb0091aa1f2a5c11c700f7666525671e5987aa84d896f9554905004b3829e",
+    "thesis_results/backend.py": "97eb3a8e88484af5633b1642a6f4c24c98f07344e7f5fbf3e17d4dcf75b89c18",
+    "thesis_results/formation.py": "c9dac1e53d4deb1591736dc943fbcfd5216bffaab2584d460e70cdb159d61d47",
+    "thesis_results/evidence.py": "22ea9f7c54ec1192e7dea079b634db1fb345ea58566e79b4c05dce3451074802",
+    "../New_Main_Results/formation/targets.py": "b415edd32040b0232c8b730ddd632acc51479dc9ac6dd58f25553f0532903e73"
+  },
+  "display_diameter_scale": 1.15,
+  "physical_diameter": 0.025,
+  "acceptance_clearance": 0.026,
+  "selection_rule": "largest accepted particle count per shape, then greatest independently replayed minimum separation",
+  "trial_selection_file": "selected.json",
+  "scope": "same prescribed Poiseuille/Stokes motion model, no particle hydrodynamic interactions; target points and release searches are new"
+}

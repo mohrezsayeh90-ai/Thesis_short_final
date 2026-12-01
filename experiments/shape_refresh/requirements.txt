@@ -1,0 +1,6 @@
+numpy==2.3.5
+scipy==1.17.0
+torch==2.6.0+cpu
+numba==0.68.1
+shapely==2.2.0
+matplotlib==3.10.8

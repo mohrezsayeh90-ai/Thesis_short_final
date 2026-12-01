@@ -1,0 +1,17 @@
+{
+  "fresh_reproduction": "passed",
+  "selected_metric_rows_identical": true,
+  "selected_shapes": [
+    "duck",
+    "fish",
+    "butterfly",
+    "turtle"
+  ],
+  "selected_programs": 4,
+  "replayed_programs_including_dependencies": 7,
+  "saved_trials_audited": 18,
+  "compared_pairs_per_method": 12142,
+  "raw_endpoint_values_match_summary": true,
+  "source": "experiments/shape_refresh/reproduce.py",
+  "source_weights_unchanged": true
+}

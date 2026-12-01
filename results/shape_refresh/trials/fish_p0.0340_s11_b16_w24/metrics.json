@@ -1,0 +1,144 @@
+{
+  "status": "rejected",
+  "reasons": [
+    "pinn_disk_overlap",
+    "dop853_disk_overlap"
+  ],
+  "target_time": 2.0056944444444444,
+  "event_tolerance": 1e-10,
+  "methods": {
+    "pinn": {
+      "completed": 82,
+      "compared_pairs": 3321,
+      "expected_pairs": 3321,
+      "minimum": {
+        "i": 78,
+        "j": 79,
+        "distance": 0.02313307420429702,
+        "time": 1.980641901662312,
+        "sampled_distance": 0.02313386486920161,
+        "overlap_start": 1.892861111111111,
+        "overlap_end": 2.0056944444444444,
+        "coarse_distance": 0.023133074204296764,
+        "near_minimum": true,
+        "refined_delta": 2.5673907444456745e-16,
+        "i_terminated_before_T": false,
+        "j_terminated_before_T": false
+      },
+      "interval": "full_to_T",
+      "endpoint_max": 1.777711575522029e-15,
+      "endpoint_rms": 3.188578233370055e-16,
+      "clearance_margin": -0.0028669257957029785,
+      "maximum_refined_resolution_delta": 7.233796894823286e-15,
+      "covariance": {
+        "target_centroid": [
+          1.495980964169835,
+          0.142846435725724
+        ],
+        "achieved_centroid": [
+          1.4959809641698352,
+          0.142846435725724
+        ],
+        "centroid_shift": 2.220446049250313e-16,
+        "target_covariance": [
+          [
+            0.034290196353439086,
+            8.627355062037729e-05
+          ],
+          [
+            8.627355062037729e-05,
+            0.0026853015738929134
+          ]
+        ],
+        "achieved_covariance": [
+          [
+            0.03429019635343908,
+            8.627355062037867e-05
+          ],
+          [
+            8.627355062037867e-05,
+            0.0026853015738929143
+          ]
+        ],
+        "covariance_relative_frobenius": 2.111043727549294e-16,
+        "achieved_axis_ratio": 3.573625093446178,
+        "target_axis_angle_deg": 0.15640176174392195,
+        "achieved_axis_angle_deg": 0.15640176174392195,
+        "axis_angle_error_deg": 0.0,
+        "isotropy_rule": "omit angle if eigenvalue gap / largest < 0.05 or largest <=1e-20"
+      }
+    },
+    "dop853": {
+      "completed": 82,
+      "compared_pairs": 3321,
+      "expected_pairs": 3321,
+      "minimum": {
+        "i": 78,
+        "j": 79,
+        "distance": 0.023133073160911805,
+        "time": 1.9806419022127748,
+        "sampled_distance": 0.023133863830688262,
+        "overlap_start": 1.892861111111111,
+        "overlap_end": 2.0056944444444444,
+        "coarse_distance": 0.023133073160911875,
+        "near_minimum": true,
+        "refined_delta": 6.938893903907228e-17,
+        "i_terminated_before_T": false,
+        "j_terminated_before_T": false
+      },
+      "interval": "full_to_T",
+      "endpoint_max": 1.5524318321202758e-08,
+      "endpoint_rms": 4.928314626942772e-09,
+      "clearance_margin": -0.0028669268390881936,
+      "maximum_refined_resolution_delta": 7.382983113757291e-15,
+      "covariance": {
+        "target_centroid": [
+          1.495980964169835,
+          0.142846435725724
+        ],
+        "achieved_centroid": [
+          1.495980961883206,
+          0.1428464357143621
+        ],
+        "centroid_shift": 2.2866571138701483e-09,
+        "target_covariance": [
+          [
+            0.034290196353439086,
+            8.627355062037729e-05
+          ],
+          [
+            8.627355062037729e-05,
+            0.0026853015738929134
+          ]
+        ],
+        "achieved_covariance": [
+          [
+            0.03429019620114016,
+            8.627354795454185e-05
+          ],
+          [
+            8.627354795454185e-05,
+            0.002685301573947794
+          ]
+        ],
+        "covariance_relative_frobenius": 4.429243580402753e-09,
+        "achieved_axis_ratio": 3.5736250854640077,
+        "target_axis_angle_deg": 0.15640176174392195,
+        "achieved_axis_angle_deg": 0.15640175766517928,
+        "axis_angle_error_deg": 4.078742676938418e-09,
+        "isotropy_rule": "omit angle if eigenvalue gap / largest < 0.05 or largest <=1e-20"
+      }
+    }
+  },
+  "transfer_max": 1.552431809900306e-08,
+  "exact_vs_dop853_max": 5.159419567527525e-13,
+  "search": {
+    "allocation_sweeps": 6,
+    "candidate_scores": 16236,
+    "candidate_count": 2624
+  },
+  "case_id": "fish_p0.0340_s11_b16_w24",
+  "engine": "direct_particle_pinn",
+  "replay": "analytical_stokes_dop853",
+  "elapsed_seconds": 11.584009908999974
+}

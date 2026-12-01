@@ -1,0 +1,68 @@
+[
+  {
+    "N": 1,
+    "vertical_clean_mean": 9.530526084828894,
+    "vertical_clean_below5": 7,
+    "vertical_noisy_mean": 19.28920211586017,
+    "vertical_noisy_below5": 0,
+    "greedy_clean_mean": 6.692283347571518,
+    "greedy_clean_below5": 8,
+    "greedy_noisy_mean": 21.593571804272297,
+    "greedy_noisy_below5": 0
+  },
+  {
+    "N": 2,
+    "vertical_clean_mean": 8.449475267505589,
+    "vertical_clean_below5": 7,
+    "vertical_noisy_mean": 12.946867528184123,
+    "vertical_noisy_below5": 1,
+    "greedy_clean_mean": 6.633780244559526,
+    "greedy_clean_below5": 8,
+    "greedy_noisy_mean": 11.613590698977648,
+    "greedy_noisy_below5": 0
+  },
+  {
+    "N": 3,
+    "vertical_clean_mean": 8.295698146213113,
+    "vertical_clean_below5": 6,
+    "vertical_noisy_mean": 15.531192313198108,
+    "vertical_noisy_below5": 0,
+    "greedy_clean_mean": 6.5206208890496855,
+    "greedy_clean_below5": 8,
+    "greedy_noisy_mean": 11.449723253824724,
+    "greedy_noisy_below5": 0
+  },
+  {
+    "N": 4,
+    "vertical_clean_mean": 9.1076560570124,
+    "vertical_clean_below5": 5,
+    "vertical_noisy_mean": 16.425169994147353,
+    "vertical_noisy_below5": 0,
+    "greedy_clean_mean": 6.953688990536408,
+    "greedy_clean_below5": 8,
+    "greedy_noisy_mean": 10.819199814076953,
+    "greedy_noisy_below5": 0
+  },
+  {
+    "N": 5,
+    "vertical_clean_mean": 12.651922947179518,
+    "vertical_clean_below5": 3,
+    "vertical_noisy_mean": 16.741243885951064,
+    "vertical_noisy_below5": 0,
+    "greedy_clean_mean": 7.069289540262579,
+    "greedy_clean_below5": 8,
+    "greedy_noisy_mean": 9.640765836864025,
+    "greedy_noisy_below5": 4
+  },
+  {
+    "N": 6,
+    "vertical_clean_mean": 14.248764253582092,
+    "vertical_clean_below5": 1,
+    "vertical_noisy_mean": 16.76394519408037,
+    "vertical_noisy_below5": 0,
+    "greedy_clean_mean": 7.047939749397945,
+    "greedy_clean_below5": 8,
+    "greedy_noisy_mean": 9.401531315884109,
+    "greedy_noisy_below5": 4
+  }
+]

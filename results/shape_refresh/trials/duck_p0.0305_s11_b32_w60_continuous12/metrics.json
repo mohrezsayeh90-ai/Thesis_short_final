@@ -1,0 +1,139 @@
+{
+  "status": "rejected",
+  "reasons": [
+    "pinn_disk_overlap",
+    "dop853_disk_overlap"
+  ],
+  "target_time": 2.2810516690202856,
+  "event_tolerance": 1e-10,
+  "methods": {
+    "pinn": {
+      "completed": 100,
+      "compared_pairs": 4950,
+      "expected_pairs": 4950,
+      "minimum": {
+        "i": 59,
+        "j": 60,
+        "distance": 0.02385072466734123,
+        "time": 2.2660900507324775,
+        "sampled_distance": 0.02385332530031797,
+        "overlap_start": 2.2179361892134546,
+        "overlap_end": 2.2810516690202856,
+        "coarse_distance": 0.023850724667332773,
+        "near_minimum": true,
+        "refined_delta": 8.458511668862911e-15,
+        "i_terminated_before_T": false,
+        "j_terminated_before_T": false
+      },
+      "interval": "full_to_T",
+      "endpoint_max": 1.1102230246251565e-15,
+      "endpoint_rms": 2.1261907746511244e-16,
+      "clearance_margin": -0.0021492753326587677,
+      "maximum_refined_resolution_delta": 8.458511668862911e-15,
+      "covariance": {
+        "target_centroid": [
+          1.472931682501885,
+          0.13272849266109352
+        ],
+        "achieved_centroid": [
+          1.472931682501885,
+          0.13272849266109352
+        ],
+        "centroid_shift": 0.0,
+        "target_covariance": [
+          [
+            0.029921182413023713,
+            0.0037229062392104234
+          ],
+          [
+            0.0037229062392104234,
+            0.003395002366868084
+          ]
+        ],
+        "achieved_covariance": [
+          [
+            0.029921182413023707,
+            0.0037229062392104212
+          ],
+          [
+            0.0037229062392104212,
+            0.003395002366868084
+          ]
+        ],
+        "covariance_relative_frobenius": 2.4816236545364037e-16,
+        "achieved_axis_ratio": 3.2493801248801257,
+        "target_axis_angle_deg": 7.839629116607398,
+        "achieved_axis_angle_deg": 7.839629116607398,
+        "axis_angle_error_deg": 0.0,
+        "isotropy_rule": "omit angle if eigenvalue gap / largest < 0.05 or largest <=1e-20"
+      }
+    },
+    "dop853": {
+      "completed": 100,
+      "compared_pairs": 4950,
+      "expected_pairs": 4950,
+      "minimum": {
+        "i": 59,
+        "j": 60,
+        "distance": 0.023850724053515338,
+        "time": 2.266090050683233,
+        "sampled_distance": 0.023853324685638628,
+        "overlap_start": 2.2179361892134546,
+        "overlap_end": 2.2810516690202856,
+        "coarse_distance": 0.02385072405350662,
+        "near_minimum": true,
+        "refined_delta": 8.718720190259432e-15,
+        "i_terminated_before_T": false,
+        "j_terminated_before_T": false
+      },
+      "interval": "full_to_T",
+      "endpoint_max": 1.8250173941656192e-08,
+      "endpoint_rms": 4.420790970252987e-09,
+      "clearance_margin": -0.0021492759464846606,
+      "maximum_refined_resolution_delta": 8.718720190259432e-15,
+      "covariance": {
+        "target_centroid": [
+          1.472931682501885,
+          0.13272849266109352
+        ],
+        "achieved_centroid": [
+          1.4729316806499915,
+          0.1327284926661422
+        ],
+        "centroid_shift": 1.851900409334118e-09,
+        "target_covariance": [
+          [
+            0.029921182413023713,
+            0.0037229062392104234
+          ],
+          [
+            0.0037229062392104234,
+            0.003395002366868084
+          ]
+        ],
+        "achieved_covariance": [
+          [
+            0.029921181878733064,
+            0.0037229062043298016
+          ],
+          [
+            0.0037229062043298016,
+            0.0033950023661569835
+          ]
+        ],
+        "covariance_relative_frobenius": 1.755197598617153e-08,
+        "achieved_axis_ratio": 3.249380097067148,
+        "target_axis_angle_deg": 7.839629116607398,
+        "achieved_axis_angle_deg": 7.839629196708842,
+        "axis_angle_error_deg": 8.010144370018679e-08,
+        "isotropy_rule": "omit angle if eigenvalue gap / largest < 0.05 or largest <=1e-20"
+      }
+    }
+  },
+  "transfer_max": 1.8250173941909032e-08,
+  "exact_vs_dop853_max": 1.2270464575003268e-12,
+  "case_id": "duck_p0.0305_s11_b32_w60_continuous12",
+  "engine": "direct_particle_pinn",
+  "replay": "analytical_stokes_dop853",
+  "elapsed_seconds": 72.19419848799998
+}

@@ -1,0 +1,70 @@
+{
+  "rows": [
+    {
+      "angle": 0,
+      "admissible": false,
+      "score": null
+    },
+    {
+      "angle": 15,
+      "admissible": true,
+      "score": 69.61080939229102
+    },
+    {
+      "angle": 30,
+      "admissible": true,
+      "score": 59.37135170098081
+    },
+    {
+      "angle": 45,
+      "admissible": true,
+      "score": 45.89980400347449
+    },
+    {
+      "angle": 60,
+      "admissible": true,
+      "score": 39.71246852549309
+    },
+    {
+      "angle": 75,
+      "admissible": true,
+      "score": 36.66384047258649
+    },
+    {
+      "angle": 90,
+      "admissible": true,
+      "score": 36.61607661858389
+    },
+    {
+      "angle": 105,
+      "admissible": true,
+      "score": 27.133008717740164
+    },
+    {
+      "angle": 120,
+      "admissible": true,
+      "score": 7.741704397275146
+    },
+    {
+      "angle": 135,
+      "admissible": true,
+      "score": 3.0648287382556094
+    },
+    {
+      "angle": 150,
+      "admissible": true,
+      "score": 1.3449527967284898
+    },
+    {
+      "angle": 165,
+      "admissible": true,
+      "score": 0.38063268097818326
+    },
+    {
+      "angle": 180,
+      "admissible": false,
+      "score": null
+    }
+  ],
+  "best_angle": 15
+}

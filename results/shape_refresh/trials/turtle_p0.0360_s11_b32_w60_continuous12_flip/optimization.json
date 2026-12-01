@@ -1,0 +1,27 @@
+[
+  {
+    "sweep": 0,
+    "sampled_minimum": 0.02279304978547086,
+    "active": 20
+  },
+  {
+    "sweep": 1,
+    "sampled_minimum": 0.027021378546184305,
+    "active": 9
+  },
+  {
+    "sweep": 2,
+    "sampled_minimum": 0.027295096162279337,
+    "active": 4
+  },
+  {
+    "sweep": 3,
+    "sampled_minimum": 0.0272996698083484,
+    "active": 2
+  },
+  {
+    "sweep": 4,
+    "sampled_minimum": 0.027299932341734987,
+    "active": 0
+  }
+]

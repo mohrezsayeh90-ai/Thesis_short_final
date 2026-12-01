@@ -17,8 +17,25 @@
 
 \documentclass[oneside,a4paper,12pt]{book}
 
+\usepackage{pdflscape}
 \input{styles/common.tex}
 \input{styles/custom.tex}
+\usepackage{placeins}
+
+% Mark the Flow Reconstruction thesis revisions in the review PDF.
+\definecolor{FlowRevisionRed}{RGB}{0,0,0}
+\DeclareRobustCommand{\FlowRevision}[1]{#1}
+\newenvironment{FlowRevisionText}
+  {\par}
+  {\par}
+
+% A marker build supplies highlight coordinates to scripts/highlight_thesis.py.
+\ifdefined\ThesisReviewMarker
+  \definecolor{ReviewMarkerInk}{HTML}{000000}
+  \DeclareRobustCommand{\ReviewGold}[1]{{\color{ReviewMarkerInk}#1}}
+\else
+  \DeclareRobustCommand{\ReviewGold}[1]{#1}
+\fi
 
 \begin{document}
 
@@ -49,6 +66,10 @@
 
 % -------------------- Table of Contents --------------------
 
+% Allow three-digit Persian page numbers in the contents and lists.
+\makeatletter
+\renewcommand{\@pnumwidth}{1.8em}
+\makeatother
 \tableofcontents \newpage
 \listoftables \newpage
 \listoffigures \newpage

@@ -1,0 +1,122 @@
+[
+  {
+    "sweep": 0,
+    "sampled_minimum": 0.025128608432327518,
+    "active": 5
+  },
+  {
+    "sweep": 1,
+    "sampled_minimum": 0.025178991339479626,
+    "active": 4
+  },
+  {
+    "sweep": 2,
+    "sampled_minimum": 0.025224225982133537,
+    "active": 4
+  },
+  {
+    "sweep": 3,
+    "sampled_minimum": 0.025271321758969834,
+    "active": 4
+  },
+  {
+    "sweep": 4,
+    "sampled_minimum": 0.025272840233029656,
+    "active": 3
+  },
+  {
+    "sweep": 5,
+    "sampled_minimum": 0.02531970546574471,
+    "active": 5
+  },
+  {
+    "sweep": 6,
+    "sampled_minimum": 0.0253585420901465,
+    "active": 3
+  },
+  {
+    "sweep": 7,
+    "sampled_minimum": 0.025364655893944044,
+    "active": 4
+  },
+  {
+    "sweep": 8,
+    "sampled_minimum": 0.025401804998844858,
+    "active": 3
+  },
+  {
+    "sweep": 9,
+    "sampled_minimum": 0.02544309722637102,
+    "active": 5
+  },
+  {
+    "sweep": 10,
+    "sampled_minimum": 0.025443006494686112,
+    "active": 2
+  },
+  {
+    "sweep": 11,
+    "sampled_minimum": 0.02548229430730753,
+    "active": 5
+  },
+  {
+    "sweep": 12,
+    "sampled_minimum": 0.0254880849786275,
+    "active": 4
+  },
+  {
+    "sweep": 13,
+    "sampled_minimum": 0.025523560509396102,
+    "active": 4
+  },
+  {
+    "sweep": 14,
+    "sampled_minimum": 0.02552523066304628,
+    "active": 3
+  },
+  {
+    "sweep": 15,
+    "sampled_minimum": 0.025558698219446514,
+    "active": 4
+  },
+  {
+    "sweep": 16,
+    "sampled_minimum": 0.025591933454172544,
+    "active": 5
+  },
+  {
+    "sweep": 17,
+    "sampled_minimum": 0.02559185916904698,
+    "active": 2
+  },
+  {
+    "sweep": 18,
+    "sampled_minimum": 0.025623064737342525,
+    "active": 5
+  },
+  {
+    "sweep": 19,
+    "sampled_minimum": 0.025628444054105925,
+    "active": 4
+  },
+  {
+    "sweep": 20,
+    "sampled_minimum": 0.02565224402778195,
+    "active": 3
+  },
+  {
+    "sweep": 21,
+    "sampled_minimum": 0.025657564432014567,
+    "active": 4
+  },
+  {
+    "sweep": 22,
+    "sampled_minimum": 0.02568486526307432,
+    "active": 5
+  },
+  {
+    "sweep": 23,
+    "sampled_minimum": 0.025705197325472096,
+    "active": 3
+  }
+]

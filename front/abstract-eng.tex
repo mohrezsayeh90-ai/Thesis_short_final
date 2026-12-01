@@ -15,11 +15,16 @@ This thesis studies particle-motion prediction and design across several flow an
 A parametric physics-informed neural network predicts particle trajectories from release conditions and elapsed time in prescribed Poiseuille flow. The predicted terminal event type agreed with independent DOP853 integration for all 70 test cases. The learned trajectory map was used to design multiparticle release schedules, which were evaluated by independent replay and synchronized pairwise separation.
 
 Deep operator networks predict the flow field and magnetically driven motion.
+A geometry-conditioned operator predicted steady flow for varying wall shapes.
 Predictions were compared with finite-element references or independent integration.
 Two published benchmarks were used to assess dedicated neural particle solvers.
 The inverse flow studies reconstructed an inlet profile from timed trajectories or path geometry.
-The inverse magnetic study designed admissible excitation to reproduce a timed target trajectory.
+The inverse magnetic study designed admissible excitation from target path geometry.
 Performance was assessed by independent replay of the designed excitation.
+
+Channel geometry was designed to steer particles to prescribed outlet heights.
+Nine initial designs met the finite-element criterion directly, and six required coarse-mesh amplitude adjustment.
+All fifteen final designs met the stated criterion.
 
 \bigskip\noindent\textbf{Keywords}:
 Physics-informed neural networks, particle motion, release scheduling, operator learning, flow reconstruction, magnetic excitation

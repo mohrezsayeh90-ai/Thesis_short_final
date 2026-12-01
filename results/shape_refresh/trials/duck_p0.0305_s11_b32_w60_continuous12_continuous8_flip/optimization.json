@@ -1,0 +1,42 @@
+[
+  {
+    "sweep": 0,
+    "sampled_minimum": 0.023850752942020523,
+    "active": 5
+  },
+  {
+    "sweep": 1,
+    "sampled_minimum": 0.023856973200192245,
+    "active": 4
+  },
+  {
+    "sweep": 2,
+    "sampled_minimum": 0.023984791218413102,
+    "active": 5
+  },
+  {
+    "sweep": 3,
+    "sampled_minimum": 0.02410528953765163,
+    "active": 4
+  },
+  {
+    "sweep": 4,
+    "sampled_minimum": 0.02410851641872905,
+    "active": 3
+  },
+  {
+    "sweep": 5,
+    "sampled_minimum": 0.024235071362610345,
+    "active": 5
+  },
+  {
+    "sweep": 6,
+    "sampled_minimum": 0.024240243888314566,
+    "active": 4
+  },
+  {
+    "sweep": 7,
+    "sampled_minimum": 0.024373448524537055,
+    "active": 5
+  }
+]

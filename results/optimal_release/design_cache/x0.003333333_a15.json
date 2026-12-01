@@ -1,0 +1,82 @@
+{
+  "parabolic": {
+    "duration": 1.2,
+    "event": "horizon",
+    "final_position": [
+      3.3187271632854554,
+      0.6147650613533674
+    ]
+  },
+  "beta5": {
+    "duration": 1.2,
+    "event": "horizon",
+    "final_position": [
+      3.282999260257882,
+      0.602539636761648
+    ]
+  },
+  "skew_b3": {
+    "duration": 1.2,
+    "event": "horizon",
+    "final_position": [
+      3.341273744024576,
+      0.6212311943790629
+    ]
+  },
+  "flat30": {
+    "duration": 1.2,
+    "event": "horizon",
+    "final_position": [
+      3.338769011593167,
+      0.6209430681165922
+    ]
+  },
+  "twin_b3_r30": {
+    "duration": 1.2,
+    "event": "horizon",
+    "final_position": [
+      3.3226505605502408,
+      0.6163511198368655
+    ]
+  },
+  "shoulder": {
+    "duration": 1.2,
+    "event": "horizon",
+    "final_position": [
+      3.326251689770321,
+      0.6172403637203413
+    ]
+  },
+  "mixed": {
+    "duration": 1.2,
+    "event": "horizon",
+    "final_position": [
+      3.2890791059377116,
+      0.605178656008775
+    ]
+  },
+  "waves3_r30": {
+    "duration": 1.2,
+    "event": "horizon",
+    "final_position": [
+      3.3023137354634935,
+      0.6098049153222594
+    ]
+  },
+  "lobes4_r30": {
+    "duration": 1.2,
+    "event": "horizon",
+    "final_position": [
+      3.3020770006522193,
+      0.6093100366896708
+    ]
+  },
+  "nine30": {
+    "duration": 1.2,
+    "event": "horizon",
+    "final_position": [
+      3.3186140202021486,
+      0.6147397614181725
+    ]
+  }
+}

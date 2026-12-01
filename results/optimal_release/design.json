@@ -1,0 +1,352 @@
+{
+  "checkpoint_sha256": "e46687f8d50818329072eca1af7c70136fb9e3d314207f89e9427ccc140dfbf9",
+  "speed": 6,
+  "stokes": 0.42,
+  "initial_y": 0,
+  "time_samples": 81,
+  "noise_std": 0.0002,
+  "prior_std": 0.1,
+  "profiles": [
+    "parabolic",
+    "beta5",
+    "skew_b3",
+    "flat30",
+    "twin_b3_r30",
+    "shoulder",
+    "mixed",
+    "waves3_r30",
+    "lobes4_r30",
+    "nine30"
+  ],
+  "fractions": [
+    0.001,
+    0.0033333333333333335,
+    0.01,
+    0.016666666666666666,
+    0.03333333333333333,
+    0.05,
+    0.1,
+    0.2,
+    0.3333333333333333,
+    0.5,
+    0.8
+  ],
+  "angle_scan_x_over_L": 0.03333333333333333,
+  "angle_reference": "positive downstream x axis",
+  "criterion": "Arithmetic mean relative inlet L2 error over ten benchmark profiles, after each track-only inverse fit.",
+  "selection": "Greedy minimum arithmetic mean inlet error over the ten benchmark profiles, noisy screening with 400 iterations; angle and location scans, direction recheck near the inlet, then conditional additions.",
+  "nominal_projection": "The ten benchmark inlet profiles, projected on the 30-mode inverse representation",
+  "reference_reynolds": 30,
+  "selected": [
+    {
+      "N": 1,
+      "angle": 90,
+      "x_over_L": 0.01,
+      "mean_screen_error": 0.14588421262500476
+    },
+    {
+      "N": 2,
+      "angle": 90,
+      "x_over_L": 0.0033333333333333335,
+      "mean_screen_error": 0.11062946741839927
+    },
+    {
+      "N": 3,
+      "angle": 90,
+      "x_over_L": 0.001,
+      "mean_screen_error": 0.10349257517960453
+    },
+    {
+      "N": 4,
+      "angle": 90,
+      "x_over_L": 0.05,
+      "mean_screen_error": 0.09861158165008828
+    },
+    {
+      "N": 5,
+      "angle": 90,
+      "x_over_L": 0.016666666666666666,
+      "mean_screen_error": 0.0942120825806158
+    },
+    {
+      "N": 6,
+      "angle": 90,
+      "x_over_L": 0.03333333333333333,
+      "mean_screen_error": 0.09560777618475833
+    }
+  ],
+  "limitation": "Local information and a finite candidate grid; not a global optimum or held-out profile test",
+  "vertical_baseline": [
+    0.03333333333333333,
+    0.05,
+    0.1,
+    0.13333333333333333,
+    0.2,
+    0.3333333333333333
+  ],
+  "information_only_selected": [
+    {
+      "N": 1,
+      "angle": 15,
+      "x_over_L": 0.001,
+      "score": 73.1367412568687,
+      "gain": 73.1367412568687,
+      "candidate_scores": [
+        {
+          "x_over_L": 0.001,
+          "score": 73.1367412568687
+        },
+        {
+          "x_over_L": 0.0033333333333333335,
+          "score": 72.90568428903738
+        },
+        {
+          "x_over_L": 0.01,
+          "score": 72.21184458303932
+        },
+        {
+          "x_over_L": 0.016666666666666666,
+          "score": 71.48035903547488
+        },
+        {
+          "x_over_L": 0.03333333333333333,
+          "score": 69.61080939229102
+        },
+        {
+          "x_over_L": 0.05,
+          "score": 67.80646701179627
+        },
+        {
+          "x_over_L": 0.1,
+          "score": 63.009596292181186
+        },
+        {
+          "x_over_L": 0.2,
+          "score": 55.19489844653056
+        },
+        {
+          "x_over_L": 0.3333333333333333,
+          "score": 47.250564180929786
+        },
+        {
+          "x_over_L": 0.5,
+          "score": 33.11920931401636
+        },
+        {
+          "x_over_L": 0.8,
+          "score": 10.064162156588278
+        }
+      ]
+    },
+    {
+      "N": 2,
+      "angle": 15,
+      "x_over_L": 0.1,
+      "score": 89.95427018044298,
+      "gain": 16.817528923574272,
+      "candidate_scores": [
+        {
+          "x_over_L": 0.0033333333333333335,
+          "score": 82.23196179422135
+        },
+        {
+          "x_over_L": 0.01,
+          "score": 84.85615468323331
+        },
+        {
+          "x_over_L": 0.016666666666666666,
+          "score": 86.21553853209731
+        },
+        {
+          "x_over_L": 0.03333333333333333,
+          "score": 88.09554999314494
+        },
+        {
+          "x_over_L": 0.05,
+          "score": 89.06236006760807
+        },
+        {
+          "x_over_L": 0.1,
+          "score": 89.95427018044298
+        },
+        {
+          "x_over_L": 0.2,
+          "score": 89.11914301668146
+        },
+        {
+          "x_over_L": 0.3333333333333333,
+          "score": 88.40930457772848
+        },
+        {
+          "x_over_L": 0.5,
+          "score": 82.48989288382232
+        },
+        {
+          "x_over_L": 0.8,
+          "score": 75.42032794421735
+        }
+      ]
+    },
+    {
+      "N": 3,
+      "angle": 15,
+      "x_over_L": 0.3333333333333333,
+      "score": 99.52509147180754,
+      "gain": 9.570821291364567,
+      "candidate_scores": [
+        {
+          "x_over_L": 0.0033333333333333335,
+          "score": 96.35084126255484
+        },
+        {
+          "x_over_L": 0.01,
+          "score": 98.06613848501841
+        },
+        {
+          "x_over_L": 0.016666666666666666,
+          "score": 98.6389763340621
+        },
+        {
+          "x_over_L": 0.03333333333333333,
+          "score": 98.86500379690453
+        },
+        {
+          "x_over_L": 0.05,
+          "score": 98.42650957355565
+        },
+        {
+          "x_over_L": 0.2,
+          "score": 99.00220857916742
+        },
+        {
+          "x_over_L": 0.3333333333333333,
+          "score": 99.52509147180754
+        },
+        {
+          "x_over_L": 0.5,
+          "score": 94.82599140261222
+        },
+        {
+          "x_over_L": 0.8,
+          "score": 90.61614838193252
+        }
+      ]
+    },
+    {
+      "N": 4,
+      "angle": 15,
+      "x_over_L": 0.03333333333333333,
+      "score": 107.53854412576113,
+      "gain": 8.013452653953593,
+      "candidate_scores": [
+        {
+          "x_over_L": 0.0033333333333333335,
+          "score": 105.24266924459262
+        },
+        {
+          "x_over_L": 0.01,
+          "score": 106.88164121878114
+        },
+        {
+          "x_over_L": 0.016666666666666666,
+          "score": 107.40667501718386
+        },
+        {
+          "x_over_L": 0.03333333333333333,
+          "score": 107.53854412576113
+        },
+        {
+          "x_over_L": 0.05,
+          "score": 107.0593743513851
+        },
+        {
+          "x_over_L": 0.2,
+          "score": 104.94737821792403
+        },
+        {
+          "x_over_L": 0.5,
+          "score": 101.3370313292043
+        },
+        {
+          "x_over_L": 0.8,
+          "score": 99.69987031343828
+        }
+      ]
+    },
+    {
+      "N": 5,
+      "angle": 15,
+      "x_over_L": 0.2,
+      "score": 112.27770660002167,
+      "gain": 4.739162474260539,
+      "candidate_scores": [
+        {
+          "x_over_L": 0.0033333333333333335,
+          "score": 111.50517183519284
+        },
+        {
+          "x_over_L": 0.01,
+          "score": 111.7150990805934
+        },
+        {
+          "x_over_L": 0.016666666666666666,
+          "score": 111.48297636408589
+        },
+        {
+          "x_over_L": 0.05,
+          "score": 110.81574610443636
+        },
+        {
+          "x_over_L": 0.2,
+          "score": 112.27770660002167
+        },
+        {
+          "x_over_L": 0.5,
+          "score": 109.20827480855773
+        },
+        {
+          "x_over_L": 0.8,
+          "score": 107.68407081714125
+        }
+      ]
+    },
+    {
+      "N": 6,
+      "angle": 15,
+      "x_over_L": 0.01,
+      "score": 116.12754139817643,
+      "gain": 3.8498347981547596,
+      "candidate_scores": [
+        {
+          "x_over_L": 0.0033333333333333335,
+          "score": 115.93736077972483
+        },
+        {
+          "x_over_L": 0.01,
+          "score": 116.12754139817643
+        },
+        {
+          "x_over_L": 0.016666666666666666,
+          "score": 115.89844699378928
+        },
+        {
+          "x_over_L": 0.05,
+          "score": 115.15971144734522
+        },
+        {
+          "x_over_L": 0.5,
+          "score": 113.61788464477156
+        },
+        {
+          "x_over_L": 0.8,
+          "score": 112.38940128346606
+        }
+      ]
+    }
+  ],
+  "screening_noise_std": 0.0002,
+  "screening_limitations": "Same benchmark ensemble is used for offline design and assessment; local optimization and a finite release grid.",
+  "information_criterion": "Mean logdet(I + sum J.T J * prior_std^2/noise_std^2), local integral-residual sensitivity",
+  "offline_benchmark_design": true,
+  "verification_noise_initialization": 91027
+}

@@ -1,0 +1,26 @@
+{
+  "checkpoint_sha256": "e46687f8d50818329072eca1af7c70136fb9e3d314207f89e9427ccc140dfbf9",
+  "step": 314000,
+  "reynolds": 30,
+  "length_over_H": 5,
+  "release_x_over_H": [
+    0.16666666666666666,
+    0.25,
+    0.5
+  ],
+  "release_y_over_H": 0,
+  "initial_velocity_over_Uref": [
+    0,
+    6
+  ],
+  "stokes_time": 0.42,
+  "samples_per_track": 81,
+  "noise_std_over_H": [
+    0,
+    0.0002
+  ],
+  "profile_representation": "30 cosine log-shape modes on the existing 65-node positive spline",
+  "selection": "Smallest fitting objective among positive candidates; no extra trajectories or true-profile selection",
+  "optimizer": "L-BFGS-B; coarse 8 modes then 30 modes; two fine starts; 1000 iterations",
+  "unknowns": "Inlet shape and mean speed, with Re=30*mean_speed"
+}

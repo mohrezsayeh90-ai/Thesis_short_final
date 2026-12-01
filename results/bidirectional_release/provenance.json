@@ -1,0 +1,17 @@
+{
+  "parent_commit": "136fa34f553a63e4a6ce27f092a25876d20a0572",
+  "checkpoint_sha256": "e46687f8d50818329072eca1af7c70136fb9e3d314207f89e9427ccc140dfbf9",
+  "model_revision": "f6b8690059716e809c2dac27c8715e65fcb1d267",
+  "reference_revision": "92897a6962e537a4bea88042609be102095db037",
+  "noise_std": 0.0002,
+  "stokes": 0.42,
+  "reference_reynolds": 30,
+  "initial_vx": 0,
+  "hard_case": "nine30",
+  "hard_case_x_over_L": 0.001,
+  "candidate_count": 84,
+  "screened_fits": 489,
+  "final_new_fits": 160,
+  "selected_iteration_limit_count": 109,
+  "assumptions": "Known time, initial state and exact endpoints; Gaussian interior noise redrawn if outside physical domain; independent one-way point particles."
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "N": 1,
+    "x_over_L": 0.01,
+    "angle": 90,
+    "event": "opposite_wall",
+    "duration": 0.21229367256648057,
+    "final_position": [
+      0.09803001598355233,
+      1.0
+    ]
+  },
+  {
+    "N": 2,
+    "x_over_L": 0.0033333333333333335,
+    "angle": 90,
+    "event": "opposite_wall",
+    "duration": 0.21231883639054003,
+    "final_position": [
+      0.0647051858171955,
+      0.9999999999999999
+    ]
+  },
+  {
+    "N": 3,
+    "x_over_L": 0.001,
+    "angle": 90,
+    "event": "opposite_wall",
+    "duration": 0.21233448860715493,
+    "final_position": [
+      0.053038897063647415,
+      1.0
+    ]
+  },
+  {
+    "N": 4,
+    "x_over_L": 0.05,
+    "angle": 90,
+    "event": "opposite_wall",
+    "duration": 0.21232605210621652,
+    "final_position": [
+      0.29806585818702996,
+      1.0
+    ]
+  },
+  {
+    "N": 5,
+    "x_over_L": 0.016666666666666666,
+    "angle": 90,
+    "event": "opposite_wall",
+    "duration": 0.2122978002397455,
+    "final_position": [
+      0.13137339552493846,
+      1.0
+    ]
+  },
+  {
+    "N": 6,
+    "x_over_L": 0.03333333333333333,
+    "angle": 90,
+    "event": "opposite_wall",
+    "duration": 0.21231836907955043,
+    "final_position": [
+      0.21472512158370888,
+      0.9999999999999999
+    ]
+  }
+]
