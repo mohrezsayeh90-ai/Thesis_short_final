@@ -19,7 +19,7 @@ CHECKPOINT_SHA = "722df80b9524c2fc517a2a8d01360f2f5da62a6d895b7e090dcd0b02e13fad
 METRICS = (
     ("velocity_l2", r"Velocity vector $\mathbf{U}^*$", "بردار سرعت", 3.5, 1),
     ("u_l2", r"Axial velocity $u^*$", "سرعت محوری", 3.5, 1),
-    ("v_l2", r"Transverse velocity $v^*$", "سرعت عرضی", 30, 10),
+    ("v_rmse", r"Transverse velocity $v^*$", "سرعت عرضی", 1.5, .5),
     ("pressure_l2", r"Pressure $p^*$", "فشار", 3.5, 1),
 )
 OTHER = "#176478"
@@ -46,23 +46,38 @@ def load_report(directory):
     if descriptions["1"]["title"] != "Straight channel" or descriptions["16"]["title"] != "Random spline replacement":
         raise ValueError("Unexpected geometry at case 1 or case 16")
 
+    transverse = json.loads((directory / "presentation-transverse-rmse.json").read_text())
+    if (transverse["checkpoint_sha256"] != CHECKPOINT_SHA
+            or set(transverse["cases"]) != {row["case"] for row in cases}):
+        raise ValueError("Normalized transverse errors do not match the cohort")
+    for row in cases:
+        row["v_rmse"] = transverse["cases"][row["case"]]["rmse"]
+
     summary = {}
     for key, *_ in METRICS:
-        missing = [row["case"] for row in cases if row[key] is None]
-        if missing != (["1"] if key == "v_l2" else []):
+        archive_key = "v_l2" if key == "v_rmse" else key
+        missing = [row["case"] for row in cases if row[archive_key] is None]
+        if missing != (["1"] if archive_key == "v_l2" else []):
             raise ValueError(f"Unexpected undefined values for {key}: {missing}")
-        valid = [row for row in cases if row[key] is not None]
+        valid = [row for row in cases if row[archive_key] is not None]
         groups = {
-            "all20": [row[key] for row in valid],
-            "hard12": [row[key] for row in valid if row["hard"]],
+            "all20": [row[archive_key] for row in valid],
+            "hard12": [row[archive_key] for row in valid if row["hard"]],
         }
         for group, data in groups.items():
             archived = report[group]
-            if (len(data) != archived[f"{key}_valid_count"]
+            if (len(data) != archived[f"{archive_key}_valid_count"]
                     or not all(isfinite(value) and value >= 0 for value in data)
-                    or not isclose(median(data), archived[f"{key}_median"], rel_tol=1e-12)
-                    or not isclose(max(data), archived[f"{key}_max"], rel_tol=1e-12)):
+                    or not isclose(median(data), archived[f"{archive_key}_median"], rel_tol=1e-12)
+                    or not isclose(max(data), archived[f"{archive_key}_max"], rel_tol=1e-12)):
                 raise ValueError(f"Archived {group} summary disagrees with {key} case data")
+        if key == "v_rmse":
+            groups = {
+                "all20": [row[key] for row in cases],
+                "hard12": [row[key] for row in cases if row["hard"]],
+            }
+            if not all(isfinite(value) and value >= 0 for value in groups["all20"]):
+                raise ValueError("Invalid transverse velocity RMSE")
         summary[key] = tuple(100 * value for data in groups.values() for value in (median(data), max(data)))
     return cases, summary
 
@@ -82,9 +97,8 @@ def render(cases, summary, output):
             points = [(int(row["case"]), 100 * row[key]) for row in cases if row[key] is not None and row["hard"] == is_curved]
             ids, values = zip(*points, strict=True)
             ax.scatter(ids, values, c=color, marker=marker, s=22, edgecolor="white", linewidth=.35, zorder=3)
-        if key == "v_l2":
-            ax.text(1, .83, "01  Undefined", color=MEDIAN, fontsize=8, transform=ax.get_xaxis_transform())
-        ax.set(xlim=(.35, 20.65), ylim=(0, ymax), xticks=range(1, 21), ylabel="Relative error (%)")
+        ylabel = "RMSE / inlet mean speed (%)" if key == "v_rmse" else "Relative error (%)"
+        ax.set(xlim=(.35, 20.65), ylim=(0, ymax), xticks=range(1, 21), ylabel=ylabel)
         ax.yaxis.set_major_locator(MultipleLocator(spacing))
         ax.tick_params(axis="x", labelbottom=True, labelsize=7.5, length=2)
         ax.tick_params(axis="y", labelsize=8.5, length=2.5)

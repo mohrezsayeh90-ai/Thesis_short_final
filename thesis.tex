@@ -44,6 +44,10 @@
   \DeclareRobustCommand{\ReviewConcern}[1]{#1}
 \fi
 
+% Balance XeTeX's color stack inside an inline RTL box.
+\DeclareRobustCommand{\TransverseRevision}[1]{\leavevmode\vbox{{\color{red}\hbox{\beginR#1\endR}}}}
+\newcommand{\TransverseRevisionParagraph}[1]{\par{\color{red}#1\par}}
+
 \begin{document}
 
 

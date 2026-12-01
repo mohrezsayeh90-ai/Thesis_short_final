@@ -1,0 +1,106 @@
+{
+  "source_revision": "8b0e1f8ffdf54e2915ec107cc5593955ab6ebaa4",
+  "checkpoint_sha256": "722df80b9524c2fc517a2a8d01360f2f5da62a6d895b7e090dcd0b02e13fad62",
+  "cases": {
+    "1": {
+      "rmse": 0.00038976523116812477,
+      "source": "reports/adam_next50k_comparison/cases/01_straight/fields.npz",
+      "sha256": "3ccea2dd6e4be0f4557cace30e964f0f201f87a33c8677fdce02c391c553c010"
+    },
+    "2": {
+      "rmse": 0.0007960367610392971,
+      "source": "reports/adam_next50k_comparison/cases/02_mild_constriction/fields.npz",
+      "sha256": "ff3a3487532e714d79998f866c23141c916defc6732ef7fa3e446e2ccb62f88b"
+    },
+    "3": {
+      "rmse": 0.0007855535716413235,
+      "source": "reports/adam_next50k_comparison/cases/03_moderate_constriction/fields.npz",
+      "sha256": "1b90ce5e54a16731df0af1ec6c06a0e7f4bb6d65541e715845f6f19a7266927a"
+    },
+    "4": {
+      "rmse": 0.001382515858937613,
+      "source": "reports/adam_next50k_comparison/cases/04_expansion/fields.npz",
+      "sha256": "3481eec89573fbe76518c8655a1f09ba4b603645d6c8ef616437c15bbbbf2720"
+    },
+    "5": {
+      "rmse": 0.002283232048822329,
+      "source": "reports/adam_next50k_comparison/cases/05_bottom_bump/fields.npz",
+      "sha256": "f1f84ce9b32bf6b7a945ed8d99f5c4f9a427a7c7e3f929389ec486e81242cb1c"
+    },
+    "6": {
+      "rmse": 0.003280811213672555,
+      "source": "reports/adam_next50k_comparison/cases/06_top_bump/fields.npz",
+      "sha256": "27a7f49daf66c03bc54db95b07587ebc5b3c7dbb53938d674f5ed04a8e22744f"
+    },
+    "7": {
+      "rmse": 0.003696822962545546,
+      "source": "reports/adam_next50k_comparison/cases/07_centerline_bend/fields.npz",
+      "sha256": "b66b840e7c6a9a2bbec85a178f54bdbc166c71c53b79cc090ad71c0228459264"
+    },
+    "8": {
+      "rmse": 0.004926671128024322,
+      "source": "reports/adam_next50k_comparison/cases/08_s_bend/fields.npz",
+      "sha256": "a8f6385f5e7332b129eec9fcad2c59ef88b4279e0e902e14d22ba90b8690b13d"
+    },
+    "9": {
+      "rmse": 0.0020709019455844024,
+      "source": "reports/adam_next50k_comparison/cases/09_double_constriction/fields.npz",
+      "sha256": "3894a95f7f83866d7fcc2890adb9589f99ed115e9bdaa66270b373ebe0aab71a"
+    },
+    "10": {
+      "rmse": 0.0034223046678777645,
+      "source": "reports/adam_next50k_comparison/cases/10_constriction_expansion/fields.npz",
+      "sha256": "50b6f7919b309c2119dce1e21c06e960135a7d89ab2bb69ad6e37842c1036702"
+    },
+    "11": {
+      "rmse": 0.004491968127520862,
+      "source": "reports/adam_next50k_comparison/cases/11_staggered_walls/fields.npz",
+      "sha256": "0740b9012ff524e8889ff26dc62f64fb70269f78ab7ffb0cf4a7e27558d8fe26"
+    },
+    "12": {
+      "rmse": 0.003996966796504824,
+      "source": "reports/adam_next50k_comparison/cases/12_triple_constriction/fields.npz",
+      "sha256": "1319693be5744d5ae80cece059dadbaab57f6b945aad673353b27e034c58f09a"
+    },
+    "13": {
+      "rmse": 0.007139528433820337,
+      "source": "reports/adam_next50k_comparison/cases/13_oscillating_gap/fields.npz",
+      "sha256": "bdb09934928d0bc2c3f0b71f37dd15dfa3db1d71ab3b43898217e320e716c25b"
+    },
+    "14": {
+      "rmse": 0.01151789710806365,
+      "source": "reports/adam_next50k_comparison/cases/14_oscillating_walls/fields.npz",
+      "sha256": "c577c28117fd655bd6e2c31eac47814a29e4c7c0ac7a9a3901d009fc5088448b"
+    },
+    "15": {
+      "rmse": 0.010942607630906643,
+      "source": "reports/adam_next50k_comparison/cases/15_mixed_independent/fields.npz",
+      "sha256": "57a4bbd5c55226bee27fd3fbf0a48ea04b9bcd49b6d6bbecbab292a1e76469e7"
+    },
+    "16": {
+      "rmse": 0.0010160249525515872,
+      "source": "random-replacement-fields.npz",
+      "sha256": "bb624ac50de4eb512aa3c40b306bc422a77707720bb49a67389a33b2a8892cfe"
+    },
+    "17": {
+      "rmse": 0.01025535569552688,
+      "source": "reports/adam_next50k_comparison/cases/17_chirped_wave/fields.npz",
+      "sha256": "2899e5bef153c6cd686bc490f61fa88d91f43723a4f2e83a2483b4b331c91946"
+    },
+    "18": {
+      "rmse": 0.001130647149557564,
+      "source": "reports/adam_next50k_comparison/cases/18_stepped_s_bend/fields.npz",
+      "sha256": "51c373b2b50d223e7a65a383be37323d439c3ec9358944b8e2c25281063b45e8"
+    },
+    "19": {
+      "rmse": 0.004567160491165841,
+      "source": "reports/adam_next50k_comparison/cases/19_random_spline/fields.npz",
+      "sha256": "c7ca684911192fb0ad1e561002add058d8b0e13e1c277a89527e403732d126ce"
+    },
+    "20": {
+      "rmse": 0.011629990859451973,
+      "source": "reports/adam_next50k_comparison/cases/20_random_fourier/fields.npz",
+      "sha256": "d3858f17d3d6b4feaf04e8b96cda588fa88241d80a031fe739dd0319439c497b"
+    }
+  }
+}
