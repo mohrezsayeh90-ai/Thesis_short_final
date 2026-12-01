@@ -3,8 +3,8 @@
   "samples_per_phase": 1000,
   "sampling": "Uniform pooled rows without replacement",
   "condition_selection": "Existing aggregate relative L2 velocity and pressure <=5%; path position L2 <=5%",
-  "field_error": "100*abs(pred-ref)/S; shared S=max(norm(reference velocity)) for u,v; S=max(abs(reference pressure)) for p, per condition",
-  "field_joint": "RMS of the three full-scale component errors per sampled point",
+  "field_error": "100*abs(pred-ref)/S; S=max(norm(reference velocity)) for u; S=U_in for v (1 in these dimensionless fields); S=max(abs(reference pressure)) for p, per condition",
+  "field_joint": "RMS of the three normalized component errors per sampled point",
   "path_joint": "100*norm(pred-ref)/max(norm(reference)) per condition in dimensionless coordinates",
   "bins": "Nine equal-width central bins up to pooled percentile 98, then one unbounded tail bin",
   "phases": [
@@ -16,7 +16,7 @@
           "points": 7081,
           "scales": [
             1.4978278534577643,
-            1.4978278534577643,
+            1.0,
             1.3712022746405912
           ],
           "source": "validation/flow_refresh_314000/forward/flat.npz",
@@ -41,7 +41,7 @@
           "points": 1144,
           "scales": [
             1.8059723707528725,
-            1.8059723707528725,
+            1.0,
             2.4850017684507106
           ],
           "source": "validation/wall_geometry_442400/selected-fields.npz",
@@ -52,7 +52,7 @@
           "points": 1146,
           "scales": [
             1.9188299649524403,
-            1.9188299649524403,
+            1.0,
             2.7171146883011605
           ],
           "source": "validation/wall_geometry_442400/selected-fields.npz",
@@ -63,7 +63,7 @@
           "points": 1146,
           "scales": [
             1.7506166235800222,
-            1.7506166235800222,
+            1.0,
             2.214310567022334
           ],
           "source": "validation/wall_geometry_442400/selected-fields.npz",
@@ -74,7 +74,7 @@
           "points": 1151,
           "scales": [
             1.5576937658006074,
-            1.5576937658006074,
+            1.0,
             2.0704341645720223
           ],
           "source": "validation/wall_geometry_442400/selected-fields.npz",
@@ -85,7 +85,7 @@
           "points": 1148,
           "scales": [
             2.1052000252876653,
-            2.1052000252876653,
+            1.0,
             2.765930798340735
           ],
           "source": "validation/wall_geometry_442400/selected-fields.npz",

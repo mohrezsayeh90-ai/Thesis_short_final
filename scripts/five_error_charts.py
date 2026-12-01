@@ -28,8 +28,9 @@ def csv_file(path, rows):
 def full_scale_errors(reference, prediction, paths):
     scale = np.max(np.abs(reference), axis=0)
     if not paths:
-        velocity_scale = np.linalg.norm(reference[:, :2], axis=1).max()
-        scale[:2] = velocity_scale
+        scale[0] = np.linalg.norm(reference[:, :2], axis=1).max()
+        # The archived fields use the mean inlet velocity as their velocity unit.
+        scale[1] = 1.0
     if np.any(scale <= 0):
         raise ValueError('A component has zero full-scale reference.')
     components = 100 * np.abs(prediction - reference) / scale
@@ -92,8 +93,9 @@ def chart(name, title, series, selection):
                                 upper_percent=float(edges[j+1]) if np.isfinite(edges[j+1]) else '',
                                 count=int(count)))
     suffix = f' × 10^{exponent}' if exponent else ''
+    x_label = 'Full-scale normalized error' if len(series) == 1 else 'Normalized error'
     ax.set(title=title + '\n' + selection, ylabel='Sample count',
-           xlabel=f'Full-scale normalized error (%{suffix})',
+           xlabel=f'{x_label} (%{suffix})',
            xticks=np.arange(10), xticklabels=labels, ylim=(0, 1150))
     ax.tick_params(axis='x', labelrotation=35)
     ax.grid(axis='y', alpha=.2)
@@ -151,10 +153,10 @@ def main():
     magnetic = phase('magnetic_paths', magnetic_cases, ['X', 'Z'], rng)
     records = []
     records += chart('01_inlet', 'Variable inlet field',
-                     [(q, inlet['errors'][:, i]) for i, q in enumerate(inlet['components'])],
+                     [(q if q != 'v' else r'$v$ (scaled by $U_{\mathrm{in}}$)', inlet['errors'][:, i]) for i, q in enumerate(inlet['components'])],
                      '1000 unique points · selected near-flat inlet, Re 70')
     records += chart('02_wall', 'Variable-wall fields',
-                     [(q, wall['errors'][:, i]) for i, q in enumerate(wall['components'])],
+                     [(q if q != 'v' else r'$v$ (scaled by $U_{\mathrm{in}}$)', wall['errors'][:, i]) for i, q in enumerate(wall['components'])],
                      '1000 unique pooled points · five selected geometries')
     records += chart('03_flow_paths', 'Particle paths in variable-inlet flow',
                      [('Position', flow['joint'])], '1000 unique pooled path–time pairs · three inlet profiles')
@@ -163,12 +165,12 @@ def main():
     records += chart('05_comparison', 'Selected-phase comparison',
                      [('Inlet combined', inlet['joint']), ('Wall combined', wall['joint']),
                       ('Flow position', flow['joint']), ('Magnetic position', magnetic['joint'])],
-                     'The same 1000 sampled points per phase')
+                     r'The same 1000 sampled points per phase · field $v$ scaled by $U_{\mathrm{in}}$')
     phases = [inlet, wall, flow, magnetic]
     manifest = dict(seed=SEED, samples_per_phase=N, sampling='Uniform pooled rows without replacement',
                     condition_selection='Existing aggregate relative L2 velocity and pressure <=5%; path position L2 <=5%',
-                    field_error='100*abs(pred-ref)/S; shared S=max(norm(reference velocity)) for u,v; S=max(abs(reference pressure)) for p, per condition',
-                    field_joint='RMS of the three full-scale component errors per sampled point',
+                    field_error='100*abs(pred-ref)/S; S=max(norm(reference velocity)) for u; S=U_in for v (1 in these dimensionless fields); S=max(abs(reference pressure)) for p, per condition',
+                    field_joint='RMS of the three normalized component errors per sampled point',
                     path_joint='100*norm(pred-ref)/max(norm(reference)) per condition in dimensionless coordinates',
                     bins='Nine equal-width central bins up to pooled percentile 98, then one unbounded tail bin',
                     phases=[{k: v for k, v in phase.items() if k not in ['errors', 'joint']} for phase in phases])
