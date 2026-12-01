@@ -37,6 +37,13 @@
   \DeclareRobustCommand{\ReviewGold}[1]{#1}
 \fi
 
+% Review markers are rendered as yellow bands by scripts/highlight_review.py.
+\ifdefined\ReviewConcernMarker
+  \DeclareRobustCommand{\ReviewConcern}[1]{{\color[RGB]{140,91,0}#1}}
+\else
+  \DeclareRobustCommand{\ReviewConcern}[1]{#1}
+\fi
+
 \begin{document}
 
 
