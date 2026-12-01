@@ -439,6 +439,15 @@ $10$ & چهارنوسانی & $30$ & $2.321\%$ & \ReviewConcern{$41.982\%$} & $0
 \label{fig:results-forward-flat70}
 \end{figure}
 این نمونهٔ تکمیلی به مقایسهٔ مستقیم میدان با ورودی معلوم تعلق دارد. خطای آن از خطای بازسازی وارون پروفایل متمایز است.
+
+شکل~\ref{fig:inlet-field-error-hist} فراوانی خطا را در هزار نقطهٔ تصادفی از همین ورودی مرکز تخت نشان می‌دهد. خطای مطلق $u$ بر بیشینهٔ اندازهٔ سرعت مرجع و خطای $v$ بر سرعت متوسط ورودی تقسیم شد. مقیاس فشار، بیشینهٔ قدرمطلق فشار مرجع است.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.95\linewidth]{figs/five_error_charts/01_inlet.pdf}
+\caption{فراوانی خطای نقطه‌ای $u$، $v$ و $p$ نسبت به اجزای محدود برای ورودی مرکز تخت در رینولدز $70$.}
+\label{fig:inlet-field-error-hist}
+\end{figure}
 \begin{landscape}
 \begin{figure}[!ht]
 \centering
@@ -457,6 +466,15 @@ $10$ & چهارنوسانی & $30$ & $2.321\%$ & \ReviewConcern{$41.982\%$} & $0
 \end{figure}
 \end{landscape}
 
+
+شکل~\ref{fig:flow-path-error-hist} خطای مکان را در هزار زوج مسیر و زمان منتخب نشان می‌دهد. مسیرها برای پروفایل‌های مرکز تخت، بتا و نامتقارن روی میدان شبکه و میدان اجزای محدود بازپخش شدند. اندازهٔ اختلاف مکان بی‌بعد بر بیشینهٔ اندازهٔ مکان مرجع در همان حالت تقسیم شد.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.95\linewidth]{figs/five_error_charts/03_flow_paths.pdf}
+\caption{فراوانی خطای نرمال‌شدهٔ مکان ذره در جریان با سه پروفایل ورودی منتخب.}
+\label{fig:flow-path-error-hist}
+\end{figure}
 \زیرقسمت{پیش‌بینی مسیر ذره تحت تحریک مغناطیسی}
 \label{sec:results-forward-magnetic}
 
@@ -541,6 +559,15 @@ $12$ & تحریک با اختلاف فاز & $-0.25$ & $-1.50$ & $2.40$ & $0.957
 حرکت براونی، گرانش و گذرای اینرسی در هر دو پاسخ حذف شدند.
 دامنهٔ تحریک در حالت‌های بررسی‌شده از قید بخش~\ref{sec:forward-magnetic-operator} پیروی کرد.
 
+
+شکل~\ref{fig:magnetic-path-error-hist} هزار نمونهٔ زمانی از چهار تحریک منتخب را با حل عددی مستقل مقایسه می‌کند. اندازهٔ اختلاف مکان بی‌بعد بر بیشینهٔ اندازهٔ مکان مرجع در همان تحریک تقسیم شد.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.95\linewidth]{figs/five_error_charts/04_magnetic_paths.pdf}
+\caption{فراوانی خطای نرمال‌شدهٔ مکان ذره برای پالس گاوسی، تغییر منبع، فرکانس متغیر دو منبع و تحریک متناوب خارج از محور.}
+\label{fig:magnetic-path-error-hist}
+\end{figure}
 \clearpage
 \زیرقسمت{ارزیابی میدان جریان در هندسه‌های متغیر}
 \label{sec:results-wall-forward}
@@ -681,6 +708,15 @@ $12$ & تحریک با اختلاف فاز & $-0.25$ & $-1.50$ & $2.40$ & $0.957
 در زیرمجموعهٔ پرانحنا، هر چهار معیار برای هر $12$ هندسه تعریف شدند.
 \ReviewGold{میانهٔ خطای نسبی سرعت عرضی \ReviewConcern{$7.276\%$} و میانهٔ خطای بردار سرعت $0.697\%$ بود.}
 
+
+شکل~\ref{fig:wall-field-error-hist} فراوانی خطا را در هزار نقطهٔ تصادفی از پنج هندسهٔ نامنظم منتخب نشان می‌دهد. خطاهای $u$، $v$ و $p$ با همان مقیاس‌های شکل~\ref{fig:inlet-field-error-hist} و با مقادیر مرجع هر هندسه نرمال شدند.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.95\linewidth]{figs/five_error_charts/02_wall.pdf}
+\caption{فراوانی خطای نقطه‌ای $u$، $v$ و $p$ نسبت به اجزای محدود برای پنج هندسهٔ دیوارهٔ متغیر.}
+\label{fig:wall-field-error-hist}
+\end{figure}
 \clearpage
 \قسمت{نتایج بازسازی معکوس و رهگیری مسیر}
 \label{sec:results-inverse-and-tracking}

@@ -1,4 +1,4 @@
-"""Five selected-cohort histograms, 1000 unique pooled samples per phase."""
+"""Four selected-cohort histograms, 1000 unique pooled samples per phase."""
 import csv
 import hashlib
 import json
@@ -68,7 +68,7 @@ def phase(name, cases, components, rng):
                 errors=selected, joint=selected_joint, components=components)
 
 
-def chart(name, title, series, selection):
+def chart(name, series):
     values = np.concatenate([values for _, values in series])
     cutoff = float(np.percentile(values, 98))
     if cutoff <= 0:
@@ -93,9 +93,7 @@ def chart(name, title, series, selection):
                                 upper_percent=float(edges[j+1]) if np.isfinite(edges[j+1]) else '',
                                 count=int(count)))
     suffix = f' × 10^{exponent}' if exponent else ''
-    x_label = 'Full-scale normalized error' if len(series) == 1 else 'Normalized error'
-    ax.set(title=title + '\n' + selection, ylabel='Sample count',
-           xlabel=f'{x_label} (%{suffix})',
+    ax.set(ylabel='Sample count', xlabel=f'Normalized error (%{suffix})',
            xticks=np.arange(10), xticklabels=labels, ylim=(0, 1150))
     ax.tick_params(axis='x', labelrotation=35)
     ax.grid(axis='y', alpha=.2)
@@ -152,20 +150,11 @@ def main():
             magnetic_cases.append((path.stem, reference, prediction, path))
     magnetic = phase('magnetic_paths', magnetic_cases, ['X', 'Z'], rng)
     records = []
-    records += chart('01_inlet', 'Variable inlet field',
-                     [(q if q != 'v' else r'$v$ (scaled by $U_{\mathrm{in}}$)', inlet['errors'][:, i]) for i, q in enumerate(inlet['components'])],
-                     '1000 unique points · selected near-flat inlet, Re 70')
-    records += chart('02_wall', 'Variable-wall fields',
-                     [(q if q != 'v' else r'$v$ (scaled by $U_{\mathrm{in}}$)', wall['errors'][:, i]) for i, q in enumerate(wall['components'])],
-                     '1000 unique pooled points · five selected geometries')
-    records += chart('03_flow_paths', 'Particle paths in variable-inlet flow',
-                     [('Position', flow['joint'])], '1000 unique pooled path–time pairs · three inlet profiles')
-    records += chart('04_magnetic_paths', 'Magnetic particle paths',
-                     [('Position', magnetic['joint'])], '1000 unique pooled times · four excitation scenarios')
-    records += chart('05_comparison', 'Selected-phase comparison',
-                     [('Inlet combined', inlet['joint']), ('Wall combined', wall['joint']),
-                      ('Flow position', flow['joint']), ('Magnetic position', magnetic['joint'])],
-                     r'The same 1000 sampled points per phase · field $v$ scaled by $U_{\mathrm{in}}$')
+    chart_names = ['01_inlet', '02_wall', '03_flow_paths', '04_magnetic_paths']
+    records += chart(chart_names[0], list(zip(inlet['components'], inlet['errors'].T)))
+    records += chart(chart_names[1], list(zip(wall['components'], wall['errors'].T)))
+    records += chart(chart_names[2], [('Position', flow['joint'])])
+    records += chart(chart_names[3], [('Position', magnetic['joint'])])
     phases = [inlet, wall, flow, magnetic]
     manifest = dict(seed=SEED, samples_per_phase=N, sampling='Uniform pooled rows without replacement',
                     condition_selection='Existing aggregate relative L2 velocity and pressure <=5%; path position L2 <=5%',
@@ -177,12 +166,12 @@ def main():
     (DATA / 'manifest.json').write_text(json.dumps(manifest, indent=2) + '\n')
     csv_file(DATA / 'counts.csv', records)
     with fitz.open() as bundle:
-        for file in sorted(FIG.glob('0*.pdf')):
-            with fitz.open(file) as source:
+        for name in chart_names:
+            with fitz.open(FIG / f'{name}.pdf') as source:
                 bundle.insert_pdf(source)
-        assert len(bundle) == 5
-        bundle.save(FIG / 'five_charts.pdf')
-    print('Five charts complete. Phase allocations:', [p['allocations'] for p in phases])
+        assert len(bundle) == len(chart_names)
+        bundle.save(FIG / 'four_charts.pdf')
+    print('Four charts complete. Phase allocations:', [p['allocations'] for p in phases])
 
 
 if __name__ == '__main__':
