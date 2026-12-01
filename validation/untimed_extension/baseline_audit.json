@@ -1,0 +1,51 @@
+{
+  "source_sha256": "6bec60f3ff123cddc94e650732350e23148d2b3ea71e86f11f7e85e060c36ff9",
+  "source": "User-supplied CSV; inverse runs have not yet been reproduced",
+  "checked": "Unique case coverage, finite errors, per-particle path median and maximum",
+  "missing_from_csv": [
+    "release coordinates and velocities",
+    "observation stopping rule",
+    "noise seeds",
+    "optimization settings and starts",
+    "raw observed paths",
+    "precise geometric-distance implementation"
+  ],
+  "summary": [
+    {
+      "particles": 2,
+      "noise_sigma_H": 0.0,
+      "cases": 6,
+      "inlet_error_median_percent": 2.0206349584785697,
+      "inlet_error_max_percent": 4.051390783319424,
+      "inlet_error_below_5_percent": 6,
+      "reported_converged": 6
+    },
+    {
+      "particles": 2,
+      "noise_sigma_H": 0.0002,
+      "cases": 6,
+      "inlet_error_median_percent": 5.015669613890108,
+      "inlet_error_max_percent": 6.2852059979291095,
+      "inlet_error_below_5_percent": 3,
+      "reported_converged": 6
+    },
+    {
+      "particles": 4,
+      "noise_sigma_H": 0.0,
+      "cases": 6,
+      "inlet_error_median_percent": 1.9953338755751644,
+      "inlet_error_max_percent": 3.9763260518121495,
+      "inlet_error_below_5_percent": 6,
+      "reported_converged": 6
+    },
+    {
+      "particles": 4,
+      "noise_sigma_H": 0.0002,
+      "cases": 6,
+      "inlet_error_median_percent": 5.150757661743455,
+      "inlet_error_max_percent": 24.078352984973836,
+      "inlet_error_below_5_percent": 3,
+      "reported_converged": 6
+    }
+  ]
+}
