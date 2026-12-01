@@ -1,0 +1,19 @@
+{
+  "inlet_representatives": [
+    "beta5",
+    "skew_b3",
+    "flat30",
+    "twin_b3_r30",
+    "shoulder",
+    "mixed"
+  ],
+  "path_representatives": [
+    "skew_b3",
+    "twin_b3_r30",
+    "mixed"
+  ],
+  "main_text_filter": "N=12 broad coverage, all three noise seeds below 5% inlet error, complete replay and valid nonnegative inlet",
+  "path_seed": 6418,
+  "inlet_display": "Median and pointwise range over the three fixed noise seeds",
+  "supplement": "All six profiles, every count and layout, including failures and above-threshold cases"
+}

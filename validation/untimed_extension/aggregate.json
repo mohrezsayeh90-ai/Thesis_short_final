@@ -1,0 +1,135 @@
+{
+  "runs": 288,
+  "candidates": 864,
+  "complete_replays": 288,
+  "successful_profiles": [
+    "beta5",
+    "skew_b3",
+    "flat30",
+    "twin_b3_r30",
+    "shoulder",
+    "mixed"
+  ],
+  "summary": [
+    {
+      "layout": "broad",
+      "count": 2,
+      "inlet_median": 5.481994587140498,
+      "inlet_max": 8.61358243819744,
+      "inlet_below_5": 8,
+      "runs": 18,
+      "path_median": 0.002675658291767736,
+      "path_max": 0.003993802776281218
+    },
+    {
+      "layout": "broad",
+      "count": 4,
+      "inlet_median": 3.534950904870697,
+      "inlet_max": 7.548493815708276,
+      "inlet_below_5": 15,
+      "runs": 18,
+      "path_median": 0.0025412235137497537,
+      "path_max": 0.005996555352244001
+    },
+    {
+      "layout": "broad",
+      "count": 6,
+      "inlet_median": 3.564287315613235,
+      "inlet_max": 8.24452890731142,
+      "inlet_below_5": 15,
+      "runs": 18,
+      "path_median": 0.004870718329317073,
+      "path_max": 0.013091891369193231
+    },
+    {
+      "layout": "broad",
+      "count": 8,
+      "inlet_median": 3.709619190013902,
+      "inlet_max": 7.170293239092104,
+      "inlet_below_5": 15,
+      "runs": 18,
+      "path_median": 0.007683598078320626,
+      "path_max": 0.02112874005760854
+    },
+    {
+      "layout": "broad",
+      "count": 10,
+      "inlet_median": 4.095037311273088,
+      "inlet_max": 4.7843389241420295,
+      "inlet_below_5": 18,
+      "runs": 18,
+      "path_median": 0.009874517083574542,
+      "path_max": 0.07110007152593234
+    },
+    {
+      "layout": "broad",
+      "count": 12,
+      "inlet_median": 4.13283543566496,
+      "inlet_max": 5.8181306260821675,
+      "inlet_below_5": 15,
+      "runs": 18,
+      "path_median": 0.013432235362229596,
+      "path_max": 0.06609835516340641
+    },
+    {
+      "layout": "clustered",
+      "count": 2,
+      "inlet_median": 7.150129367446628,
+      "inlet_max": 11.206647176738917,
+      "inlet_below_5": 3,
+      "runs": 18,
+      "path_median": 0.0026619572701143098,
+      "path_max": 0.0035943502633242297
+    },
+    {
+      "layout": "clustered",
+      "count": 4,
+      "inlet_median": 4.948917217359126,
+      "inlet_max": 7.076286272048205,
+      "inlet_below_5": 10,
+      "runs": 18,
+      "path_median": 0.002107183855479672,
+      "path_max": 0.004176124205626113
+    },
+    {
+      "layout": "clustered",
+      "count": 6,
+      "inlet_median": 2.7000137618588305,
+      "inlet_max": 4.645715957164097,
+      "inlet_below_5": 18,
+      "runs": 18,
+      "path_median": 0.0022123048325998714,
+      "path_max": 0.005796108470904657
+    },
+    {
+      "layout": "clustered",
+      "count": 8,
+      "inlet_median": 2.0956805232269224,
+      "inlet_max": 3.8360874912983713,
+      "inlet_below_5": 18,
+      "runs": 18,
+      "path_median": 0.0026674260143674812,
+      "path_max": 0.007549334971236615
+    },
+    {
+      "layout": "clustered",
+      "count": 10,
+      "inlet_median": 3.2020168998580596,
+      "inlet_max": 5.065934257392437,
+      "inlet_below_5": 17,
+      "runs": 18,
+      "path_median": 0.0038789023226397244,
+      "path_max": 0.025696687426621043
+    },
+    {
+      "layout": "clustered",
+      "count": 12,
+      "inlet_median": 3.497757127939563,
+      "inlet_max": 4.731363163896045,
+      "inlet_below_5": 18,
+      "runs": 18,
+      "path_median": 0.007048042011398564,
+      "path_max": 0.03955981944777945
+    }
+  ]
+}

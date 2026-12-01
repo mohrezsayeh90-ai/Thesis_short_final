@@ -38,17 +38,26 @@ def matching_layout(base, mask):
 
 
 def highlight_bands(page):
+    # PDF text and drawing coordinates use the unrotated page bounds.
+    bounds = page.rect * page.derotation_matrix
     for line in lines(page):
+        vertical = abs(line["dir"][1]) > .5
+        axis = 1 if vertical else 0
         band = None
-        for span in sorted(line["spans"], key=lambda item: item["bbox"][0]):
+        for span in sorted(line["spans"], key=lambda item: item["bbox"][axis]):
             if span["color"] != MARKER_INK:
                 continue
-            x0, _, x1, _ = span["bbox"]
-            _, baseline = span["origin"]
-            size = span["size"]
-            rect = fitz.Rect(x0 - .6, baseline - .86 * size,
-                             x1 + .6, baseline + .22 * size) & page.rect
-            if band is not None and rect.x0 <= band.x1 + 2:
+            if vertical:
+                rect = fitz.Rect(span["bbox"]) + (-.6, -.6, .6, .6)
+            else:
+                x0, _, x1, _ = span["bbox"]
+                _, baseline = span["origin"]
+                size = span["size"]
+                rect = fitz.Rect(x0 - .6, baseline - .86 * size,
+                                 x1 + .6, baseline + .22 * size)
+            rect &= bounds
+            adjacent = band is not None and rect[axis] <= band[axis + 2] + 2
+            if adjacent:
                 band |= rect
             else:
                 if band is not None:

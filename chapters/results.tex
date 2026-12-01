@@ -857,84 +857,198 @@ $E_2(f_{\mathrm{ref}}^*)$ & $E_2(\mathbf U_{\mathrm{ref}}^*)$ & $E_2(p_{\mathrm{
 \clearpage
 \زیرقسمت{بازسازی جریان از هندسهٔ مسیرها بدون زمان اندازه‌گیری‌شده}
 \label{sec:results-inverse-flow-geometry}
-% Study and figure source: inverse_fromtrajectory_to_FlowReconstruction,
-% commit 57a89baa7ce3f95f421f2d53c283dc75f0415cd9, flow_reconstruction_no_time/launch_design/.
 
-هدف این آزمایش، بازیابی پروفایل سرعت محوری در ورودی کانال از روی مختصات مرتب‌شدهٔ مسیر ذرات است.
-مکان رهاسازی، بردار سرعت اولیه و زمان پاسخ بی‌بعد استوکس $\mathrm{St}=0.42$ معلوم‌اند.
-زمان ثبت نقاط به برازش داده نمی‌شود.
-برای هر پروفایل مرجع اجزای محدود، آزمایش با دو نمونه‌گیری متفاوت از مکان‌های رهاسازی و نویز مکان تکرار شد. در هر اجرا، دو طرح رهاسازی از مکان‌های آغاز یکسان استفاده کردند.
-ذرات در ارتفاع‌های مختلف نزدیک ورودی، با سرعت محوری اولیهٔ صفر و سرعت عرضی رو به مرکز مقطع رها شدند.
-قدرمطلق سرعت عرضی بی‌بعد اولیه در دو طرح $0.12$ و $0.45$ بود.
-به مختصات شبیه‌سازی‌شده، به‌جز نقطهٔ آغاز، نویز گاوسی با انحراف معیار $2\times10^{-4}H$ افزوده شد؛ $H$ ارتفاع کانال است.
-در هر جفت آزمایش از تحقق یکسان نویز استفاده شد.
+\UntimedRevisionParagraph{هدف، بازیابی پروفایل ورودی از مختصات مرتب‌شدهٔ مسیر ذرات بود.
+زمان ثبت نقاط به برازش داده نشد.
+مکان و سرعت اولیه و زمان پاسخ استوکس معلوم بودند.
+کانال بی‌بعد $5\times1$ و $\mathrm{St}=0.42$ بود.
+عملگر جریان با وزن ثابت گام $314000$ استفاده شد.
+پروفایل نامزد و رینولدز نامزد در هر ارزیابی وارد اپراتور شدند.
+مرجع FEM فقط برای ساخت داده و ارزیابی نهایی به‌کار رفت.
+مسیر مرجع روی درون‌یابی دوخطی میدان FEM انتگرال‌گیری شد.}
 
-\paragraph{برازش موضعی.}
-با تقریب کوچک بودن سرعت عرضی سیال در نزدیکی ورودی، معادلهٔ حرکت عرضی ذره به رابطهٔ زیر برای برآورد زمان سپری‌شده می‌انجامد.
-در این رابطه، مکان، سرعت و زمان بی‌بعدند.
-\begin{equation}
-\widehat{t}
-=-\mathrm{St}\,\log\!\left(1-\frac{y-y_0}{\mathrm{St}\,v_{y,0}}\right).
-\label{eq:inverse-geometry-local-clock}
-\end{equation}
-از بخش ابتدایی هر مسیر استفاده شد و نقاط روی شبکه‌ای یکنواخت در جابه‌جایی عرضی بازنمونه‌برداری شدند.
-معادلهٔ انتگرالی حرکت محوری، جابه‌جایی‌های مشاهده‌شده را به یک اسپلاین نامنفی برای پروفایل ورودی مرتبط می‌کند.
-پنجرهٔ مکانی، تعداد گره‌ها، شدت هموارسازی و استفاده از تصحیح درجه‌دوم محوری، با خطای مکان در $24$ مسیر اعتبارسنجی جداگانه انتخاب شدند.
-در طرح با سرعت اولیهٔ بیشتر، جابه‌جایی عرضی مشهودتر است و اندازهٔ اثر یک خطای مکانی ثابت بر نسبت داخل لگاریتم کاهش می‌یابد.
-شکل~\ref{fig:results-inverse-geometry-launches} نمونه‌هایی از هندسهٔ دو طرح را نشان می‌دهد.
+\UntimedRevisionParagraph{ابتدا خط مبنای دو و چهار ذره بازتولید شد.
+هر $24$ برازش خط مبنا اجرا شد.
+بیشینهٔ اختلاف خطای ورودی با جدول ارسالی $0.142$ واحد درصد بود.
+در خط مبنا، سرعت محوری آغازین صفر بود.
+مختصات چهار رهاسازی به‌ترتیب $(0.003,0.035)$، $(0.004,0.965)$، $(0.006,0.070)$ و $(0.008,0.930)$ بود.
+سرعت‌های عرضی متناظر $3.8$، $-3.8$، $3.2$ و $-4.4$ بودند.
+توقف آن مطالعه در $y^*=0.955$ یا $y^*=0.045$ بود.}
 
-\begin{figure}[!ht]
-\centering
-\includegraphics[width=0.95\textwidth,height=0.31\textheight,keepaspectratio]{figs/chapter4/inverse-geometry-launches.pdf}
-\caption{نمونهٔ مسیرهای نزدیک ورودی در دو طرح رهاسازی. محورهای شکل با ارتفاع کانال بی‌بعد شده‌اند.}
-\label{fig:results-inverse-geometry-launches}
-\end{figure}
+\UntimedRevisionParagraph{آزمایش اصلی شامل شش پروفایل و دو طرح رهاسازی بود.
+پروفایل‌ها بتای باریک، بتای نامتقارن، مرکز تخت، دوقله‌ای، شانه‌دار و ترکیبی بودند.
+تعداد ذرات $2$، $4$، $6$، $8$، $10$ و $12$ انتخاب شد.
+مجموعه‌های رهاسازی تودرتو و میان دو سمت کانال متوازن بودند.
+در هر تعداد، طرح گسترده و طرح متمرکز مقایسه شدند.
+سرعت‌های اولیهٔ متناظر در هر دو طرح یکسان بودند.
+در آزمون مقدماتی، سرعت‌های دو طرح متفاوت بود.
+آن خروجی‌ها در داده‌های تکمیلی بایگانی شدند.
+مقایسهٔ اصلی با سرعت‌های متناظر یکسان دوباره اجرا شد.}
 
-\clearpage
-\paragraph{مقایسهٔ منحنی‌های ورودی.}
-شکل~\ref{fig:results-inverse-geometry} پروفایل‌های مرجع و بازسازی‌شده با $96$ مسیر و سرعت عرضی اولیهٔ $0.45$ را روی محورهای یکسان نشان می‌دهد.
-خطای نسبی هر تخمین از نسبت نرم اقلیدسی اختلاف منحنی‌ها به نرم منحنی مرجع، روی $4097$ نقطهٔ ارتفاعی، به دست آمد.
-پروفایل مرجع پس از برازش و برای ارزیابی استفاده شد.
-
-\begin{figure}[!ht]
-\centering
-\includegraphics[width=0.97\textwidth,height=0.73\textheight,keepaspectratio]{figs/chapter4/inverse-geometry-selected-inlets.pdf}
-\caption[مقایسهٔ پروفایل سرعت محوری ورودی مرجع اجزای محدود با بازسازی موضعی از هندسهٔ مسیر $96$ ذره برای هر یک از هشت حالت. قدرمطلق سرعت عرضی اولیه $0.45$ است. درصدهای هر پنل به‌ترتیب خطای نسبی اجرای اول و دوم را نشان می‌دهند.]{مقایسهٔ پروفایل سرعت محوری ورودی مرجع اجزای محدود با بازسازی موضعی از هندسهٔ مسیر $96$ ذره برای هر یک از هشت حالت. قدرمطلق سرعت عرضی اولیه $0.45$ است. درصدهای هر پنل به‌ترتیب خطای نسبی اجرای اول و دوم را نشان می‌دهند.}
-\label{fig:results-inverse-geometry}
-\end{figure}
+\UntimedRevisionParagraph{جدول~\ref{tab:untimed-release-design} مختصات و سرعت‌ها را مشخص می‌کند.
+هر ردیف، یک جفت ذرهٔ پایین و بالا است.
+ذرهٔ بالا در ارتفاع $1-y_{0,\mathrm{lower}}^*$ قرار دارد.
+تعداد $N$ از نخستین $N/2$ جفت ساخته می‌شود.
+سرعت محوری اولیهٔ تمام ذرات صفر است.}
 
 
-\clearpage
-\paragraph{اثر طراحی رهاسازی و حدود اعتبار.}
-برای هر تعداد مسیر، جدول~\ref{tab:results-inverse-geometry} نتایج دو سرعت عرضی اولیه را در $16$ برازش، شامل هشت پروفایل و دو اجرا، خلاصه می‌کند.
-با $96$ ذره و سرعت عرضی اولیهٔ $0.45$، هر $16$ برازش خطای کمتر از $5\%$ داشتند. جدول، میانه را روی برازش‌های جداگانهٔ هر طرح و هر تعداد گزارش می‌کند.
-\ReviewGold{تغییر خطا با افزایش تعداد مسیرها در همهٔ حالت‌ها روند یکنواخت نداشت.}
-
-\begin{table}[!ht]
+\begin{table}[!htbp]
 \centering
 \small
-\caption[اثر تعداد مسیرها و سرعت عرضی اولیه بر خطای نسبی پروفایل ورودی.]{\ReviewGold{اثر تعداد مسیرها و سرعت عرضی اولیه بر خطای نسبی پروفایل ورودی.}}
-\label{tab:results-inverse-geometry}
-\begin{tabular}{@{}ccccc@{}}
+\captionsetup{font={color=red}}
+\caption{طرح تودرتوی رهاسازی عمودی در دو پوشش مکانی. همهٔ مقادیر بی‌بعدند.}
+\label{tab:untimed-release-design}
+\begingroup\color{red}
+\begin{tabular}{@{}cccccc@{}}
 \hline
- & \multicolumn{2}{c}{میانهٔ خطا (درصد)} & \multicolumn{2}{c}{تعداد خطاهای زیر $5\%$ از $16$} \\
-تعداد مسیر & $|v_{y,0}|=0.12$ & $|v_{y,0}|=0.45$ & $|v_{y,0}|=0.12$ & $|v_{y,0}|=0.45$ \\
+\UntimedRevision{جفت} & \UntimedRevision{$(x_{0,\mathrm{lower}}^*,x_{0,\mathrm{upper}}^*)$} & \UntimedRevision{$y_{0,\mathrm{lower}}^*$ گسترده} & \UntimedRevision{$y_{0,\mathrm{lower}}^*$ متمرکز} & \UntimedRevision{$v_{y,0,\mathrm{lower}}^*$} & \UntimedRevision{$v_{y,0,\mathrm{upper}}^*$} \\
 \hline
-$24$ & $2.64$ & $0.86$ & \ReviewConcern{$15$} & $16$ \\
-$48$ & $2.61$ & $1.11$ & $16$ & $16$ \\
-$96$ & $2.73$ & $0.87$ & $16$ & $16$ \\
+\UntimedRevision{$1$} & \UntimedRevision{$(0.003,0.004)$} & \UntimedRevision{$0.035$} & \UntimedRevision{$0.460$} & \UntimedRevision{$3.8$} & \UntimedRevision{$-3.8$} \\
+\UntimedRevision{$2$} & \UntimedRevision{$(0.006,0.008)$} & \UntimedRevision{$0.070$} & \UntimedRevision{$0.470$} & \UntimedRevision{$3.2$} & \UntimedRevision{$-4.4$} \\
+\UntimedRevision{$3$} & \UntimedRevision{$(0.009,0.011)$} & \UntimedRevision{$0.160$} & \UntimedRevision{$0.480$} & \UntimedRevision{$2.4$} & \UntimedRevision{$-2.4$} \\
+\UntimedRevision{$4$} & \UntimedRevision{$(0.012,0.014)$} & \UntimedRevision{$0.280$} & \UntimedRevision{$0.485$} & \UntimedRevision{$1.8$} & \UntimedRevision{$-1.8$} \\
+\UntimedRevision{$5$} & \UntimedRevision{$(0.015,0.017)$} & \UntimedRevision{$0.400$} & \UntimedRevision{$0.490$} & \UntimedRevision{$1.3$} & \UntimedRevision{$-1.3$} \\
+\UntimedRevision{$6$} & \UntimedRevision{$(0.018,0.020)$} & \UntimedRevision{$0.460$} & \UntimedRevision{$0.495$} & \UntimedRevision{$1.0$} & \UntimedRevision{$-1.0$} \\
 \hline
 \end{tabular}
+\endgroup
 \end{table}
 
-برای آزمون بازپخش، در هر پروفایل و هر اجرا $12$ رهاسازی مشترک با سرعت عرضی اولیهٔ $0.30$ کنار گذاشته شد.
-پروفایل‌های حاصل از برازش $96$ مسیر به عملگر ثابت جریان در گام $314000$ داده شدند و معادلهٔ حرکت ذره جداگانه حل شد.
-تمام $384$ بازپخش کامل شدند.
-میانهٔ فاصلهٔ هندسی متقارن مسیر بازپخش از مسیر مرجع، از $0.310\%$ به $0.265\%$ ارتفاع کانال رسید.
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=.96\linewidth,height=.70\textheight,keepaspectratio]{figs/untimed_extension/release_layouts.pdf}
+\captionsetup{font={color=red}}
+\caption{رهاسازی‌های گسترده و متمرکز و مسیرهای تمیز در ورودی ترکیبی. رنگ‌ها جفت‌های تودرتو را مشخص می‌کنند. خط‌چین‌ها مرز توقف مشاهده‌اند.}
+\label{fig:results-inverse-geometry-launches}
+\end{figure}
+\UntimedRevisionParagraph{تمام ذرات داخل کانال رها شدند.
+مشاهده در نخستین رسیدن به $x^*=0.6$، $y^*=0.025$ یا $y^*=0.975$ متوقف شد.
+سقف زمان بی‌بعد $15$ نیز ثبت شد.
+این قانون در هر دو طرح و بازپخش مستقل یکسان بود.
+توقف مشاهده پیش از تماس با دیواره انجام شد.
+نوع توقف و مدت هر مسیر ذخیره شد.}
 
-نتیجهٔ زیر $5\%$ به شرایط اسمی این آزمایش وابسته است.
-\ReviewConcern{\ReviewGold{در بررسی مکمل حل‌گر سراسری بخش~\ref{sec:inverse-flow-geometry} با $48$ مسیر، افزایش سرعت عرضی در $2$ مورد از $4$ مقایسهٔ مجموعهٔ منتخب خطا را کم کرد. همهٔ جواب‌های منتخب به سقف $700$ تکرار رسیدند.}}
-بنابراین نتیجهٔ اصلی به بازسازی موضعی پروفایل ورودی از مسیرهای مصنوعی نزدیک ورودی تعلق دارد.
+\UntimedRevisionParagraph{برای هر حالت، دادهٔ تمیز و سه تحقق نویز ساخته شد.
+انحراف معیار نویز مکان $0.0002H$ بود.
+بذرهای $6418$، $39421$ و $81206$ از پیش تعیین شدند.
+نویز هر ذره در تعدادها و طرح‌های متناظر جفت شد.
+نقطهٔ آغاز ثابت نگه داشته شد.
+مختصات نویزی خام نیز جداگانه ذخیره شدند.
+دادهٔ نویزی روی طول قوس بازنمونه‌برداری و با پنجرهٔ هفت‌نقطه‌ای هموار شد.
+در هر مسیر، $97$ نقطهٔ هندسی وارد برازش شد.}
+
+\UntimedRevisionParagraph{زمان‌بندی از دینامیک مماسی رابطهٔ~\eqref{eq:inverse-flow-positive-clock} محاسبه شد.
+تابع هزینهٔ برداری از رابطهٔ~\eqref{eq:inverse-flow-geometry-objective} به‌دست آمد.
+برای هر برازش، سه شروع با سقف $350$ تکرار اجرا شد.
+در تعدادهای بزرگ‌تر، پاسخ تعداد قبلی یکی از شروع‌ها بود.
+دو شروع دیگر مستقل از پاسخ واقعی ساخته شدند.
+انتخاب نهایی فقط بر هزینهٔ برازش و نامنفی‌بودن ورودی متکی بود.
+در مجموع، $288$ برازش و $864$ شروع بهینه‌سازی انجام شد.}
+
+\UntimedRevisionParagraph{خطای ورودی روی $4097$ نمونهٔ ارتفاعی محاسبه شد.
+پروفایل مرجع و تخمینی در مقیاس سرعت مشترک مقایسه شدند.
+خطای مسیر از بازپخش مستقل $\mathrm{DOP853}$ به‌دست آمد.
+مرجع این خطا در تمام حالت‌ها، مسیر تمیز FEM بود.
+برای سازگاری با خط مبنا، مرجع روی طول قوس بازنمونه‌برداری شد.
+میانه و بیشینهٔ خطای هندسی روی ذرات جدا گزارش شدند.
+خطای میدان، زمان‌های تخمینی و وضعیت تکمیل نیز ثبت شدند.}
+
+\UntimedRevisionParagraph{شش خانوادهٔ نمایشی پیش از بررسی نتایج مشخص شدند.
+تنظیم مشترک شکل اصلی پس از برازش انتخاب شد.
+شرط پذیرش، خطای ورودی زیر $5\%$ در هر سه بذر بود.
+تکمیل بازپخش و نامنفی‌بودن ورودی نیز بررسی شد.
+در میان تنظیمات واجد شرط، کمترین میانهٔ هجده برازش ملاک نمایش بود.
+طرح متمرکز با هشت ذره این شرط را برای هر شش خانواده برآورده کرد.
+این انتخاب برای مقایسهٔ نتایج است و در برازش وارد نشد.
+شکل~\ref{fig:results-inverse-geometry} میانه و دامنهٔ سه تحقق را نشان می‌دهد.
+تنظیمات کم‌ذرهٔ پایدار نیز در داده‌های تکمیلی گزارش شده‌اند.}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=.96\linewidth,height=.70\textheight,keepaspectratio]{figs/untimed_extension/robust_eight_inlets.pdf}
+\captionsetup{font={color=red}}
+\caption{پروفایل‌های بازسازی‌شده با هشت ذره و پوشش متمرکز. هر سه بذر نویز در همهٔ خانواده‌ها خطای ورودی زیر پنج درصد دارند. خط سیاه مرجع FEM و نوار رنگی دامنهٔ سه بذر است.}
+\label{fig:results-inverse-geometry}
+\end{figure}
+\UntimedRevisionParagraph{شکل~\ref{fig:untimed-replay-detail} مسیرها و اختلاف‌های بزرگ‌نمایی‌شده را نشان می‌دهد.
+بذر نمایش مسیر $6418$ پیش از بررسی نتایج تعیین شد.
+محل رهاسازی روی شکل مشخص است.
+محور محوری برای خوانایی بزرگ‌نمایی شده است.
+پنل اختلاف، فاصله تا پاره‌خط‌های مسیر تمیز را نمایش می‌دهد.
+کوچک‌بودن فاصلهٔ مسیر به‌تنهایی دقت پروفایل ورودی را تعیین نمی‌کند.}
+
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=.96\linewidth,height=.70\textheight,keepaspectratio]{figs/untimed_extension/representative_paths.pdf}
+\captionsetup{font={color=red}}
+\caption{مقایسهٔ مسیرهای تمیز FEM و بازپخش مستقل در نمونه‌های نمایشی. پنل راست فاصلهٔ هندسی را با مقیاس بزرگ‌شده نشان می‌دهد.}
+\label{fig:untimed-replay-detail}
+\end{figure}
+\FloatBarrier
+\UntimedRevisionParagraph{جدول~\ref{tab:results-inverse-geometry} همهٔ پروفایل‌ها را در هر طرح خلاصه می‌کند.
+هر ردیف نویزی شامل $18$ برازش مستقل است.
+میانه روی شش پروفایل و سه بذر محاسبه شد.
+بیشینهٔ خطای مسیر، بزرگ‌ترین مقدار تک‌ذره‌ای همان ردیف است.}
+
+
+\begin{table}[!htbp]
+\centering
+\small
+\setlength{\tabcolsep}{3.2pt}
+\captionsetup{font={color=red}}
+\caption{اثر تعداد ذرات و پوشش مکانی در دادهٔ نویزی. خطای مسیر برحسب درصد ارتفاع کانال است.}
+\label{tab:results-inverse-geometry}
+\begingroup\color{red}
+\begin{tabular}{@{}clccccc@{}}
+\hline
+\UntimedRevision{$N$} & \UntimedRevision{طرح} & \UntimedRevision{میانهٔ ورودی (\%)} & \UntimedRevision{بیشینهٔ ورودی (\%)} & \UntimedRevision{زیر $5\%$ از $18$} & \UntimedRevision{میانهٔ مسیر} & \UntimedRevision{بیشینهٔ مسیر} \\
+\hline
+\UntimedRevision{$ 2$} & \UntimedRevision{گسترده} & \UntimedRevision{\ReviewConcern{$ 5.482$}} & \UntimedRevision{\ReviewConcern{$ 8.614$}} & \UntimedRevision{\ReviewConcern{$ 8$}} & \UntimedRevision{$ 0.00268$} & \UntimedRevision{$ 0.00399$} \\
+\UntimedRevision{$ 2$} & \UntimedRevision{متمرکز} & \UntimedRevision{\ReviewConcern{$ 7.150$}} & \UntimedRevision{\ReviewConcern{$ 11.207$}} & \UntimedRevision{\ReviewConcern{$ 3$}} & \UntimedRevision{$ 0.00266$} & \UntimedRevision{$ 0.00359$} \\
+\UntimedRevision{$ 4$} & \UntimedRevision{گسترده} & \UntimedRevision{$ 3.535$} & \UntimedRevision{\ReviewConcern{$ 7.548$}} & \UntimedRevision{\ReviewConcern{$ 15$}} & \UntimedRevision{$ 0.00254$} & \UntimedRevision{$ 0.00600$} \\
+\UntimedRevision{$ 4$} & \UntimedRevision{متمرکز} & \UntimedRevision{$ 4.949$} & \UntimedRevision{\ReviewConcern{$ 7.076$}} & \UntimedRevision{\ReviewConcern{$ 10$}} & \UntimedRevision{$ 0.00211$} & \UntimedRevision{$ 0.00418$} \\
+\UntimedRevision{$ 6$} & \UntimedRevision{گسترده} & \UntimedRevision{$ 3.564$} & \UntimedRevision{\ReviewConcern{$ 8.245$}} & \UntimedRevision{\ReviewConcern{$ 15$}} & \UntimedRevision{$ 0.00487$} & \UntimedRevision{$ 0.01309$} \\
+\UntimedRevision{$ 6$} & \UntimedRevision{متمرکز} & \UntimedRevision{$ 2.700$} & \UntimedRevision{$ 4.646$} & \UntimedRevision{$ 18$} & \UntimedRevision{$ 0.00221$} & \UntimedRevision{$ 0.00580$} \\
+\UntimedRevision{$ 8$} & \UntimedRevision{گسترده} & \UntimedRevision{$ 3.710$} & \UntimedRevision{\ReviewConcern{$ 7.170$}} & \UntimedRevision{\ReviewConcern{$ 15$}} & \UntimedRevision{$ 0.00768$} & \UntimedRevision{$ 0.02113$} \\
+\UntimedRevision{$ 8$} & \UntimedRevision{متمرکز} & \UntimedRevision{$ 2.096$} & \UntimedRevision{$ 3.836$} & \UntimedRevision{$ 18$} & \UntimedRevision{$ 0.00267$} & \UntimedRevision{$ 0.00755$} \\
+\UntimedRevision{$ 10$} & \UntimedRevision{گسترده} & \UntimedRevision{$ 4.095$} & \UntimedRevision{$ 4.784$} & \UntimedRevision{$ 18$} & \UntimedRevision{$ 0.00987$} & \UntimedRevision{$ 0.07110$} \\
+\UntimedRevision{$ 10$} & \UntimedRevision{متمرکز} & \UntimedRevision{$ 3.202$} & \UntimedRevision{\ReviewConcern{$ 5.066$}} & \UntimedRevision{\ReviewConcern{$ 17$}} & \UntimedRevision{$ 0.00388$} & \UntimedRevision{$ 0.02570$} \\
+\UntimedRevision{$ 12$} & \UntimedRevision{گسترده} & \UntimedRevision{$ 4.133$} & \UntimedRevision{\ReviewConcern{$ 5.818$}} & \UntimedRevision{\ReviewConcern{$ 15$}} & \UntimedRevision{$ 0.01343$} & \UntimedRevision{$ 0.06610$} \\
+\UntimedRevision{$ 12$} & \UntimedRevision{متمرکز} & \UntimedRevision{$ 3.498$} & \UntimedRevision{$ 4.731$} & \UntimedRevision{$ 18$} & \UntimedRevision{$ 0.00705$} & \UntimedRevision{$ 0.03956$} \\
+\hline
+\end{tabular}
+\endgroup
+\end{table}
+\UntimedRevisionParagraph{با $12$ ذره، میانهٔ خطای ورودی در طرح گسترده $ 4.133\%$ بود.
+این مقدار در طرح متمرکز $ 3.498\%$ بود.
+در طرح گسترده، $ 15$ مورد از $18$ برازش زیر $5\%$ بودند.
+در طرح متمرکز، این تعداد $ 18$ بود.
+تغییر خطا با تعداد ذرات در همهٔ خانواده‌ها یکنواخت نبود.
+مقایسهٔ طرح‌ها به همین هندسه، سرعت‌ها و قانون توقف وابسته است.}
+
+\UntimedRevisionParagraph{در میان تنظیمات بررسی‌شده، طرح متمرکز با هشت ذره کمترین میانه را داشت.
+میانهٔ خطای ورودی آن $ 2.096\%$ بود.
+بیشینهٔ هجده برازش آن $ 3.836\%$ بود.
+هر $18$ برازش این تنظیم زیر آستانهٔ $5\%$ قرار گرفت.
+این مقایسه پس از برازش، روی داده‌های مصنوعی انجام شد.}
+
+\UntimedRevisionParagraph{در این مطالعه، $ 288$ برازش بازپخش کامل داشتند.
+جدول هر اجرا، خطای هر ذره و وضعیت هر شروع ذخیره شد.
+زمان تخمینی و مدت بازپخش نیز جداگانه گزارش شدند.
+نتایج کامل و موارد بالای آستانه در \href{https://github.com/mohrezsayeh90-ai/Thesis_short_final/tree/main/validation/untimed_extension}{داده‌های تکمیلی} آمده‌اند.
+این نتایج از مشاهدات مصنوعی ساخته‌شده با FEM به‌دست آمدند.}
+
+\begin{landscape}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=.96\linewidth,height=.70\textheight,keepaspectratio]{figs/untimed_extension/errors_by_count.pdf}
+\captionsetup{font={color=UntimedCountCaptionInk}}
+\caption[خطای ورودی و مسیر در برابر تعداد ذرات و پوشش مکانی.]{خطای ورودی و میانهٔ خطای هندسی مسیر در برابر تعداد ذرات. خط‌چین‌ها دادهٔ تمیز و خطوط پیوسته میانهٔ دادهٔ نویزی‌اند. نوارها دامنهٔ سه بذر را نشان می‌دهند. همهٔ خانواده‌ها و موارد بالای آستانه در شکل حضور دارند.}
+\label{fig:untimed-count-coverage}
+\end{figure}
+\end{landscape}
 
 \clearpage
 \زیرقسمت{رهگیری مسیر هدف با تحریک مغناطیسی}

@@ -1,0 +1,7 @@
+{
+  "reason": "Match particle-wise initial velocities between layouts to isolate release-height coverage.",
+  "retained": "Completed broad-layout fits, whose input observations and optimization are identical.",
+  "rerun": "All clustered-layout cases with matched speeds.",
+  "prior_results": "exploratory_different_speeds",
+  "interrupted": "Two running clustered-layout fits at design correction; no completed fit was discarded."
+}

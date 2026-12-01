@@ -1,0 +1,4 @@
+profile,layout,count,noise_sigma_H,seed,start,objective,iterations,evaluations,budget,converged,status,spline_minimum,valid
+skew_b3,broad,2,0.0002,6418,neutral_552,0.0169099500113904,350,445,350,False,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,0.0,True
+twin_b3_r30,broad,6,0.0002,6418,neutral,2.9711516707382613,0,21,350,False,ABNORMAL: ,0.0,True
+twin_b3_r30,clustered,10,0.0,6418,neutral_551,0.014708698756990324,350,411,350,False,STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT,0.0,True

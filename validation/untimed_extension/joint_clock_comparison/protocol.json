@@ -1,0 +1,254 @@
+{
+  "counts": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12
+  ],
+  "noise_seeds": [
+    6418,
+    39421,
+    81206
+  ],
+  "noise_sigma_H": 0.0002,
+  "layouts": {
+    "broad": {
+      "position": [
+        [
+          0.003,
+          0.035
+        ],
+        [
+          0.004,
+          0.965
+        ],
+        [
+          0.006,
+          0.07
+        ],
+        [
+          0.008,
+          0.9299999999999999
+        ],
+        [
+          0.009,
+          0.16
+        ],
+        [
+          0.011,
+          0.84
+        ],
+        [
+          0.012,
+          0.28
+        ],
+        [
+          0.014,
+          0.72
+        ],
+        [
+          0.015,
+          0.4
+        ],
+        [
+          0.017,
+          0.6
+        ],
+        [
+          0.018,
+          0.46
+        ],
+        [
+          0.019999999999999997,
+          0.54
+        ]
+      ],
+      "velocity": [
+        [
+          0.0,
+          3.8
+        ],
+        [
+          0.0,
+          -3.8
+        ],
+        [
+          0.0,
+          3.2
+        ],
+        [
+          0.0,
+          -4.4
+        ],
+        [
+          0.0,
+          2.4
+        ],
+        [
+          0.0,
+          -2.4
+        ],
+        [
+          0.0,
+          1.8
+        ],
+        [
+          0.0,
+          -1.8
+        ],
+        [
+          0.0,
+          1.3
+        ],
+        [
+          0.0,
+          -1.3
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          -1.0
+        ]
+      ]
+    },
+    "clustered": {
+      "position": [
+        [
+          0.003,
+          0.46
+        ],
+        [
+          0.004,
+          0.54
+        ],
+        [
+          0.006,
+          0.47
+        ],
+        [
+          0.008,
+          0.53
+        ],
+        [
+          0.009,
+          0.48
+        ],
+        [
+          0.011,
+          0.52
+        ],
+        [
+          0.012,
+          0.485
+        ],
+        [
+          0.014,
+          0.515
+        ],
+        [
+          0.015,
+          0.49
+        ],
+        [
+          0.017,
+          0.51
+        ],
+        [
+          0.018,
+          0.495
+        ],
+        [
+          0.019999999999999997,
+          0.505
+        ]
+      ],
+      "velocity": [
+        [
+          0.0,
+          3.8
+        ],
+        [
+          0.0,
+          -3.8
+        ],
+        [
+          0.0,
+          3.2
+        ],
+        [
+          0.0,
+          -4.4
+        ],
+        [
+          0.0,
+          2.4
+        ],
+        [
+          0.0,
+          -2.4
+        ],
+        [
+          0.0,
+          1.8
+        ],
+        [
+          0.0,
+          -1.8
+        ],
+        [
+          0.0,
+          1.3
+        ],
+        [
+          0.0,
+          -1.3
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          -1.0
+        ]
+      ]
+    }
+  },
+  "budget_per_start": 350,
+  "starts": 3,
+  "modes": 12,
+  "points": 97,
+  "checkpoint_sha256": "e46687f8d50818329072eca1af7c70136fb9e3d314207f89e9427ccc140dfbf9",
+  "method": "joint",
+  "selection": "Lowest inverse objective among nonnegative-inlet candidates",
+  "stopping": "First of x=0.6H, y=0.025H, y=0.975H; 15 time-unit limit",
+  "representative_profiles": [
+    "beta5",
+    "skew_b3",
+    "flat30",
+    "twin_b3_r30",
+    "shoulder",
+    "mixed"
+  ],
+  "main_text_rule": "At N=12 broad coverage, all three noisy seeds must have complete replay, nonnegative inlet, and inlet error <5%",
+  "clock": "Seven-knot latent clock",
+  "source_input_hashes": {
+    "flow_source": "f6b8690059716e809c2dac27c8715e65fcb1d267",
+    "fem_archive": "92897a6962e537a4bea88042609be102095db037",
+    "checkpoint_step": 314000,
+    "input_sha256": {
+      "checkpoint.npz": "e46687f8d50818329072eca1af7c70136fb9e3d314207f89e9427ccc140dfbf9",
+      "beta5.npz": "ae2a940139a87484a216d2060d8ef2e165876b8d9a0221319ac04992656d7261",
+      "skew_b3.npz": "9f846714d11d753a40794ec119708410deb5789c7238202b22c25c699f17eb30",
+      "twin_b3_r30.npz": "393d27cf7912fff4be0591086313aa5aee31c4caa25707626f708fab6838e6c4",
+      "shoulder.npz": "6433768c80002c6adc5e782dba53dc326251576766e0206da7bdc16b8e31b381",
+      "flat30.npz": "9193295b64c870e4824792c8d37c7db00f58b73ae974e5b4cc514a07acad33e2",
+      "mixed.npz": "671c613b1c00036c6b49a96cabaeb6a00e78d9938109d862ba7373b03738e4d6"
+    }
+  }
+}

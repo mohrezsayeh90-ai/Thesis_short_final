@@ -1,0 +1,58 @@
+{
+  "rule": "For each prespecified profile, choose the smallest count with complete replay, nonnegative inlet and inlet error <5% across all three noisy seeds. Break layout ties using median inverse objective, not inlet error.",
+  "representative_set": [
+    "beta5",
+    "skew_b3",
+    "flat30",
+    "twin_b3_r30",
+    "shoulder",
+    "mixed"
+  ],
+  "selected_profiles": [
+    "beta5",
+    "skew_b3",
+    "flat30",
+    "twin_b3_r30",
+    "shoulder",
+    "mixed"
+  ],
+  "selected_cases": {
+    "beta5": {
+      "count": 4,
+      "layout": "broad",
+      "median_objective": 0.01971510502639795
+    },
+    "skew_b3": {
+      "count": 6,
+      "layout": "broad",
+      "median_objective": 0.018059232970671548
+    },
+    "flat30": {
+      "count": 4,
+      "layout": "broad",
+      "median_objective": 0.018292676752281006
+    },
+    "twin_b3_r30": {
+      "count": 6,
+      "layout": "clustered",
+      "median_objective": 0.02511777628711101
+    },
+    "shoulder": {
+      "count": 4,
+      "layout": "broad",
+      "median_objective": 0.017571101196123314
+    },
+    "mixed": {
+      "count": 4,
+      "layout": "broad",
+      "median_objective": 0.017668075231547863
+    }
+  },
+  "main_common_setting": {
+    "count": 8,
+    "layout": "clustered",
+    "median_inlet_error_percent": 2.0956805232269224,
+    "rule": "Lowest median inlet error across all 18 noisy fits among common settings that complete replay, have nonnegative inlet and stay below 5% in every fit. This is a post-fit benchmark comparison, not fitting-solution selection."
+  },
+  "rejected_profiles": []
+}

@@ -1,0 +1,96 @@
+{
+  "profile": "flat30",
+  "tracks": 4,
+  "method": "projected",
+  "noise": 0.0002,
+  "seed": 6418,
+  "modes": 12,
+  "points": 97,
+  "budget": 350,
+  "inlet_error": 4.238805363558818,
+  "velocity_error": 1.7574687684819457,
+  "pressure_error": 3.2279201325931073,
+  "mean_speed": 1.0065254596119775,
+  "inferred_duration": [
+    0.3617730287927873,
+    0.36182892200550865,
+    0.4541405617516735,
+    0.2740411475241913
+  ],
+  "reference_duration": [
+    0.3617733530428633,
+    0.36175356775515816,
+    0.4543148519929116,
+    0.27393530655061604
+  ],
+  "selection": {
+    "start": 1,
+    "objective": 0.01773177820316615,
+    "iterations": 105,
+    "converged": true,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "spline_minimum": 0.0
+  },
+  "candidates": [
+    {
+      "start": 0,
+      "objective": 0.017731778203682866,
+      "iterations": 119,
+      "converged": true,
+      "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "spline_minimum": 0.0
+    },
+    {
+      "start": 1,
+      "objective": 0.01773177820316615,
+      "iterations": 105,
+      "converged": true,
+      "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "spline_minimum": 0.0
+    }
+  ],
+  "replay": [
+    {
+      "completed": true,
+      "duration": 0.36164096969853565,
+      "symmetric_distance_rmse_H": 0.00010105889354296028,
+      "symmetric_hausdorff_H": 0.00029152776306948735,
+      "ordered_arclength_rmse_H": 0.00014032054033720896,
+      "endpoint_error_H": 0.0002582487254988675,
+      "observed_length_H": 0.9344657277428999,
+      "predicted_length_H": 0.9341326270048
+    },
+    {
+      "completed": true,
+      "duration": 0.3618223039067804,
+      "symmetric_distance_rmse_H": 9.539792297463751e-05,
+      "symmetric_hausdorff_H": 0.00025979446180080684,
+      "ordered_arclength_rmse_H": 9.755786593477132e-05,
+      "endpoint_error_H": 6.505603540869056e-05,
+      "observed_length_H": 0.9342917633257309,
+      "predicted_length_H": 0.9341627528925719
+    },
+    {
+      "completed": true,
+      "duration": 0.45407224474616437,
+      "symmetric_distance_rmse_H": 9.159465723735755e-05,
+      "symmetric_hausdorff_H": 0.00029299862222979426,
+      "ordered_arclength_rmse_H": 9.584445505165227e-05,
+      "endpoint_error_H": 6.0725348443839285e-05,
+      "observed_length_H": 0.9188842584541685,
+      "predicted_length_H": 0.9187035036941577
+    },
+    {
+      "completed": true,
+      "duration": 0.2739735835937949,
+      "symmetric_distance_rmse_H": 9.288857840149462e-05,
+      "symmetric_hausdorff_H": 0.00025835946179875207,
+      "ordered_arclength_rmse_H": 0.00010619342706281522,
+      "endpoint_error_H": 0.00012141279346990597,
+      "observed_length_H": 0.8906452037566945,
+      "predicted_length_H": 0.8903819377531099
+    }
+  ],
+  "seconds": 3.007364482999037,
+  "checkpoint_sha256": "e46687f8d50818329072eca1af7c70136fb9e3d314207f89e9427ccc140dfbf9"
+}

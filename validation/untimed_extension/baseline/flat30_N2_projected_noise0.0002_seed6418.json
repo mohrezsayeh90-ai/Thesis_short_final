@@ -1,0 +1,72 @@
+{
+  "profile": "flat30",
+  "tracks": 2,
+  "method": "projected",
+  "noise": 0.0002,
+  "seed": 6418,
+  "modes": 12,
+  "points": 97,
+  "budget": 350,
+  "inlet_error": 4.488043498866822,
+  "velocity_error": 1.8499220781810641,
+  "pressure_error": 2.793248001907814,
+  "mean_speed": 1.0048838348446008,
+  "inferred_duration": [
+    0.3617196553934111,
+    0.3617976037782765
+  ],
+  "reference_duration": [
+    0.3617733530428633,
+    0.36175356775515816
+  ],
+  "selection": {
+    "start": 1,
+    "objective": 0.01780704745435117,
+    "iterations": 136,
+    "converged": true,
+    "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "spline_minimum": 0.0
+  },
+  "candidates": [
+    {
+      "start": 0,
+      "objective": 0.01780704745571037,
+      "iterations": 154,
+      "converged": true,
+      "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "spline_minimum": 0.0
+    },
+    {
+      "start": 1,
+      "objective": 0.01780704745435117,
+      "iterations": 136,
+      "converged": true,
+      "status": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "spline_minimum": 0.0
+    }
+  ],
+  "replay": [
+    {
+      "completed": true,
+      "duration": 0.36159614796958933,
+      "symmetric_distance_rmse_H": 9.884356598203254e-05,
+      "symmetric_hausdorff_H": 0.00027346104890811905,
+      "ordered_arclength_rmse_H": 0.0001336998167330704,
+      "endpoint_error_H": 0.0002212096478984577,
+      "observed_length_H": 0.9344657277428999,
+      "predicted_length_H": 0.9341467070207236
+    },
+    {
+      "completed": true,
+      "duration": 0.3617903248772158,
+      "symmetric_distance_rmse_H": 9.529874614093904e-05,
+      "symmetric_hausdorff_H": 0.0002644875803358678,
+      "ordered_arclength_rmse_H": 9.735501431680613e-05,
+      "endpoint_error_H": 6.475014770426218e-05,
+      "observed_length_H": 0.9342917633257309,
+      "predicted_length_H": 0.9341625956296724
+    }
+  ],
+  "seconds": 1.9773769439998432,
+  "checkpoint_sha256": "e46687f8d50818329072eca1af7c70136fb9e3d314207f89e9427ccc140dfbf9"
+}
