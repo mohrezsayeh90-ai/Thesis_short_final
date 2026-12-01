@@ -118,7 +118,7 @@ def design_plot(a,out):
     markers = ['o','s','^','D','v','P']
     design = a.json('design.json')
     for i in range(1,7):
-        d = a.csv(f'observations/nine30/clean_{i}.csv')
+        d = a.csv(f'observations/waves3_r30/clean_{i}.csv')
         assert len(d)==81
         np.testing.assert_allclose(d['t'],np.linspace(0,design['horizon'],81),atol=1e-14)
         np.testing.assert_allclose([d['x'][0],d['y'][0]],design['launches'][i-1][0],atol=1e-14)
@@ -143,13 +143,13 @@ def errors_plot(summary,out,minimum_color_max=0):
                           bottom=.28,top=.92,wspace=.55)
     ax = fig.add_subplot(gs[0,0]);curves=fig.add_subplot(gs[0,1])
     bar = fig.add_axes([.17,.155,.367,.025])
-    im = ax.pcolormesh(np.arange(6)-.5,np.arange(11)-.5,matrix,
+    im = ax.pcolormesh(np.arange(6)-.5,np.arange(len(order)+1)-.5,matrix,
                        cmap='magma_r',vmin=0,vmax=color_max,rasterized=False)
-    ax.set(xlim=(-.5,4.5),ylim=(9.5,-.5),xticks=range(5),xticklabels=counts,yticks=range(10),
+    ax.set(xlim=(-.5,4.5),ylim=(len(order)-.5,-.5),xticks=range(5),xticklabels=counts,yticks=range(len(order)),
            yticklabels=[LABELS[name] for name in order],xlabel=r'$N_p$')
     ax.set_title('(a)',loc='left',fontsize=8)
     ax.tick_params(labelsize=8,pad=2,length=2)
-    for i in range(10):
+    for i in range(len(order)):
         for j in range(5):
             value=matrix[i,j];text=f'{value:.4f}' if value<.01 else f'{value:.2f}'
             ax.text(j,i,text,ha='center',va='center',fontsize=7.5,
@@ -159,7 +159,7 @@ def errors_plot(summary,out,minimum_color_max=0):
     cb.ax.tick_params(labelsize=7.5,pad=1,length=2)
     cb.solids.set_rasterized(False)
     cb.solids.set_edgecolor('face')
-    displayed = ['beta5', 'lobes4_r30', 'nine30']
+    displayed = ['beta5', 'lobes4_r30', 'waves3_r30']
     for name,color,style in zip(displayed, ['#4477AA','#AA3377','#AA8800'], ['--','-.',':']):
         curves.plot(counts,matrix[order.index(name)],color=color,ls=style,marker='o',ms=2.5,lw=1,label=LABELS[name])
     median = np.median(matrix,axis=0)
@@ -175,7 +175,7 @@ def errors_plot(summary,out,minimum_color_max=0):
 
 
 def profiles_plot(inlets,out,minimum_upper_limit=0):
-    names=['beta5','lobes4_r30','flat30','nine30']
+    names=['beta5','lobes4_r30','flat30','waves3_r30']
     fig,axes=plt.subplots(2,2,figsize=(6.27,4.35),sharex=True,sharey=True)
     maximum=max(float(inlets[name,n][key].max()) for name in names for n in range(2,7)
                 for key in ['truth','estimated'])
