@@ -78,6 +78,8 @@ def main():
                            'bands': [list(rect) for rect in bands]})
         if not review:
             raise ValueError('No review passages were selected.')
+        from review_current_thesis import mark
+        mark(normal)
         normal.save(temporary, garbage=3, deflate=True)
     temporary.replace(output)
     (normal_folder / 'review-highlights.json').write_text(json.dumps(review, indent=2))
