@@ -1,0 +1,346 @@
+{
+  "batch": "A01–A15",
+  "completed_in_batch": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A08",
+    "A09",
+    "A10",
+    "A11",
+    "A12",
+    "A13",
+    "A14",
+    "A15"
+  ],
+  "advisor_role_user_confirmed": "استاد مشاور",
+  "items": [
+    {
+      "id": "A01",
+      "completed": true,
+      "checkmark": "✅",
+      "status": "اصلاح شد",
+      "implementation": "نام دکتر محمد صادق کریمی با تأیید کاربر به‌عنوان استاد مشاور در جلد فارسی و انگلیسی درج شد."
+    },
+    {
+      "id": "A02",
+      "completed": true,
+      "checkmark": "✅",
+      "status": "اصلاح شد",
+      "implementation": "برچسب نسخهٔ بازبینی و review draft از تاریخ جلدهای فارسی و انگلیسی حذف شد."
+    },
+    {
+      "id": "A03",
+      "completed": true,
+      "checkmark": "✅",
+      "status": "اصلاح شد",
+      "implementation": "سپاسگزاری با قدردانی از استاد راهنما و مشاور، پدر و مادر و همسر مطابق مضمون یادداشت بازنویسی شد."
+    },
+    {
+      "id": "A04",
+      "completed": true,
+      "checkmark": "✅",
+      "status": "اصلاح شد",
+      "implementation": "متن تقدیم به یاد درگذشتگان آرزومند حضور در شریف و به خانوادهٔ کاکازاده در پایین صفحهٔ سپاس درج شد."
+    },
+    {
+      "id": "A05",
+      "completed": true,
+      "checkmark": "✅",
+      "status": "اصلاح شد",
+      "implementation": "اصطلاح در تمام فایل‌های فعال فصل‌ها و چکیدهٔ فارسی به شبکهٔ عصبی مبتنی بر فیزیک یا صورت متناسب با عملگر و آموزش یکسان شد؛ عنوان‌های انگلیسی منابع تغییر نکردند."
+    },
+    {
+      "id": "A06",
+      "completed": true,
+      "checkmark": "✅",
+      "status": "اصلاح شد",
+      "implementation": "استنادهای هدفمند به مبانی جریان، حرکت ذره، تقریب بیش‌میرا، مشتق‌گیری خودکار، اعمال قیود و یادگیری از مسیر در فصل روش افزوده شد؛ Adam و L-BFGS دو منبع اصلی تازه دارند و فصل نتایج نیز به مطالعهٔ جریان با ورودی متغیر ارجاع گرفت."
+    },
+    {
+      "id": "A07",
+      "completed": true,
+      "checkmark": "✅",
+      "status": "اصلاح شد",
+      "implementation": "بند معرفی عمومی جریان به هندسه، شرایط مرزی و مجهول‌بودن ورودی محدود شد؛ جزئیات پروفایل در بخش تخصصی حفظ شد."
+    },
+    {
+      "id": "A08",
+      "completed": true,
+      "checkmark": "✅",
+      "status": "اصلاح شد",
+      "implementation": "تعبیر به‌صورت تحلیلی تجویز می‌شود از بند معرفی عمومی حذف شد؛ کاربردهای ضروری تحلیلی در اعتبارسنجی و انتگرال زمانی حفظ شدند."
+    },
+    {
+      "id": "A09",
+      "completed": true,
+      "checkmark": "✅",
+      "status": "اصلاح شد",
+      "implementation": "وابستگی درگ به سرعت لغزش و نبود جملهٔ منبع حرکت ذره در معادلات جریان جایگزین عبارت کوپل یک‌طرفه شد."
+    },
+    {
+      "id": "A10",
+      "completed": true,
+      "checkmark": "✅",
+      "status": "اصلاح شد",
+      "implementation": "شرط کوچک‌بودن زمان آرامش نسبت به زمان تغییر نیرو و جریان و استناد مستقیم به Furlani2006Transport کنار تعریف بیش‌میرا افزوده شد."
+    },
+    {
+      "id": "A11",
+      "completed": true,
+      "checkmark": "✅",
+      "status": "اصلاح شد",
+      "implementation": "جملهٔ مشخص‌شده حذف شد؛ رابطهٔ بی‌بعد جریان و حرکت ذره و تمام مقادیر مدل حفظ شدند."
+    },
+    {
+      "id": "A12",
+      "completed": true,
+      "checkmark": "✅",
+      "status": "اصلاح شد",
+      "implementation": "شماتیک مسیر بازترسیم شد؛ فاصلهٔ برچسب‌ها، فرمول، پیکان‌ها و کادرها در تصویر و اندازهٔ چاپ کنترل شدند."
+    },
+    {
+      "id": "A13",
+      "completed": true,
+      "checkmark": "✅",
+      "status": "اصلاح شد",
+      "implementation": "۲۵ گرهٔ ویژگی ثابت و پنج واحد خروجی خطی، اتصالات و شمار ۱۲۵ وزن مطابق مدل فعلی رسم شدند؛ لایهٔ پنهانِ استفاده‌نشده اضافه نشد."
+    },
+    {
+      "id": "A14",
+      "completed": true,
+      "checkmark": "✅",
+      "status": "اصلاح شد",
+      "implementation": "پنج بازهٔ جدول با رقم لاتین و جداکنندهٔ اعشاری نقطه نمایش داده می‌شوند؛ مقدار بازه‌ها تغییر نکرده است."
+    },
+    {
+      "id": "A15",
+      "completed": true,
+      "checkmark": "✅",
+      "status": "اصلاح شد",
+      "implementation": "دو مختصهٔ طولانی با تعریف دقیق فاصلهٔ d_p*/2+10^-5 از هر دیواره جایگزین شدند؛ از H*=0.30 و d_p*=0.025 همان 0.01251 و 0.28749 حاصل می‌شود."
+    },
+    {
+      "id": "A16",
+      "completed": false,
+      "checkmark": "❌",
+      "status": "باقی‌مانده",
+      "implementation": ""
+    },
+    {
+      "id": "A17",
+      "completed": false,
+      "checkmark": "❌",
+      "status": "باقی‌مانده",
+      "implementation": ""
+    },
+    {
+      "id": "A18",
+      "completed": false,
+      "checkmark": "❌",
+      "status": "باقی‌مانده با وابستگی علمی",
+      "implementation": ""
+    },
+    {
+      "id": "A19",
+      "completed": true,
+      "checkmark": "✅",
+      "status": "قبلاً انجام شده",
+      "implementation": ""
+    },
+    {
+      "id": "A20",
+      "completed": false,
+      "checkmark": "❌",
+      "status": "بخشی انجام شده",
+      "implementation": ""
+    },
+    {
+      "id": "A21",
+      "completed": true,
+      "checkmark": "✅",
+      "status": "قبلاً انجام شده",
+      "implementation": ""
+    },
+    {
+      "id": "A22",
+      "completed": false,
+      "checkmark": "❌",
+      "status": "تعارض عددی؛ نیازمند لاگ",
+      "implementation": ""
+    },
+    {
+      "id": "A23",
+      "completed": false,
+      "checkmark": "❌",
+      "status": "باقی‌مانده",
+      "implementation": ""
+    },
+    {
+      "id": "A24",
+      "completed": false,
+      "checkmark": "❌",
+      "status": "بخشی انجام شده",
+      "implementation": ""
+    },
+    {
+      "id": "A25",
+      "completed": true,
+      "checkmark": "✅",
+      "status": "در نسخهٔ فعلی سازگار",
+      "implementation": "ترتیب ۶۳ مدخلِ نسخهٔ فعلی با نخستین استناد در فایل‌های aux تطبیق داده شد؛ نسخهٔ مبنای ۶۰مدخلی نیز از قبل سازگار بود."
+    },
+    {
+      "id": "A26",
+      "completed": true,
+      "checkmark": "✅",
+      "status": "در این گزارش انجام شد",
+      "implementation": ""
+    },
+    {
+      "id": "A27",
+      "completed": false,
+      "checkmark": "❌",
+      "status": "موکول به اجازهٔ جداگانه",
+      "implementation": ""
+    },
+    {
+      "id": "A28",
+      "completed": false,
+      "checkmark": "❌",
+      "status": "باقی‌مانده",
+      "implementation": ""
+    },
+    {
+      "id": "A29",
+      "completed": false,
+      "checkmark": "❌",
+      "status": "بخشی انجام شده",
+      "implementation": ""
+    },
+    {
+      "id": "A30",
+      "completed": false,
+      "checkmark": "❌",
+      "status": "باقی‌مانده",
+      "implementation": ""
+    },
+    {
+      "id": "A31",
+      "completed": false,
+      "checkmark": "❌",
+      "status": "نیازمند تصمیم علمی",
+      "implementation": ""
+    },
+    {
+      "id": "A32",
+      "completed": false,
+      "checkmark": "❌",
+      "status": "باقی‌مانده",
+      "implementation": ""
+    },
+    {
+      "id": "A33",
+      "completed": false,
+      "checkmark": "❌",
+      "status": "باقی‌مانده با وابستگی علمی",
+      "implementation": ""
+    },
+    {
+      "id": "A34",
+      "completed": false,
+      "checkmark": "❌",
+      "status": "باقی‌مانده با ارجاع‌های وابسته",
+      "implementation": ""
+    },
+    {
+      "id": "A35",
+      "completed": false,
+      "checkmark": "❌",
+      "status": "باقی‌مانده با وابستگی علمی",
+      "implementation": ""
+    },
+    {
+      "id": "A36",
+      "completed": false,
+      "checkmark": "❌",
+      "status": "بخشی انجام شده",
+      "implementation": ""
+    },
+    {
+      "id": "A37",
+      "completed": false,
+      "checkmark": "❌",
+      "status": "باقی‌مانده با وابستگی علمی",
+      "implementation": ""
+    },
+    {
+      "id": "A38",
+      "completed": false,
+      "checkmark": "❌",
+      "status": "به اولویت بعد موکول شده",
+      "implementation": ""
+    },
+    {
+      "id": "A39",
+      "completed": true,
+      "checkmark": "✅",
+      "status": "در این گزارش انجام شد",
+      "implementation": ""
+    },
+    {
+      "id": "A40",
+      "completed": false,
+      "checkmark": "❌",
+      "status": "باقی‌مانده با حذف ارجاع‌های وابسته",
+      "implementation": ""
+    },
+    {
+      "id": "A41",
+      "completed": false,
+      "checkmark": "❌",
+      "status": "باقی‌مانده",
+      "implementation": ""
+    },
+    {
+      "id": "A42",
+      "completed": false,
+      "checkmark": "❌",
+      "status": "باقی‌مانده",
+      "implementation": ""
+    },
+    {
+      "id": "A43",
+      "completed": false,
+      "checkmark": "❌",
+      "status": "باقی‌مانده",
+      "implementation": ""
+    },
+    {
+      "id": "A44",
+      "completed": false,
+      "checkmark": "❌",
+      "status": "بخشی انجام شده",
+      "implementation": ""
+    },
+    {
+      "id": "A45",
+      "completed": false,
+      "checkmark": "❌",
+      "status": "باقی‌مانده",
+      "implementation": ""
+    },
+    {
+      "id": "A46",
+      "completed": false,
+      "checkmark": "❌",
+      "status": "باقی‌مانده",
+      "implementation": ""
+    }
+  ],
+  "current_thesis_pages": 142
+}
