@@ -1,0 +1,51 @@
+{
+  "baseline_commit": "24cf6024",
+  "thesis_pdf_sha256": "131d6e9ae6ed7e80dcdd6a84c7e265adbea58352ecc7724a936e00229fb01c10",
+  "thesis_pages": 141,
+  "input_files": {
+    "B": {
+      "name": "Theasis_Comments_B.pdf",
+      "sha256": "ac76d95eb9a0bb555e8516110e55dc00c78914e53ec52a8bf9ecdf4696cd2111",
+      "pages": 164
+    },
+    "C": {
+      "name": "Thesis_Comments6.pdf",
+      "sha256": "767eca5b225ddf721b09d05387a7e5a55cd15952c68f248388cb9ffe9004fe0c",
+      "pages": 156
+    },
+    "F": {
+      "name": "متن با نکات نیاز به تغییر.pdf",
+      "sha256": "c2b462679bf36591e237479294335452592c2c9d558bfe5a0b3b597d5a069e4e",
+      "pages": 129
+    },
+    "inventory": {
+      "name": "Thesis_Comments_Inventory.docx",
+      "sha256": "6d9194bda56c747667570b81258e6a99d6753db51dc5621762a1642a67a66946",
+      "pages": null
+    }
+  },
+  "inventory_rows": 249,
+  "explicit_notes": 52,
+  "highlights": 143,
+  "red_text": 54,
+  "consolidated_actions": 46,
+  "action_categories": {
+    "باقی‌مانده یا نیازمند بررسی": 34,
+    "موجود و تأییدشده": 3,
+    "نیمه‌انجام‌شده": 5,
+    "پاسخ‌داده‌شده در ممیزی": 2,
+    "موکول‌شده": 2
+  },
+  "method": "Flattened PDF comments are not PDF annotation objects. Word inventory transcribed all rows; original PDF pages checked for context. Direct notes mapped manually to present sections/source lines/page ranges; remaining markers carry explicit confidence and thematic-match labels. No automatic thematic match is a claim of verbatim text retention.",
+  "citation_order_check": "All 60 BibTeX entries match first-citation order in the recursive aux stream. No descending multi-key cite group found in chapter sources.",
+  "thesis_changes": "none",
+  "report_scope": "Identification only; no new model training, no numerical experiments, no thesis edits.",
+  "verification": {
+    "report_pdf_pages": 8,
+    "all_249_source_rows_retained_verbatim": true,
+    "all_52_notes_assigned_once": true,
+    "all_46_action_ids_present_in_report": true,
+    "tracked_thesis_files_unchanged": true,
+    "term_occurrence_rows": 36
+  }
+}
