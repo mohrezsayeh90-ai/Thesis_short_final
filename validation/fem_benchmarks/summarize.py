@@ -10,7 +10,7 @@ from poiseuille import ROOT
 
 def main():
  rows=[json.loads((ROOT/f'results/dfg_{i}.json').read_text()) for i in range(3)]
- with (ROOT/'results/dfg_mesh_study.csv').open('w') as f:w=csv.DictWriter(f,fieldnames=rows[0]);w.writeheader();w.writerows(rows)
+ with (ROOT/'results/dfg_mesh_study.csv').open('w') as f:w=csv.DictWriter(f,fieldnames=rows[0],lineterminator="\n");w.writeheader();w.writerows(rows)
  d=np.load(ROOT/'results/dfg_2.npz');m=MeshTri(d['points'],d['triangles']);ub=Basis(m,ElementVector(ElementTriP2()),intorder=5);pb=Basis(m,ElementTriP1(),intorder=5);sol=d['solution'];uv=ub.interpolate(sol[:ub.N]);components=ub.split(sol[:ub.N]);u=components[0][0][:m.nvertices];v=components[1][0][:m.nvertices];p=sol[ub.N:];tri=mtri.Triangulation(*m.p,m.t.T)
  fig,axs=plt.subplots(2,1,figsize=(11,4.7),sharex=True)
  for ax,z,title in zip(axs,[np.hypot(u,v),p],['Velocity magnitude','Pressure (natural outlet gauge)']):

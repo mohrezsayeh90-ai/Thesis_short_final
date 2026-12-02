@@ -19,6 +19,7 @@ def mesh_for(level):
  for a in arcs:gmsh.model.mesh.setTransfiniteCurve(a,n//4+1)
  gmsh.option.setNumber('Mesh.Algorithm',6);gmsh.model.mesh.generate(2)
  gmsh.write(str(ROOT/f'results/dfg_mesh_{level}.msh'))
+ mesh_file=ROOT/f'results/dfg_mesh_{level}.msh';mesh_file.write_text('\n'.join(line.rstrip() for line in mesh_file.read_text().splitlines())+'\n')
  tags,coords,_=gmsh.model.mesh.getNodes();coords=np.array(coords).reshape(-1,3)[:,:2];lookup={int(tag):i for i,tag in enumerate(tags)}
  _,conn=gmsh.model.mesh.getElementsByType(2);t=np.array([lookup[int(k)] for k in conn]).reshape(-1,3).T
  gmsh.finalize();m=MeshTri(coords.T,t).remove_unused_nodes()

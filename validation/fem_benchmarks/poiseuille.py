@@ -32,7 +32,7 @@ def main():
    row=dict(solver=model,nx=nx,ny=ny,triangles=2*nx*ny,reynolds=re,relative_u_l2_percent=100*np.linalg.norm(f[:,0]-exact[:,0])/np.linalg.norm(exact[:,0]),v_rms_over_Uin_percent=100*np.sqrt(np.mean(f[:,1]**2)),v_max_over_Uin=float(abs(f[:,1]).max()),pressure_drop=float(dp),exact_pressure_drop=true_dp,pressure_drop_error_percent=100*abs(dp-true_dp)/true_dp,relative_pressure_l2_percent=100*np.linalg.norm(f[:,2]-exact[:,2])/np.linalg.norm(exact[:,2]),mass_flux_max_error_percent=100*max(abs(np.array(flux)-1)),seconds=time.monotonic()-t,iterations=meta['iterations'],residual=meta.get('nonlinear_residual',meta.get('algebraic_residual')))
    rows.append(row);saved[f'{model}_{nx}']=f;print(json.dumps(row),flush=True)
    (ROOT/'results/poiseuille.json').write_text(json.dumps(rows,indent=2))
- with (ROOT/'results/poiseuille.csv').open('w') as stream:writer=csv.DictWriter(stream,fieldnames=rows[0]);writer.writeheader();writer.writerows(rows)
+ with (ROOT/'results/poiseuille.csv').open('w') as stream:writer=csv.DictWriter(stream,fieldnames=rows[0],lineterminator="\n");writer.writeheader();writer.writerows(rows)
  np.savez_compressed(ROOT/'results/poiseuille_fields.npz',xy=xy,exact=exact,**saved)
  fig,ax=plt.subplots(1,3,figsize=(12,3.8));ys=np.linspace(0,1,101);ax[0].plot(6*ys*(1-ys),ys,'k-',label='Exact')
  for model in ['inlet','wall']:
