@@ -1,0 +1,34 @@
+[
+  {
+    "case": "plane_poiseuille",
+    "status": "run",
+    "runs": 6,
+    "reference": "exact analytical solution; linked PMC article not yet inspected"
+  },
+  {
+    "case": "planar_FDA_nozzle",
+    "status": "not_run",
+    "reason": "publisher access blocked; published geometry, Re convention and profile data not yet verified"
+  },
+  {
+    "case": "DFG_2D_1",
+    "status": "run",
+    "runs": 3,
+    "reference": "FEAT3 institutional implementation, pinned reference constants and geometry"
+  },
+  {
+    "case": "U_bend_Moshkin",
+    "status": "considered_not_run",
+    "reason": "optional; no verified setup/data inspected"
+  },
+  {
+    "case": "Armaly_step",
+    "status": "considered_not_run",
+    "reason": "optional; no verified setup/data inspected"
+  },
+  {
+    "case": "slip_sinusoidal_channel",
+    "status": "excluded",
+    "reason": "wall condition incompatible with no-slip thesis FEM"
+  }
+]

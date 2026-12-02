@@ -1,0 +1,19 @@
+{
+  "level": 2,
+  "triangles": 8144,
+  "velocity_dofs": 33436,
+  "pressure_dofs": 4287,
+  "cylinder_segments": 192,
+  "iterations": 28,
+  "residual": 1.701161203882466e-13,
+  "drag": 5.578925222668459,
+  "lift": 0.010630883900081097,
+  "pressure_difference": 0.11750723887667565,
+  "seconds": 31.391251015000307,
+  "drag_reference": 5.57953523384,
+  "drag_error_percent": 0.010933010474444078,
+  "lift_reference": 0.010618948146,
+  "lift_error_percent": 0.11240053079638881,
+  "pressure_difference_reference": 0.11752016697,
+  "pressure_difference_error_percent": 0.011000744517030628
+}

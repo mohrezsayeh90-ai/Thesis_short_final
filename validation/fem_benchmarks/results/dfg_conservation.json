@@ -1,0 +1,12 @@
+{
+  "section_x": [
+    0.01,
+    2.19
+  ],
+  "flux": [
+    0.08199889774450185,
+    0.0820000227302887
+  ],
+  "exact_inlet_flux": 0.082,
+  "relative_flux_difference_percent": 0.001371933886397764
+}

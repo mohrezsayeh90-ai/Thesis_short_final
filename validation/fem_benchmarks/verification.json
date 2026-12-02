@@ -1,0 +1,9 @@
+{
+  "thesis_pdf_unchanged": true,
+  "thesis_pdf_sha256": "28a331a80dbd17fa36f13aa5e561468ed501c53bf06722732ac43de6a4fbfd94",
+  "run_cases": [
+    "plane_poiseuille",
+    "DFG_2D_1"
+  ],
+  "pending_required_case": "planar_FDA_nozzle"
+}

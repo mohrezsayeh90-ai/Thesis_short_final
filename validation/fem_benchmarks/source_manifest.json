@@ -1,0 +1,20 @@
+{
+  "thesis_head": "525e7da2",
+  "thesis_pdf_sha256": "28a331a80dbd17fa36f13aa5e561468ed501c53bf06722732ac43de6a4fbfd94",
+  "sources": [
+    {
+      "file": "inlet_fem.py",
+      "repository": "inverse_fromtrajectory_to_FlowReconstruction",
+      "commit": "f6b8690059716e809c2dac27c8715e65fcb1d267",
+      "path": "validation/fem.py",
+      "sha256": "2547b55abb60ae9c0bfd222b31aa5866e4103d969250f2b6b0dc32428eafd25a"
+    },
+    {
+      "file": "wall_reference.py",
+      "repository": "Wall_deeponet_changeable",
+      "commit": "8b0e1f8ffdf54e2915ec107cc5593955ab6ebaa4",
+      "path": "geometry_operator/reference.py",
+      "sha256": "c388e9ae1c9bab3a436ebc8fe5b12a4b44fc687471c3fc101ce7debf87faa7ba"
+    }
+  ]
+}

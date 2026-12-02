@@ -1,0 +1,23 @@
+Source: https://github.com/tudo-math-ls3/feat3/blob/e8d218ef423155a50bb39d981a2c6847a585ac4a/applications/ccnd/ccnd_common_dfg95.hpp
+Extracted reference constants, lines 281-285:
+// FEAT3: Finite Element Analysis Toolbox, Version 3
+// Copyright (C) 2010 by Stefan Turek & the FEAT group
+// FEAT3 is released under the GNU General Public License version 3,
+// see the file 'copyright.txt' in the top level directory for details.
+      // reference values for benchmark values
+      DataType ref_drag = DataType(dim == 2 ? 5.57953523384 : 6.18533);
+      DataType ref_lift = DataType(dim == 2 ? 0.010618948146 : 0.009401);
+      DataType ref_side = DataType(0.0);
+      DataType ref_p_diff = DataType(dim == 2 ? 0.11752016697 : 0.170826996);
+
+Pressure points, lines 439-448:
+        // reference pressure points
+        typename InvMappingType::ImagePointType v_a, v_e;
+        if(dim == 2)
+        {
+          v_a[0] = DataType(0.15);
+          v_e[0] = DataType(0.25);
+          v_a[1] = v_e[1] = DataType(0.2);
+        }
+        else
+        {
