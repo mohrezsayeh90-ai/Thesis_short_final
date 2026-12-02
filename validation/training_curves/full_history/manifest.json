@@ -1,0 +1,191 @@
+{
+  "final_checkpoints": [
+    {
+      "name": "wall",
+      "figure": "01_variable_wall",
+      "repo": "wall",
+      "revision": "8b0e1f8ffdf54e2915ec107cc5593955ab6ebaa4",
+      "log": "artifacts/molab/soap-warmcos50k-v1/continuation/training.jsonl",
+      "checkpoint": "artifacts/molab/soap-warmcos50k-v1/continuation/snapshots/checkpoint_442400.npz",
+      "info": "artifacts/molab/soap-warmcos50k-v1/run_config.json",
+      "sha256": "722df80b9524c2fc517a2a8d01360f2f5da62a6d895b7e090dcd0b02e13fad62",
+      "anchor": 392400,
+      "final": 442400,
+      "window": 100,
+      "log_sha256": "4a8efee9edc7022bf85c8f5f94909b9696dfe8f1a480947508d5ba562bdc3f6a",
+      "config_sha256": "7d8f9c93db0a9a6a5fe98355a34767c084b7c50062927d272b598a0f57d8381d",
+      "samples": 5001,
+      "first_logged_step": 392401,
+      "last_logged_step": 442400,
+      "minimum_logged_loss": 0.0017876829952001572,
+      "final_logged_loss": 0.0047316476702690125
+    },
+    {
+      "name": "inlet",
+      "figure": "02_variable_inlet",
+      "repo": "flow",
+      "revision": "f6b8690059716e809c2dac27c8715e65fcb1d267",
+      "log": "reports/experiments/soap_cosine_200k/training.jsonl",
+      "checkpoint": "reports/experiments/soap_cosine_200k/final_checkpoint.npz",
+      "info": "reports/experiments/soap_cosine_200k/config.json",
+      "sha256": "e46687f8d50818329072eca1af7c70136fb9e3d314207f89e9427ccc140dfbf9",
+      "anchor": 114000,
+      "final": 314000,
+      "window": 20,
+      "log_sha256": "d378d36ff720ea56bed9a993dadb3c0b36f44fda7968e0c7b4dfedf14b5e8b73",
+      "config_sha256": "de92ee5ab651577329b9860a9033b22d4aeae9bb87d173e3232aeaef533d1c83",
+      "samples": 4001,
+      "first_logged_step": 114001,
+      "last_logged_step": 314000,
+      "minimum_logged_loss": 0.06671175360679626,
+      "final_logged_loss": 0.22771920263767242
+    },
+    {
+      "name": "magnetic",
+      "figure": "03_magnetic",
+      "repo": "magnetic",
+      "revision": "a4fc9d722487a5af09b9a05c745f5184d1c87b22",
+      "log": "results/operator/progress.json",
+      "checkpoint": "results/operator/checkpoint.pt",
+      "info": "results/operator/training.json",
+      "sha256": "080b7e5dd76c98a75fca7f92cc4ec314907a7f7340c809b739b1e2eabc0e3133",
+      "anchor": 0,
+      "final": 24000,
+      "window": 5,
+      "log_sha256": "1be1808cd3208ec70661260502c75ace7fd6fc697a35ad4d31241ca1aa019ece",
+      "config_sha256": "06b3e48271dcb5bab959cab86f152056f01acaf559d8771b38cfc06c2ab65029",
+      "samples": 49,
+      "first_logged_step": 1,
+      "last_logged_step": 24000,
+      "minimum_logged_loss": 0.00010541594383539632,
+      "final_logged_loss": 0.0002603251487016678
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "wall_adam_history",
+      "model": "wall",
+      "revision": "8b0e1f8ffdf54e2915ec107cc5593955ab6ebaa4",
+      "source_path": "reports/full_training_history/training_history.csv",
+      "local_path": "sources/wall_adam_history.csv",
+      "sha256": "fde87e6e4d0968d4923b58153ba67dd62b4c53f6b308fe728e151a039d39d468"
+    },
+    {
+      "source_id": "wall_adam_provenance",
+      "model": "wall",
+      "revision": "8b0e1f8ffdf54e2915ec107cc5593955ab6ebaa4",
+      "source_path": "reports/full_training_history/sources.json",
+      "local_path": "sources/wall_adam_provenance.json",
+      "sha256": "0a9d0b5a7c47de2caaa3aa03b4c6dbd8ea41a07019d4ba7aee54dc18f262aedf"
+    },
+    {
+      "source_id": "wall_soap_screen_2e5",
+      "model": "wall",
+      "revision": "8b0e1f8ffdf54e2915ec107cc5593955ab6ebaa4",
+      "source_path": "artifacts/molab/soap-trials-v1/soap_2e5/training.jsonl",
+      "local_path": "sources/wall_soap_screen_2e5.jsonl",
+      "sha256": "23992aa10cbe78469e166c33fe0d9bd377ce3e1485f705e2b4067267142aea17"
+    },
+    {
+      "source_id": "wall_soap_continue10k",
+      "model": "wall",
+      "revision": "8b0e1f8ffdf54e2915ec107cc5593955ab6ebaa4",
+      "source_path": "artifacts/molab/soap-continue10k-v1/continuation/training.jsonl",
+      "local_path": "sources/wall_soap_continue10k.jsonl",
+      "sha256": "472a738beb81f00666b86d8faa42d11c014be86d95ab0d92d9ad538f2afc5105"
+    },
+    {
+      "source_id": "wall_soap_continue20k",
+      "model": "wall",
+      "revision": "8b0e1f8ffdf54e2915ec107cc5593955ab6ebaa4",
+      "source_path": "artifacts/molab/soap-continue20k-v1/continuation/training.jsonl",
+      "local_path": "sources/wall_soap_continue20k.jsonl",
+      "sha256": "cfa37a23c7ecb2012eb83c6174a2332d9f0293feb050e11a79a64640fad4b292"
+    },
+    {
+      "source_id": "wall_soap_cosine_selected",
+      "model": "wall",
+      "revision": "8b0e1f8ffdf54e2915ec107cc5593955ab6ebaa4",
+      "source_path": "artifacts/molab/soap-cosine100k-v1/continuation/training.jsonl",
+      "local_path": "sources/wall_soap_cosine_selected.jsonl",
+      "sha256": "d5ca9a026b646cf7b12ae12899dcf76bc7fcacd1863398e94ad4afcbd7220c20"
+    },
+    {
+      "source_id": "wall_soap_highlr50k",
+      "model": "wall",
+      "revision": "8b0e1f8ffdf54e2915ec107cc5593955ab6ebaa4",
+      "source_path": "artifacts/molab/soap-highlr50k-v1/continuation/training.jsonl",
+      "local_path": "sources/wall_soap_highlr50k.jsonl",
+      "sha256": "e36e2c034b989c333c75ef2b07a86d6fe727048b92b058bb665780cef8a9b546"
+    },
+    {
+      "source_id": "inlet_adam_pilot",
+      "model": "inlet",
+      "revision": "f6b8690059716e809c2dac27c8715e65fcb1d267",
+      "source_path": "reports/experiments/pressure/training.jsonl",
+      "local_path": "sources/inlet_adam_pilot.jsonl",
+      "sha256": "aee2664aa9d9417db7f52ef5e48d46db68c7d8b89f89ddcb3148c070e8095209"
+    },
+    {
+      "source_id": "inlet_adam_selected94k",
+      "model": "inlet",
+      "revision": "f6b8690059716e809c2dac27c8715e65fcb1d267",
+      "source_path": "reports/experiments/pressure_long/training.jsonl",
+      "local_path": "sources/inlet_adam_selected94k.jsonl",
+      "sha256": "2f0fb776180928250a80cc0dec5cb396be2ce506ddd60d628c46608e289b03b9"
+    },
+    {
+      "source_id": "inlet_soap_screen_2e5",
+      "model": "inlet",
+      "revision": "f6b8690059716e809c2dac27c8715e65fcb1d267",
+      "source_path": "reports/experiments/soap_cosine_200k/optimizer_screening/soap_lr_2e5/training.jsonl",
+      "local_path": "sources/inlet_soap_screen_2e5.jsonl",
+      "sha256": "62dc7704520ac6059c9b8db5295a4aeb4e700ecdfa2f79cd3981c0e5c898b432"
+    },
+    {
+      "source_id": "wall_final",
+      "model": "wall",
+      "revision": "8b0e1f8ffdf54e2915ec107cc5593955ab6ebaa4",
+      "source_path": "artifacts/molab/soap-warmcos50k-v1/continuation/training.jsonl",
+      "local_path": "../wall_raw.jsonl",
+      "sha256": "4a8efee9edc7022bf85c8f5f94909b9696dfe8f1a480947508d5ba562bdc3f6a"
+    },
+    {
+      "source_id": "inlet_final",
+      "model": "inlet",
+      "revision": "f6b8690059716e809c2dac27c8715e65fcb1d267",
+      "source_path": "reports/experiments/soap_cosine_200k/training.jsonl",
+      "local_path": "../inlet_raw.jsonl",
+      "sha256": "d378d36ff720ea56bed9a993dadb3c0b36f44fda7968e0c7b4dfedf14b5e8b73"
+    },
+    {
+      "source_id": "magnetic_final",
+      "model": "magnetic",
+      "revision": "a4fc9d722487a5af09b9a05c745f5184d1c87b22",
+      "source_path": "results/operator/progress.json",
+      "local_path": "../magnetic_raw.json",
+      "sha256": "1be1808cd3208ec70661260502c75ace7fd6fc697a35ad4d31241ca1aa019ece"
+    }
+  ],
+  "smoothing": "Centered arithmetic mean within each phase and record kind; truncated edge windows. No cross-gap or cross-phase smoothing.",
+  "windows": {
+    "wall_raw": 100,
+    "wall_saved_100step_means": 10,
+    "inlet_adam": 5,
+    "inlet_soap": 20,
+    "magnetic": 5
+  },
+  "estimated_gaps": {
+    "wall": [
+      147216,
+      172401
+    ],
+    "inlet": [
+      99000,
+      114001
+    ],
+    "magnetic": null
+  },
+  "excluded": "Wall adaptive Adam after 287400; wall cosine branch after 342400; inlet Adam after selected step 94000; unselected optimizer trials.",
+  "estimate_method": "PCHIP interpolation of log(smoothed loss), using the final two left and initial two right recorded trend points. Only plotted gap points are estimated; they are exported separately and are not batch measurements."
+}

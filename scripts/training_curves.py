@@ -1,4 +1,4 @@
-"""Plot the final training runs of the three checkpoints used in the thesis."""
+"""Plot final-stage logs only; full-history figures use full_training_curves.py."""
 import argparse
 import csv
 import hashlib
@@ -15,7 +15,7 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "validation/training_curves"
-FIG = ROOT / "figs/training_curves"
+FIG = ROOT / "figs/training_curves/final_stage"
 SPECS = [
     dict(name="wall", figure="01_variable_wall", repo="wall",
          revision="8b0e1f8ffdf54e2915ec107cc5593955ab6ebaa4",

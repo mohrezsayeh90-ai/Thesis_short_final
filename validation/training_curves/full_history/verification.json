@@ -1,0 +1,35 @@
+{
+  "checks": "Exact source-value match; strictly ordered full ranges; selected lineage; smoothing windows; estimated gap isolation and endpoint bounds; three vector PDF pages.",
+  "models": [
+    {
+      "model": "wall",
+      "recorded_values": 40383,
+      "first_iteration": 1,
+      "final_iteration": 442400,
+      "source_values_exact": true,
+      "estimated_gap": [
+        147216,
+        172401
+      ]
+    },
+    {
+      "model": "inlet",
+      "recorded_values": 4480,
+      "first_iteration": 1,
+      "final_iteration": 314000,
+      "source_values_exact": true,
+      "estimated_gap": [
+        99000,
+        114001
+      ]
+    },
+    {
+      "model": "magnetic",
+      "recorded_values": 49,
+      "first_iteration": 1,
+      "final_iteration": 24000,
+      "source_values_exact": true,
+      "estimated_gap": null
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+model,first_iteration,final_iteration,raw_batch_records,saved_aggregate_records,estimated_gap_start,estimated_gap_end,final_logged_batch_loss
+wall,1,442400,40233,150,147217,172400,0.0047316476702690125
+inlet,1,314000,4480,0,99001,114000,0.22771920263767242
+magnetic,1,24000,49,0,,,0.0002603251487016678
