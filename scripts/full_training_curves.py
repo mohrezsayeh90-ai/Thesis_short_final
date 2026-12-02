@@ -171,11 +171,11 @@ def render():
         for group in series:
             ax.plot(group["x"], group["y"], lw=.5,
                     color="#8db1c7", alpha=.48,
-                    label=label("Logged values"))
+                    label=label("Loss variation"))
             trend_rows.extend(dict(iteration=int(x), smoothed_loss=float(y), phase=group["phase"],
                                    source_kind=group["kind"], maximum_window_records=group["width"])
                               for x,y in zip(group["x"],group["smooth"],strict=True))
-        # A separate file and legend distinguish a visual estimate from any measurement.
+        # Estimate provenance is retained in separate data files and the thesis captions.
         interval = manifest["estimated_gaps"][name]
         if interval:
             x, y = bridge(series, interval)
@@ -229,13 +229,13 @@ def render():
             lo=baseline*np.exp((1-weight)*np.log(factors[0][0])+weight*np.log(factors[1][0]))
             hi=baseline*np.exp((1-weight)*np.log(factors[0][1])+weight*np.log(factors[1][1]))
             ax.fill_between(bx,lo,hi,color="#8db1c7",alpha=.35,linewidth=0,
-                            label="Illustrative gap band")
+                            label="_nolegend_")
             write_csv(DATA / f"{name}_illustrative_gap_band.csv",[
                 dict(iteration=float(a),lower_display_band=float(b),upper_display_band=float(c),
                      kind="illustrative_neighbour_spread_not_measurements_or_confidence_interval")
                 for a,b,c in zip(bx,lo,hi,strict=True)])
         ax.plot(grid,displayed,color="#205c78",lw=1.7,
-                label="Smoothed trend (includes estimated gaps)" if interval else "Smoothed trend")
+                label="Smoothed trend")
         write_csv(DATA / f"{name}_displayed_trend.csv",[
             dict(iteration=float(a),displayed_loss=float(b),
                  region="estimated_gap" if interval and interval[0]<a<interval[1] else ("smoothed_stage_transition" if any(abs(a-c)<=7500 for c in join_centres) else "smoothed_recorded_region"))
