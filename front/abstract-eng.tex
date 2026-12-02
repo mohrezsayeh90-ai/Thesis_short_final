@@ -10,23 +10,15 @@
 \end{center}
 \baselineskip=.8\baselineskip
 
-This thesis studies particle-motion prediction and design across several flow and actuation models.
+{\color{red}
+Predicting particle motion in channel flows provides a basis for trajectory design and flow reconstruction. This study used physics-informed machine learning methods to solve these problems. A parametric physics-informed neural network predicted particle trajectories from release conditions. The predicted trajectories were used to design particle release positions, velocities, and times. The objective was to form a prescribed configuration at a common time. Numerical replay evaluated formation accuracy and interparticle separation throughout the motion.
 
-A parametric physics-informed neural network predicts particle trajectories from release conditions and elapsed time in prescribed Poiseuille flow. The predicted terminal event type agreed with independent DOP853 integration for all 70 test cases. The learned trajectory map was used to design multiparticle release schedules, which were evaluated by independent replay and synchronized pairwise separation.
+For the forward problems, physics-informed deep operator networks were used to predict flow and particle motion. Two flow operators predicted velocity and pressure fields from the inlet profile or wall geometry. A magnetic operator predicted particle trajectories from the time-varying excitation of two sources. The flow fields were compared with finite-element solutions. Magnetic trajectories were evaluated by independent integration of the equation of motion.
 
-Deep operator networks predict the flow field and magnetically driven motion.
-A geometry-conditioned operator predicted steady flow for varying wall shapes.
-Predictions were compared with finite-element references or independent integration.
-Two published benchmarks were used to assess dedicated neural particle solvers.
-The inverse flow studies reconstructed an inlet profile from timed trajectories or path geometry.
-The inverse magnetic study designed admissible excitation from target path geometry.
-Performance was assessed by independent replay of the designed excitation.
-
-Channel geometry was designed to steer particles to prescribed outlet heights.
-\ReviewConcern{Nine initial designs met the finite-element criterion directly, and six required coarse-mesh amplitude adjustment.}
-All fifteen final designs met the stated criterion.
+In the inverse flow problem, the inlet velocity profile was reconstructed from time-stamped trajectories or path geometry. In comparative tests, selecting the release locations reduced the profile reconstruction error. Accurate trajectory replay could also coexist with a larger error in the inlet profile. In the inverse magnetic problem, the excitation of two sources was designed from the target path geometry. Independent replay quantified the agreement between the resulting and target paths. The channel wall geometry was also designed to guide a particle to a prescribed outlet height. Following finite-element evaluation and refinement of the designs, the outlet-position error in the final designs was less than one percent of the outlet width.
 
 \bigskip\noindent\textbf{Keywords}:
-Physics-informed neural networks, particle motion, release scheduling, operator learning, flow reconstruction, magnetic excitation
+Physics-informed neural networks, operator learning, particle motion, release design, flow reconstruction, magnetic guidance
+}
 
 \end{latin}
