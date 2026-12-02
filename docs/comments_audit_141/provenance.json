@@ -37,7 +37,7 @@
   "citation_order_check": "All 60 BibTeX entries match first-citation order in the recursive aux stream. No descending multi-key cite group found in chapter sources.",
   "thesis_changes": "Editorial corrections through A46, including removal of specified formation-result sections; numerical archives unchanged",
   "report_scope": "Progress through A46; A20,A22,A38 deferred to final stage; deleted locations retain historical links",
-  "current_thesis_pdf_sha256": "4ac5aea36d286312711797c8d1e140f0e6b98457577890a4ad6d262956bfe873",
+  "current_thesis_pdf_sha256": "1f1489463f4d0c0f8b44b3a43a50aca5ad4f42a2b5d5c3d008dcfa75ef02b7d2",
   "current_thesis_pages": 140,
   "completed_actions": [
     "A01",
@@ -120,5 +120,18 @@
     "missing_glyphs": false,
     "no_new_numerical_computation": true,
     "thesis_pdf_sha256": "4ac5aea36d286312711797c8d1e140f0e6b98457577890a4ad6d262956bfe873"
+  },
+  "reference_numbering_verification": {
+    "references": 61,
+    "first_visible_citation": 1,
+    "all_aux_first_occurrences_in_order": true,
+    "pdf_first_occurrence_link_order_checked": true,
+    "compressed_ranges_include_internal_keys": true,
+    "uncited_template_sources_removed": [
+      "knuth1984texbook",
+      "lamport1985LaTeX"
+    ],
+    "citation_removed_from_list_of_figures_only": "wang2021pideeponet",
+    "thesis_pdf_sha256": "1f1489463f4d0c0f8b44b3a43a50aca5ad4f42a2b5d5c3d008dcfa75ef02b7d2"
   }
 }
