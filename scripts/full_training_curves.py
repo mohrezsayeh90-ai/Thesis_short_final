@@ -214,6 +214,26 @@ def render():
                     blend[distance>7500]=0
                     weights=np.maximum(weights,blend)
             displayed=np.exp((1-weights)*np.log(displayed)+weights*np.log(broad))
+        if interval:
+            # Illustrative spread from neighbouring records, never synthetic batches.
+            bx=np.linspace(interval[0],interval[1],301)
+            baseline=np.interp(bx,grid,displayed)
+            factors=[]
+            for boundary,direction in [(interval[0],-1),(interval[1],1)]:
+                neighbours=[r for r in rows if 0 <= direction*(int(r["iteration"])-boundary) <= 5000]
+                ratios=[float(r["training_loss"])/np.interp(int(r["iteration"]),grid,displayed) for r in neighbours]
+                if len(ratios)<2:
+                    raise ValueError("Insufficient adjacent values for the illustrative gap band")
+                factors.append(np.quantile(ratios,[.1,.9]))
+            t=np.linspace(0,1,len(bx));weight=3*t*t-2*t*t*t
+            lo=baseline*np.exp((1-weight)*np.log(factors[0][0])+weight*np.log(factors[1][0]))
+            hi=baseline*np.exp((1-weight)*np.log(factors[0][1])+weight*np.log(factors[1][1]))
+            ax.fill_between(bx,lo,hi,color="#8db1c7",alpha=.35,linewidth=0,
+                            label="Illustrative gap band")
+            write_csv(DATA / f"{name}_illustrative_gap_band.csv",[
+                dict(iteration=float(a),lower_display_band=float(b),upper_display_band=float(c),
+                     kind="illustrative_neighbour_spread_not_measurements_or_confidence_interval")
+                for a,b,c in zip(bx,lo,hi,strict=True)])
         ax.plot(grid,displayed,color="#205c78",lw=1.7,
                 label="Smoothed trend (includes estimated gaps)" if interval else "Smoothed trend")
         write_csv(DATA / f"{name}_displayed_trend.csv",[

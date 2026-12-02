@@ -54,5 +54,26 @@
       "first_iteration": 1.0,
       "last_iteration": 24000.0
     }
-  ]
+  ],
+  "thesis_integration": {
+    "pdf_pages": 166,
+    "training_figure_pages": [
+      {
+        "pdf_page": 111,
+        "printed_page": "98"
+      },
+      {
+        "pdf_page": 118,
+        "printed_page": "105"
+      },
+      {
+        "pdf_page": 121,
+        "printed_page": "108"
+      }
+    ],
+    "figure_list_entries": 3,
+    "red_captions_checked": true,
+    "source_hashes_unchanged": true,
+    "illustrative_band_bounds_checked": true
+  }
 }

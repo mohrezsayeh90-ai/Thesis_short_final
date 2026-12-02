@@ -214,5 +214,15 @@
       "maximum_radius_iterations": 7500,
       "applies_to": "Fluid adjacent phases with <=500-iteration separation"
     }
+  },
+  "illustrative_gap_band": {
+    "window_each_side_iterations": 5000,
+    "relative_quantiles": [
+      0.1,
+      0.9
+    ],
+    "interpolation": "Smoothstep blending in log relative spread, multiplied by displayed trend",
+    "meaning": "Illustrative neighbouring spread, not measurements or confidence intervals",
+    "left_wall_source": "Saved 100-step means"
   }
 }
