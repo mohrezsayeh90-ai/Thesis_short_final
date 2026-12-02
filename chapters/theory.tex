@@ -293,8 +293,7 @@ d_{\mathrm{acc}}^*=0.026,\qquad
 \label{sec:forward-flow-operator}
 
 جریان پایا در کانال مستطیلی دوبعدی بررسی می‌شود.
-ارتفاع کانال $H$ مقیاس طول است.
-سرعت میانگین ورودی $\bar U$ مقیاس سرعت میدان است.
+\TransverseRevisionParagraph{ارتفاع کانال $H$ مقیاس طول است و سرعت میانگین ورودی $\bar U$ مقیاس سرعت میدان است.}
 فشار نسبت به فشار مرجع خروجی بی‌بعد می‌شود.
 
 \begin{equation}
@@ -309,7 +308,7 @@ p^* &= \frac{p-p_{\mathrm{ext}}}{\rho_f\bar U^2},&
 \label{eq:forward-flow-scales}
 \end{equation}
 
-در این روابط، $\psi^*$ تابع جریان بی‌بعد است.
+\TransverseRevisionParagraph{در این روابط، $\mathrm{Re}$ عدد رینولدز بر پایهٔ ارتفاع کانال و سرعت میانگین ورودی است و $\psi^*$ تابع جریان بی‌بعد است.}
 بازهٔ آموزش عدد رینولدز از $10$ تا $100$ است.
 معادلات ناویر–استوکس پایا در دامنه با همین مقیاس‌ها نوشته می‌شوند.
 
@@ -339,7 +338,6 @@ u^*(0,y^*)&=f^*(y^*), & v^*(0,y^*)&=0,\\
 \end{equation}
 
 \textbf{نمایش پروفایل ورودی.}
-پروفایل سرعت با اسپلاین مکعبی نمایش داده می‌شود.
 پروفایل ورودی در دو سر عرض کانال صفر است.
 پروفایل با سرعت میانگین مثبت نرمال می‌شود.
 انتگرال $f^*$ روی عرض بی‌بعد کانال برابر یک است.
@@ -379,34 +377,23 @@ y_j^*&=j/256,\qquad j=0,\ldots,256,\\
 هر زوج از $64$ ضریب آموخته‌شده در ترکیب پایه‌ها استفاده می‌کند.
 خروجی‌های آموخته‌شدهٔ این دو زوج را $N_\psi$ و $N_p$ می‌نامیم.
 
+\TransverseRevisionParagraph{تابع پایهٔ معلوم $\psi_{\mathrm b}^*$، که به آن بالابر شرایط مرزی یا \lr{lift} می‌گوییم، از پروفایل ورودی و عدد رینولدز ساخته می‌شود و شرایط سرعت ورودی و دیواره‌ها را برقرار می‌کند.
+فشار پایهٔ $p_{\mathrm b}^*$ نیز یک تابع معلوم است.
+شبکه، اصلاح پاسخ نسبت به این پایه‌ها را یاد می‌گیرد؛ ساخت خروجی به‌صورت زیر است.}
+\begingroup\color{red}
 \begin{equation}
 \begin{aligned}
-I(y^*)&=\int_0^{y^*} f^*(\xi)\,\mathrm d\xi,\qquad
-\psi_{\mathrm P}^*(y^*)=3(y^*)^2-2(y^*)^3,\\
-\psi_{\mathrm{lift}}^*
-&=\psi_{\mathrm P}^*+\big(I-\psi_{\mathrm P}^*\big)D_{\mathrm O}(x^*),\\
+I(y^*)&=\int_0^{y^*}f^*(\xi)\,\mathrm d\xi,\\
 M^*&=16(y^*)^2(1-y^*)^2(1-e^{-x^*/0.1})^2,\\
-\psi^*&=\psi_{\mathrm{lift}}^*+M^*N_\psi,\\
-p^*&=\frac{12(5-x^*)}{\mathrm{Re}}+p_{\mathrm O}^*+N_p.
+\psi^*&=\psi_{\mathrm b}^*+M^*N_\psi,\\
+p^*&=p_{\mathrm b}^*+N_p.
 \end{aligned}
 \label{eq:forward-flow-lift}
 \end{equation}
-
-در این روابط، $D_{\mathrm O}$ عامل کاهش اثر ورودی در راستای محور است.
-عامل کاهش و تصحیح فشار از تقریب خطی‌شدهٔ اوسین به دست می‌آیند.
-
-\begin{equation}
-\begin{aligned}
-k&=\pi\kappa,\qquad
-\lambda=\frac{2k^2}{\sqrt{\mathrm{Re}^2+4k^2}+\mathrm{Re}},\\
-\delta&=\frac{\mathrm{Re}\lambda}{k+\lambda},\\
-D_{\mathrm O}(x^*)&=e^{-\lambda x^*}
-\left(1-\lambda\frac{e^{-\delta x^*}-1}{\delta}\right),\\
-p_{\mathrm O}^*(x^*,y^*)&=
-\frac{k+\lambda}{\mathrm{Re}}\Delta f^*(y^*)e^{-kx^*}.
-\end{aligned}
-\label{eq:forward-flow-oseen}
-\end{equation}
+\endgroup
+\TransverseRevisionParagraph{عامل $M^*$ طوری انتخاب شده است که اصلاح آموخته‌شده، شرایط سرعتِ اعمال‌شده در ورودی و دیواره‌ها را تغییر ندهد.
+در آموزش، پاسخ کامل در معادلات غیرخطی ناویر–استوکس و شرط خروجی قرار می‌گیرد؛ بنابراین تابع پایه جایگزین معادلات حاکم نیست.
+تعریف صریح توابع پایهٔ همان مدل در یادداشت فنیِ همراه ثبت شده است.\footnote{\lr{\url{https://github.com/mohrezsayeh90-ai/Thesis_short_final/blob/main/docs/FLOW_BASE_FORMULATION_FA.md}}}}
 
 انتگرال $I$ در فرم مرزی تمام گره‌های اسپلاین را حفظ می‌کند.
 فرم تابع جریان، شرایط سرعت ورودی و دیواره‌ها را برقرار می‌کند.
@@ -421,7 +408,7 @@ v^*=-\partial_{x^*}\psi^*.
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=0.93\textwidth]{figs/deeponet-flow-forward.pdf}
-\caption{دامنهٔ بی‌بعد و نگاشت پروفایل ورودی به میدان و مسیر ذره.}
+\caption{\color{red}دامنهٔ بی‌بعد و نگاشت پروفایل ورودی به میدان و مسیر ذره. نمادهای $\psi_{\mathrm b}^*$ و $p_{\mathrm b}^*$ پاسخ‌های پایهٔ معلوم را نشان می‌دهند.}
 \label{fig:forward-flow-operator}
 \end{figure}
 
@@ -462,10 +449,7 @@ t_{\mathrm s}^*&=t U_{\mathrm{ref}}/H,\qquad
 انتگرال‌گیری با مکان و سرعت اولیهٔ معلوم انجام می‌شود.
 در مسئلهٔ معکوس، همین زنجیره مسیر را برای ورودی‌های نامزد محاسبه می‌کند.
 \TransverseRevisionParagraph{استفاده از مسیرهای ذره برای تخمین میدان، با رویکردهای لاگرانژی–اویلری مرتبط است؛ بااین‌حال، خانوادهٔ ورودی و اطلاعات معلوم ذره در صورت‌بندی حاضر به‌طور مشخص تعریف شده‌اند~\cite{Wan2026TrajectoryFlowNet,ZhouGrauer2026Joint}.}
-در بازسازی‌های به‌روزشده، وزن‌های گام $314000$ ثابت ماندند.
-وزن گام $94000$ پایهٔ مقایسه‌های تاریخی است.
-\ReviewConcern{این وزن‌ها همهٔ معیارهای پذیرش عمومی میدان را برآورده نکردند.}
-خطاهای میدان و باقیماندهٔ معادلات در فصل نتایج گزارش می‌شوند.
+\TransverseRevisionParagraph{وزن ثابت و ارزیابی میدان در بخش~\ref{sec:results-forward-flow} گزارش شده‌اند.}
 
 \زیرقسمت{پیش‌بینی مسیر ذره از دو تحریک مغناطیسی}
 \label{sec:forward-magnetic-operator}

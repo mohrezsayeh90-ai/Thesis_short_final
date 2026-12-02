@@ -1082,8 +1082,8 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "3-3-1",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 465,
-    "current_line_end": 469,
+    "current_line_start": 452,
+    "current_line_end": 453,
     "current_printed_pages": [
       "39"
     ],
@@ -1092,7 +1092,7 @@
     ],
     "mapping_confidence": "تطبیق مضمونی؛ موضع مرتبط، نه لزوماً همان جملهٔ قدیمی",
     "action_id": "",
-    "status": "نشانه بدون دستور مستقل",
+    "status": "متن قدیمی با اجرای A32 کوتاه و ارجاع داده شد",
     "interpretation": "این ردیف موضوع متن رنگی را ثبت می‌کند؛ از رنگ به‌تنهایی حذف متن، تغییر عدد یا اجرای محاسبه استنباط نشده است.",
     "audit_location": {
       "file": "chapters/theory.tex",
@@ -1104,7 +1104,9 @@
       "pdf_pages": [
         "52"
       ]
-    }
+    },
+    "related_action": "A32",
+    "implementation": "چهار جملهٔ مشخص‌شده دربارهٔ تاریخچهٔ وزن و پذیرش عمومی از روش حذف و با ارجاع کوتاه به بخش نتایج جایگزین شدند. وزن نهایی گام ۳۱۴۰۰۰ و ارزیابی کامل همچنان در نتایج ثبت‌اند."
   },
   {
     "id": "B84.1",
@@ -1116,8 +1118,8 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "3-4-1",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 859,
-    "current_line_end": 864,
+    "current_line_start": 843,
+    "current_line_end": 848,
     "current_printed_pages": [
       "47"
     ],
@@ -1150,8 +1152,8 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "3-4-2",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 933,
-    "current_line_end": 945,
+    "current_line_start": 917,
+    "current_line_end": 929,
     "current_printed_pages": [
       "49"
     ],
@@ -1184,8 +1186,8 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "3-4-3",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 969,
-    "current_line_end": 981,
+    "current_line_start": 953,
+    "current_line_end": 965,
     "current_printed_pages": [
       "50"
     ],
@@ -1218,8 +1220,8 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "3-4-3",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 981,
-    "current_line_end": 993,
+    "current_line_start": 965,
+    "current_line_end": 977,
     "current_printed_pages": [
       "50"
     ],
@@ -1252,8 +1254,8 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "3-4-3",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 985,
-    "current_line_end": 997,
+    "current_line_start": 969,
+    "current_line_end": 981,
     "current_printed_pages": [
       "50"
     ],
@@ -1286,8 +1288,8 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "3-4-3",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 989,
-    "current_line_end": 1001,
+    "current_line_start": 973,
+    "current_line_end": 985,
     "current_printed_pages": [
       "50"
     ],
@@ -1320,8 +1322,8 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "3-4-3",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 969,
-    "current_line_end": 981,
+    "current_line_start": 953,
+    "current_line_end": 965,
     "current_printed_pages": [
       "50"
     ],
@@ -1354,8 +1356,8 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "3-4-3",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 1005,
-    "current_line_end": 1017,
+    "current_line_start": 989,
+    "current_line_end": 1001,
     "current_printed_pages": [
       "50"
     ],
@@ -1388,8 +1390,8 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "3-4-3",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 1013,
-    "current_line_end": 1025,
+    "current_line_start": 997,
+    "current_line_end": 1009,
     "current_printed_pages": [
       "50"
     ],
@@ -1422,8 +1424,8 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "3-4-3",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 1021,
-    "current_line_end": 1033,
+    "current_line_start": 1005,
+    "current_line_end": 1017,
     "current_printed_pages": [
       "50"
     ],
@@ -1456,8 +1458,8 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "3-4-3",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 1021,
-    "current_line_end": 1033,
+    "current_line_start": 1005,
+    "current_line_end": 1017,
     "current_printed_pages": [
       "50"
     ],
@@ -1490,8 +1492,8 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "3-4-3",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 1041,
-    "current_line_end": 1053,
+    "current_line_start": 1025,
+    "current_line_end": 1037,
     "current_printed_pages": [
       "51"
     ],
@@ -1524,8 +1526,8 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "3-4-3",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 1045,
-    "current_line_end": 1057,
+    "current_line_start": 1029,
+    "current_line_end": 1041,
     "current_printed_pages": [
       "51"
     ],
@@ -1558,8 +1560,8 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "3-4-3",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 1053,
-    "current_line_end": 1065,
+    "current_line_start": 1037,
+    "current_line_end": 1049,
     "current_printed_pages": [
       "51"
     ],
@@ -1592,8 +1594,8 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "3-5",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 1298,
-    "current_line_end": 1310,
+    "current_line_start": 1282,
+    "current_line_end": 1294,
     "current_printed_pages": [
       "55"
     ],
@@ -1626,8 +1628,8 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "3-5",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 1302,
-    "current_line_end": 1314,
+    "current_line_start": 1286,
+    "current_line_end": 1298,
     "current_printed_pages": [
       "55"
     ],
@@ -1660,8 +1662,8 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "3-5",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 1310,
-    "current_line_end": 1322,
+    "current_line_start": 1294,
+    "current_line_end": 1306,
     "current_printed_pages": [
       "55"
     ],
@@ -1694,8 +1696,8 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "3-5",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 1322,
-    "current_line_end": 1334,
+    "current_line_start": 1306,
+    "current_line_end": 1318,
     "current_printed_pages": [
       "56"
     ],
@@ -1730,8 +1732,8 @@
     "status": "باقی‌مانده با وابستگی علمی",
     "interpretation": "جملهٔ مرجع‌های رزروشده برای آزمون نهایی در این اجرا ارزیابی نشدند همچنان هست. حذف جمله نباید به ادعای انجام آزمون مستقلِ انجام‌نشده تبدیل شود؛ دامنهٔ ارزیابی باید روشن بماند.",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 1339,
-    "current_line_end": 1344,
+    "current_line_start": 1323,
+    "current_line_end": 1328,
     "current_printed_pages": [
       "56"
     ],
@@ -1766,8 +1768,8 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "3-5",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 1334,
-    "current_line_end": 1346,
+    "current_line_start": 1318,
+    "current_line_end": 1330,
     "current_printed_pages": [
       "56"
     ],
@@ -1801,8 +1803,8 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "3-5",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 1390,
-    "current_line_end": 1402,
+    "current_line_start": 1374,
+    "current_line_end": 1386,
     "current_printed_pages": [
       "57"
     ],
@@ -1835,8 +1837,8 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "3-5",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 1302,
-    "current_line_end": 1314,
+    "current_line_start": 1286,
+    "current_line_end": 1298,
     "current_printed_pages": [
       "55"
     ],
@@ -1869,8 +1871,8 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "3-5",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 1246,
-    "current_line_end": 1258,
+    "current_line_start": 1230,
+    "current_line_end": 1242,
     "current_printed_pages": [
       "54"
     ],
@@ -6183,7 +6185,7 @@
     },
     "checkmark": "✅",
     "completed": true,
-    "implementation": "",
+    "implementation": "فهرست مستقل کامنت‌ها از قبل تهیه شده بود و اکنون وضعیت و محل موارد ۲۶ تا ۳۲ نیز در آن به‌روز شده است.",
     "deferred_reason": ""
   },
   {
@@ -6352,20 +6354,16 @@
     "old_pdf_page": 73,
     "source_file": "Thesis_Comments6.pdf",
     "action_id": "A27",
-    "status": "موکول به اجازهٔ جداگانه",
+    "status": "اصلاح شد",
     "interpretation": "خود یادداشت خواسته فعلاً انجام‌نشده بماند و فقط پس از اجازه دو جملهٔ متوالی با یک حرف ربط وصل شوند؛ نه اتصال سه‌تایی و نه بازنویسی ساختار جمله‌ها. این مرحله صرفاً شناسایی است.",
     "current_file": "chapters/theory.tex",
     "current_line_start": 292,
-    "current_line_end": 468,
+    "current_line_end": 452,
     "current_printed_pages": [
-      "35–39"
+      "35"
     ],
     "current_pdf_pages": [
-      "48",
-      "49",
-      "50",
-      "51",
-      "52"
+      "48"
     ],
     "current_section": "3-3-1",
     "mapping_confidence": "شناسایی مستقیم یادداشت و منبع",
@@ -6380,9 +6378,9 @@
         "48–52"
       ]
     },
-    "checkmark": "❌",
-    "completed": false,
-    "implementation": "",
+    "checkmark": "✅",
+    "completed": true,
+    "implementation": "با اجازهٔ اجرای بازهٔ ۲۶ تا ۳۲، فقط دو جملهٔ متوالی دربارهٔ مقیاس طول و مقیاس سرعت در ابتدای ۳٫۳٫۱ با حرف ربط «و» متصل شدند؛ جملهٔ سوم یا ساختار جمله‌ها تغییر نکرد.",
     "deferred_reason": ""
   },
   {
@@ -6394,11 +6392,11 @@
     "old_pdf_page": 73,
     "source_file": "Thesis_Comments6.pdf",
     "action_id": "A28",
-    "status": "باقی‌مانده",
+    "status": "اصلاح شد",
     "interpretation": "جملهٔ پروفایل سرعت با اسپلاین مکعبی نمایش داده می‌شود هنوز هست؛ حذف همان جمله و حفظ تعریف‌های ضروری بعدی ثبت شد.",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 341,
-    "current_line_end": 343,
+    "current_line_start": 340,
+    "current_line_end": 341,
     "current_printed_pages": [
       "36"
     ],
@@ -6418,9 +6416,9 @@
         "49"
       ]
     },
-    "checkmark": "❌",
-    "completed": false,
-    "implementation": "",
+    "checkmark": "✅",
+    "completed": true,
+    "implementation": "جملهٔ نخست معرفی اسپلاین مکعبی حذف شد. تعریف ورودی، شرط‌های مرزی، نمایش حسگرها و مسیر انتگرال ورودی حفظ شدند.",
     "deferred_reason": ""
   },
   {
@@ -6432,20 +6430,17 @@
     "old_pdf_page": 74,
     "source_file": "Thesis_Comments6.pdf",
     "action_id": "A29",
-    "status": "بخشی انجام شده",
+    "status": "اصلاح شد",
     "interpretation": "Re قبلاً در فصل دوم و بخش مقیاس‌های فصل سوم تعریف شده است؛ در بخش ۳٫۳٫۱ نیز بازهٔ آموزش عدد رینولدز آمده است. اگر منظور یادداشت نخستین کاربرد در همان رابطهٔ تخصصی است، جملهٔ بلافاصله پس از ۳٫۱۰ صریح‌تر شود.",
     "current_file": "chapters/theory.tex",
     "current_line_start": 94,
     "current_line_end": 106,
     "current_printed_pages": [
-      "4",
-      "30",
-      "35"
+      "35–36"
     ],
     "current_pdf_pages": [
-      "17",
-      "43",
-      "48"
+      "48",
+      "49"
     ],
     "current_section": "3-1-3",
     "mapping_confidence": "شناسایی مستقیم یادداشت و منبع",
@@ -6464,9 +6459,9 @@
         "48"
       ]
     },
-    "checkmark": "❌",
-    "completed": false,
-    "implementation": "",
+    "checkmark": "✅",
+    "completed": true,
+    "implementation": "بلافاصله پس از رابطهٔ مقیاس‌بندی ۳٫۱۰، صریحاً نوشته شد که Re عدد رینولدز بر پایهٔ ارتفاع کانال و سرعت میانگین ورودی است.",
     "deferred_reason": ""
   },
   {
@@ -6478,16 +6473,15 @@
     "old_pdf_page": 74,
     "source_file": "Thesis_Comments6.pdf",
     "action_id": "A30",
-    "status": "باقی‌مانده",
+    "status": "اصلاح شد",
     "interpretation": "نماد psi_lift در رابطه هست، ولی تعریف ساده و روشن از تابع پایهٔ برآورده‌کنندهٔ شرایط مرزی و نقش اصلاح آموخته‌شده کافی نیست؛ تعریف کوتاه افزوده شود.",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 371,
-    "current_line_end": 418,
+    "current_line_start": 369,
+    "current_line_end": 405,
     "current_printed_pages": [
-      "36–37"
+      "37"
     ],
     "current_pdf_pages": [
-      "49",
       "50"
     ],
     "current_section": "3-3-1",
@@ -6503,9 +6497,9 @@
         "49–50"
       ]
     },
-    "checkmark": "❌",
-    "completed": false,
-    "implementation": "",
+    "checkmark": "✅",
+    "completed": true,
+    "implementation": "lift به‌صورت تابع پایهٔ معلوم برای اعمال شرط‌های سرعت ورودی و دیواره تعریف شد؛ نقش عامل M و اصلاحات آموخته‌شدهٔ تابع جریان و فشار نیز روشن شد.",
     "deferred_reason": ""
   },
   {
@@ -6517,16 +6511,17 @@
     "old_pdf_page": 74,
     "source_file": "Thesis_Comments6.pdf",
     "action_id": "A31",
-    "status": "نیازمند تصمیم علمی",
+    "status": "اصلاح شد",
     "interpretation": "درخواست حذف D_O، تقریب اوسین، اصلاح فشار و رابطهٔ مربوط ثبت شد. این اجزا واقعاً در ساختار وزن نهایی استفاده شده‌اند. می‌توان نثر را حول یادگیری اصلاح حل پایه و معادلات کامل بازنوشت یا جزئیات را منتقل کرد؛ حذف از فرمول و ادعای استفاده‌نشدن، تغییر مدل محسوب می‌شود.",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 377,
-    "current_line_end": 418,
+    "current_line_start": 375,
+    "current_line_end": 405,
     "current_printed_pages": [
-      "37"
+      "37–38"
     ],
     "current_pdf_pages": [
-      "50"
+      "50",
+      "51"
     ],
     "current_section": "3-3-1",
     "mapping_confidence": "شناسایی مستقیم یادداشت و منبع",
@@ -6541,9 +6536,9 @@
         "50"
       ]
     },
-    "checkmark": "❌",
-    "completed": false,
-    "implementation": "",
+    "checkmark": "✅",
+    "completed": true,
+    "implementation": "شرح اصلی با نمایش معادل پاسخ پایه به‌علاوهٔ اصلاح آموخته‌شده کوتاه شد. بسط D_O و اصلاح فشار به یادداشت فنیِ جدا در مخزن منتقل شد و پیوند آن در متن آمده است. برچسب شکل نیز هماهنگ شد. این اصلاح نگارشی است: توابع پایه، مدل و معادلات کامل غیرخطی تغییر نکرده‌اند و پیوستی به PDF اضافه نشد.",
     "deferred_reason": ""
   },
   {
@@ -6556,8 +6551,8 @@
     "source_file": "Thesis_Comments6.pdf",
     "current_section": "3-3-1",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 465,
-    "current_line_end": 469,
+    "current_line_start": 452,
+    "current_line_end": 453,
     "current_printed_pages": [
       "39"
     ],
@@ -6566,7 +6561,7 @@
     ],
     "mapping_confidence": "تطبیق مضمونی؛ موضع مرتبط، نه لزوماً همان جملهٔ قدیمی",
     "action_id": "",
-    "status": "نشانه بدون دستور مستقل",
+    "status": "متن قدیمی با اجرای A32 کوتاه و ارجاع داده شد",
     "interpretation": "این ردیف موضوع متن رنگی را ثبت می‌کند؛ از رنگ به‌تنهایی حذف متن، تغییر عدد یا اجرای محاسبه استنباط نشده است.",
     "related_action": "A32",
     "audit_location": {
@@ -6579,7 +6574,8 @@
       "pdf_pages": [
         "52"
       ]
-    }
+    },
+    "implementation": "چهار جملهٔ مشخص‌شده دربارهٔ تاریخچهٔ وزن و پذیرش عمومی از روش حذف و با ارجاع کوتاه به بخش نتایج جایگزین شدند. وزن نهایی گام ۳۱۴۰۰۰ و ارزیابی کامل همچنان در نتایج ثبت‌اند."
   },
   {
     "id": "C76.2",
@@ -6590,11 +6586,11 @@
     "old_pdf_page": 76,
     "source_file": "Thesis_Comments6.pdf",
     "action_id": "A32",
-    "status": "باقی‌مانده",
+    "status": "اصلاح شد",
     "interpretation": "از در بازسازی‌های به‌روزشده تا در فصل نتایج گزارش می‌شوند هنوز وجود دارد؛ بازهٔ دقیق حذف شناسایی شد. گزارش وزن نهایی و ارجاع به ارزیابی، در جای مناسب نتایج حفظ شود.",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 463,
-    "current_line_end": 468,
+    "current_line_start": 450,
+    "current_line_end": 452,
     "current_printed_pages": [
       "39"
     ],
@@ -6614,9 +6610,9 @@
         "52"
       ]
     },
-    "checkmark": "❌",
-    "completed": false,
-    "implementation": "",
+    "checkmark": "✅",
+    "completed": true,
+    "implementation": "چهار جملهٔ مشخص‌شده دربارهٔ تاریخچهٔ وزن و پذیرش عمومی از روش حذف و با ارجاع کوتاه به بخش نتایج جایگزین شدند. وزن نهایی گام ۳۱۴۰۰۰ و ارزیابی کامل همچنان در نتایج ثبت‌اند.",
     "deferred_reason": ""
   },
   {
@@ -6631,8 +6627,8 @@
     "status": "باقی‌مانده با وابستگی علمی",
     "interpretation": "بند تقریب بیش‌میرا و اثرهای حذف‌شده موجود است؛ حذف یا جابه‌جایی آن نباید این مدل را با مدل اینرسی‌دار بخش رهگیری یکسان جلوه دهد.",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 579,
-    "current_line_end": 580,
+    "current_line_start": 563,
+    "current_line_end": 564,
     "current_printed_pages": [
       "41"
     ],
@@ -6669,8 +6665,8 @@
     "status": "باقی‌مانده با ارجاع‌های وابسته",
     "interpretation": "شرح دو اسپلاین درجهٔ پنج، خط میانی و عرض موضعی و رابطهٔ دیواره‌ها هنوز هست. اگر حذف شود، نمادهای b و h در نگاشت و مشتق‌ها باید تعریف کوتاه جایگزین داشته باشند.",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 656,
-    "current_line_end": 664,
+    "current_line_start": 640,
+    "current_line_end": 648,
     "current_printed_pages": [
       "42"
     ],
@@ -6707,8 +6703,8 @@
     "status": "باقی‌مانده با وابستگی علمی",
     "interpretation": "حدود عرض، انحراف خط میانی و شیب موجودند؛ حذف از این بند ثبت شد، ولی دامنهٔ اعتبار نمونه‌های آموزش و آزمون باید در محل مناسب محفوظ بماند.",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 672,
-    "current_line_end": 676,
+    "current_line_start": 656,
+    "current_line_end": 660,
     "current_printed_pages": [
       "42"
     ],
@@ -6745,8 +6741,8 @@
     "status": "بخشی انجام شده",
     "interpretation": "SOAP، بازهٔ ۳۹۲۴۰۰ تا ۴۴۲۴۰۰، اندازهٔ batch و برنامهٔ نرخ یادگیری نوشته شده و نمودار آموزش در نتایج هست؛ متن هنوز مفصل است و می‌تواند به جزئیات ضروری محدود شود.",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 717,
-    "current_line_end": 728,
+    "current_line_start": 701,
+    "current_line_end": 712,
     "current_printed_pages": [
       "44"
     ],
@@ -6781,8 +6777,8 @@
     "source_file": "Thesis_Comments6.pdf",
     "current_section": "3-4-1",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 859,
-    "current_line_end": 864,
+    "current_line_start": 843,
+    "current_line_end": 848,
     "current_printed_pages": [
       "47"
     ],
@@ -6815,8 +6811,8 @@
     "source_file": "Thesis_Comments6.pdf",
     "current_section": "3-4-2",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 933,
-    "current_line_end": 945,
+    "current_line_start": 917,
+    "current_line_end": 929,
     "current_printed_pages": [
       "49"
     ],
@@ -6849,8 +6845,8 @@
     "source_file": "Thesis_Comments6.pdf",
     "current_section": "3-5",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 1334,
-    "current_line_end": 1346,
+    "current_line_start": 1318,
+    "current_line_end": 1330,
     "current_printed_pages": [
       "56"
     ],
@@ -6886,8 +6882,8 @@
     "status": "باقی‌مانده با وابستگی علمی",
     "interpretation": "جملهٔ مرجع‌های رزروشده برای آزمون نهایی در این اجرا ارزیابی نشدند همچنان هست. حذف جمله نباید به ادعای انجام آزمون مستقلِ انجام‌نشده تبدیل شود؛ دامنهٔ ارزیابی باید روشن بماند.",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 1339,
-    "current_line_end": 1344,
+    "current_line_start": 1323,
+    "current_line_end": 1328,
     "current_printed_pages": [
       "56"
     ],
@@ -8675,7 +8671,7 @@
     "interpretation": "فصل دوم تازه ده منبع افزوده دارد، اما این به‌معنی تکمیل استنادهای روش و نتایج نیست. برای معادله، الگوریتم و ادعای مشخص، مرجع مرتبط انتخاب شود؛ افزودن مرجع نامرتبط صرفاً برای افزایش تعداد پیشنهاد نمی‌شود.",
     "current_file": "chapters/theory.tex",
     "current_line_start": 1,
-    "current_line_end": 1447,
+    "current_line_end": 1431,
     "current_printed_pages": [
       "28–42",
       "44–47",
@@ -9260,8 +9256,8 @@
     "status": "قبلاً انجام شده",
     "interpretation": "وزن فعلی ۳۱۴۰۰۰ است؛ ۹۴۰۰۰ صریحاً پایهٔ مقایسهٔ تاریخی معرفی شده است. این درخواست به‌معنی بازگرداندن وزن قدیمی نیست. حذف شرح تاریخی درخواست جداگانهٔ C76.2 است.",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 463,
-    "current_line_end": 468,
+    "current_line_start": 450,
+    "current_line_end": 452,
     "current_printed_pages": [
       "39"
     ],

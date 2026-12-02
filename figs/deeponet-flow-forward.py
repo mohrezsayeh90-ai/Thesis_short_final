@@ -64,7 +64,7 @@ def main():
     box(7.35, 6.7, 2.0, 1.0, "Branches\n" + r"$b_\psi,\ b_p$")
     box(10.4, 6.7, 2.4, 1.0, r"$(x^*,y^*)$" + "\nTrunks " + r"$t_\psi,\ t_p$")
     box(1.1, 4.4, 2.0, 1.1, "Full integral\n" + r"$I=\int_0^{y^*}f^*(\xi)\,\mathrm{d}\xi$", size=10)
-    box(4.15, 4.4, 2.8, 1.1, "Boundary lift\n" + r"$\psi_{\mathrm{lift}}^*,\ p_{\mathrm{O}}^*$", shade="0.95")
+    box(4.15, 4.4, 2.8, 1.1, "Known base fields\n" + r"$\psi_{\mathrm{b}}^*,\ p_{\mathrm{b}}^*$", shade="0.95")
     box(8.8, 4.4, 3.0, 1.1, "Learned corrections\n" + r"$N_\psi,\ N_p$", shade="0.95")
     box(5.5, 2.4, 3.1, 1.15,
         "Lift + corrections\n" + r"$(\psi^*,p^*)$", size=10)
@@ -92,6 +92,7 @@ def main():
     fig.savefig(Path(__file__).with_suffix(".pdf"), bbox_inches="tight",
                 metadata={"Title": "Forward flow DeepONet and separate Stokes solver",
                           "CreationDate": None, "ModDate": None})
+    fig.savefig(Path(__file__).with_suffix(".png"), bbox_inches="tight", dpi=180)
     plt.close(fig)
 
 

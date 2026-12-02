@@ -1,11 +1,12 @@
 {
-  "batch": "A15–A25",
+  "batch": "A26–A32",
   "completed_in_batch": [
-    "A16",
-    "A17",
-    "A18",
-    "A23",
-    "A24"
+    "A27",
+    "A28",
+    "A29",
+    "A30",
+    "A31",
+    "A32"
   ],
   "advisor_role_user_confirmed": "استاد مشاور",
   "items": [
@@ -214,55 +215,55 @@
       "completed": true,
       "checkmark": "✅",
       "status": "در این گزارش انجام شد",
-      "implementation": "",
+      "implementation": "فهرست مستقل کامنت‌ها از قبل تهیه شده بود و اکنون وضعیت و محل موارد ۲۶ تا ۳۲ نیز در آن به‌روز شده است.",
       "deferred_reason": ""
     },
     {
       "id": "A27",
-      "completed": false,
-      "checkmark": "❌",
-      "status": "موکول به اجازهٔ جداگانه",
-      "implementation": "",
+      "completed": true,
+      "checkmark": "✅",
+      "status": "اصلاح شد",
+      "implementation": "با اجازهٔ اجرای بازهٔ ۲۶ تا ۳۲، فقط دو جملهٔ متوالی دربارهٔ مقیاس طول و مقیاس سرعت در ابتدای ۳٫۳٫۱ با حرف ربط «و» متصل شدند؛ جملهٔ سوم یا ساختار جمله‌ها تغییر نکرد.",
       "deferred_reason": ""
     },
     {
       "id": "A28",
-      "completed": false,
-      "checkmark": "❌",
-      "status": "باقی‌مانده",
-      "implementation": "",
+      "completed": true,
+      "checkmark": "✅",
+      "status": "اصلاح شد",
+      "implementation": "جملهٔ نخست معرفی اسپلاین مکعبی حذف شد. تعریف ورودی، شرط‌های مرزی، نمایش حسگرها و مسیر انتگرال ورودی حفظ شدند.",
       "deferred_reason": ""
     },
     {
       "id": "A29",
-      "completed": false,
-      "checkmark": "❌",
-      "status": "بخشی انجام شده",
-      "implementation": "",
+      "completed": true,
+      "checkmark": "✅",
+      "status": "اصلاح شد",
+      "implementation": "بلافاصله پس از رابطهٔ مقیاس‌بندی ۳٫۱۰، صریحاً نوشته شد که Re عدد رینولدز بر پایهٔ ارتفاع کانال و سرعت میانگین ورودی است.",
       "deferred_reason": ""
     },
     {
       "id": "A30",
-      "completed": false,
-      "checkmark": "❌",
-      "status": "باقی‌مانده",
-      "implementation": "",
+      "completed": true,
+      "checkmark": "✅",
+      "status": "اصلاح شد",
+      "implementation": "lift به‌صورت تابع پایهٔ معلوم برای اعمال شرط‌های سرعت ورودی و دیواره تعریف شد؛ نقش عامل M و اصلاحات آموخته‌شدهٔ تابع جریان و فشار نیز روشن شد.",
       "deferred_reason": ""
     },
     {
       "id": "A31",
-      "completed": false,
-      "checkmark": "❌",
-      "status": "نیازمند تصمیم علمی",
-      "implementation": "",
+      "completed": true,
+      "checkmark": "✅",
+      "status": "اصلاح شد",
+      "implementation": "شرح اصلی با نمایش معادل پاسخ پایه به‌علاوهٔ اصلاح آموخته‌شده کوتاه شد. بسط D_O و اصلاح فشار به یادداشت فنیِ جدا در مخزن منتقل شد و پیوند آن در متن آمده است. برچسب شکل نیز هماهنگ شد. این اصلاح نگارشی است: توابع پایه، مدل و معادلات کامل غیرخطی تغییر نکرده‌اند و پیوستی به PDF اضافه نشد.",
       "deferred_reason": ""
     },
     {
       "id": "A32",
-      "completed": false,
-      "checkmark": "❌",
-      "status": "باقی‌مانده",
-      "implementation": "",
+      "completed": true,
+      "checkmark": "✅",
+      "status": "اصلاح شد",
+      "implementation": "چهار جملهٔ مشخص‌شده دربارهٔ تاریخچهٔ وزن و پذیرش عمومی از روش حذف و با ارجاع کوتاه به بخش نتایج جایگزین شدند. وزن نهایی گام ۳۱۴۰۰۰ و ارزیابی کامل همچنان در نتایج ثبت‌اند.",
       "deferred_reason": ""
     },
     {
@@ -419,10 +420,22 @@
         "A20",
         "A22"
       ]
+    },
+    {
+      "batch": "A26–A32",
+      "newly_completed": [
+        "A27",
+        "A28",
+        "A29",
+        "A30",
+        "A31",
+        "A32"
+      ],
+      "previously_complete": [
+        "A26"
+      ],
+      "deferred": []
     }
   ],
-  "deferred_in_batch": [
-    "A20",
-    "A22"
-  ]
+  "deferred_in_batch": []
 }
