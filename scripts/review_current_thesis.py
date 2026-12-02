@@ -97,7 +97,11 @@ def mark(doc):
                         add(page,[fitz.Rect(line['bbox'])],'yellow','خطای گزارش‌شده بالاتر از ۵ درصد.','text',m[0])
     # Locate full embedded PDF figures using their placement matrices, including
     # rotated landscape pages; keep annotations in unrotated page coordinates.
+    aux=(ROOT/'build/chapters/results.aux').read_text()
+    figure_labels=re.findall(r'\\newlabel\{(fig:[^}]+)\}\{\{[^}]+\}\{([^}]+)\}',aux)
     for label,ordinal,color,anchor,reason in FIGURES:
+        label=next(pg for key,pg in figure_labels if key==anchor)
+        ordinal=[key for key,pg in figure_labels if pg==label].index(anchor)
         page=next(p for p in doc if p.get_label()==label)
         forms={n:(xref,fitz.Rect(box)) for xref,n,parent,box in page.get_xobjects() if parent==0}
         tokens=re.findall(rb'/[^\s]+|[-+]?(?:\d*\.\d+|\d+)|[A-Za-z]+',page.read_contents())

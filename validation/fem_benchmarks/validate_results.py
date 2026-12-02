@@ -4,7 +4,9 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parent
 m=json.loads((ROOT/'source_manifest.json').read_text())
 for src in m['sources']:assert hashlib.sha256((ROOT/'sources'/src['file']).read_bytes()).hexdigest()==src['sha256']
-assert hashlib.sha256((ROOT.parents[1]/'thesis.pdf').read_bytes()).hexdigest()==m['thesis_pdf_sha256']
+integration=ROOT/'thesis_integration.json'
+expected=json.loads(integration.read_text())['integrated_pdf_sha256'] if integration.exists() else m['thesis_pdf_sha256']
+assert hashlib.sha256((ROOT.parents[1]/'thesis.pdf').read_bytes()).hexdigest()==expected
 p=json.loads((ROOT/'results/poiseuille.json').read_text());assert len(p)==6
 for r in p:
  assert math.isfinite(r['relative_u_l2_percent']) and r['relative_u_l2_percent']<1e-8

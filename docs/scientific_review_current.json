@@ -3,8 +3,8 @@
   "green_means": "موارد جدی برای بررسی، نه اثبات نادرستی مدل",
   "marks": [
     {
-      "pdf_page": 81,
-      "printed_page": "68",
+      "pdf_page": 82,
+      "printed_page": "69",
       "color": "green",
       "kind": "text",
       "anchor": "بررسی فاصله، سازگاری هندسی برنامه‌ها را در مدلِ بدون برهم‌کنش هیدرودینامیکی میان ذرات ارزیابی می‌کند.",
@@ -27,8 +27,8 @@
       "reason": "لزوم کنترل نسبت زمان آرامش به زمان تغییر تحریک؛ خود فرض به معنی شکست نیست."
     },
     {
-      "pdf_page": 93,
-      "printed_page": "80",
+      "pdf_page": 94,
+      "printed_page": "81",
       "color": "green",
       "kind": "text",
       "anchor": "حرکت براونی، گرانش، گذرای اینرسی و تصحیح درگ",
@@ -51,8 +51,8 @@
       "reason": "بخشی از مدل مرجع از منحنی منتشرشده وارد شده؛ استقلال آزمون باید تفکیک شود."
     },
     {
-      "pdf_page": 86,
-      "printed_page": "73",
+      "pdf_page": 87,
+      "printed_page": "74",
       "color": "green",
       "kind": "text",
       "anchor": "شرط پذیرش برای معیار جدید سرعت عرضی تعریف نشد.",
@@ -75,8 +75,8 @@
       "reason": "ابهام و شناسایی‌پذیری بازسازی."
     },
     {
-      "pdf_page": 105,
-      "printed_page": "92",
+      "pdf_page": 106,
+      "printed_page": "93",
       "color": "green",
       "kind": "text",
       "anchor": "بازتولید دو مسیر برای تأیید کل میدان کافی نیست.",
@@ -91,40 +91,40 @@
       "reason": "عدم تضمین شناسایی یکتای میدان از مسیر محدود."
     },
     {
-      "pdf_page": 115,
-      "printed_page": "102",
+      "pdf_page": 116,
+      "printed_page": "103",
       "color": "green",
       "kind": "text",
       "anchor": "مکان و سرعت اولیه و زمان پاسخ استوکس معلوم بودند.",
       "reason": "نتایج بدون زمان به معلوم‌بودن اطلاعات اولیه و زمان پاسخ متکی‌اند."
     },
     {
-      "pdf_page": 117,
-      "printed_page": "104",
+      "pdf_page": 118,
+      "printed_page": "105",
       "color": "green",
       "kind": "text",
       "anchor": "تنظیم مشترک شکل اصلی پس از برازش",
       "reason": "انتخاب تنظیم نمایشی پس از مشاهدهٔ نتایج؛ خطر تعمیم عملکرد منتخب."
     },
     {
-      "pdf_page": 117,
-      "printed_page": "104",
+      "pdf_page": 118,
+      "printed_page": "105",
       "color": "green",
       "kind": "text",
       "anchor": "در میان تنظیمات واجد شرط، کمترین میانهٔ هجده برازش ملاک نمایش بود.",
       "reason": "انتخاب بهترین تنظیم، عملکرد کل تنظیمات نیست."
     },
     {
-      "pdf_page": 119,
-      "printed_page": "106",
+      "pdf_page": 120,
+      "printed_page": "107",
       "color": "green",
       "kind": "text",
       "anchor": "این مقایسه پس از برازش، روی داده‌های مصنوعی انجام شد.",
       "reason": "انتخاب پس از برازش و نبود آزمون تجربی مستقل در این مقایسه."
     },
     {
-      "pdf_page": 119,
-      "printed_page": "106",
+      "pdf_page": 120,
+      "printed_page": "107",
       "color": "green",
       "kind": "text",
       "anchor": "این نتایج از مشاهدات مصنوعی",
@@ -147,32 +147,32 @@
       "reason": "دو شبکه به‌تنهایی اثبات همگرایی مجانبی یا اعتبارسنجی کامل FEM نیست."
     },
     {
-      "pdf_page": 86,
-      "printed_page": "73",
+      "pdf_page": 87,
+      "printed_page": "74",
       "color": "yellow",
       "kind": "text",
       "anchor": "باقیماندهٔ مومنتوم در نه نمونه از ده نمونهٔ نمایشی از آستانهٔ",
       "reason": "عبور از معیار باقیماندهٔ مومنتوم."
     },
     {
-      "pdf_page": 86,
-      "printed_page": "73",
+      "pdf_page": 87,
+      "printed_page": "74",
       "color": "yellow",
       "kind": "text",
       "anchor": "فقط دو آزمون سهموی",
       "reason": "قبولی محدود معیار مومنتوم."
     },
     {
-      "pdf_page": 119,
-      "printed_page": "106",
+      "pdf_page": 120,
+      "printed_page": "107",
       "color": "yellow",
       "kind": "text",
       "anchor": "در طرح گسترده،",
       "reason": "قبولی ناقص در تنظیم دوازده‌ذره‌ای؛ ادامهٔ بند بررسی شود."
     },
     {
-      "pdf_page": 119,
-      "printed_page": "106",
+      "pdf_page": 120,
+      "printed_page": "107",
       "color": "yellow",
       "kind": "text",
       "anchor": "خطا با تعداد ذرات در همهٔ خانواده‌ها یکنواخت نبود.",
@@ -187,189 +187,180 @@
       "reason": "محدودیت روند خطا با تعداد ذره."
     },
     {
-      "pdf_page": 86,
-      "printed_page": "73",
+      "pdf_page": 87,
+      "printed_page": "74",
       "color": "yellow",
       "kind": "text",
       "anchor": "5.985٪",
       "reason": "خطای گزارش‌شده بالاتر از ۵ درصد."
     },
     {
-      "pdf_page": 86,
-      "printed_page": "73",
+      "pdf_page": 87,
+      "printed_page": "74",
       "color": "yellow",
       "kind": "text",
       "anchor": "5.985٪",
       "reason": "خطای گزارش‌شده بالاتر از ۵ درصد."
     },
     {
-      "pdf_page": 103,
-      "printed_page": "90",
+      "pdf_page": 104,
+      "printed_page": "91",
       "color": "yellow",
       "kind": "text",
       "anchor": "40.514٪",
       "reason": "خطای گزارش‌شده بالاتر از ۵ درصد."
     },
     {
-      "pdf_page": 103,
-      "printed_page": "90",
+      "pdf_page": 104,
+      "printed_page": "91",
       "color": "yellow",
       "kind": "text",
       "anchor": "25.084٪",
       "reason": "خطای گزارش‌شده بالاتر از ۵ درصد."
     },
     {
-      "pdf_page": 105,
-      "printed_page": "92",
+      "pdf_page": 106,
+      "printed_page": "93",
       "color": "yellow",
       "kind": "text",
       "anchor": "9.199٪",
       "reason": "خطای گزارش‌شده بالاتر از ۵ درصد."
     },
     {
-      "pdf_page": 105,
-      "printed_page": "92",
+      "pdf_page": 106,
+      "printed_page": "93",
       "color": "yellow",
       "kind": "text",
       "anchor": "9.776٪",
       "reason": "خطای گزارش‌شده بالاتر از ۵ درصد."
     },
     {
-      "pdf_page": 105,
-      "printed_page": "92",
+      "pdf_page": 106,
+      "printed_page": "93",
       "color": "yellow",
       "kind": "text",
       "anchor": "15.931٪",
       "reason": "خطای گزارش‌شده بالاتر از ۵ درصد."
     },
     {
-      "pdf_page": 105,
-      "printed_page": "92",
+      "pdf_page": 106,
+      "printed_page": "93",
       "color": "yellow",
       "kind": "text",
       "anchor": "30.321٪",
       "reason": "خطای گزارش‌شده بالاتر از ۵ درصد."
     },
     {
-      "pdf_page": 105,
-      "printed_page": "92",
+      "pdf_page": 106,
+      "printed_page": "93",
       "color": "yellow",
       "kind": "text",
       "anchor": "25.084٪",
       "reason": "خطای گزارش‌شده بالاتر از ۵ درصد."
     },
     {
-      "pdf_page": 105,
-      "printed_page": "92",
+      "pdf_page": 106,
+      "printed_page": "93",
       "color": "yellow",
       "kind": "text",
       "anchor": "40.514٪",
       "reason": "خطای گزارش‌شده بالاتر از ۵ درصد."
     },
     {
-      "pdf_page": 105,
-      "printed_page": "92",
+      "pdf_page": 106,
+      "printed_page": "93",
       "color": "yellow",
       "kind": "text",
       "anchor": "30.786٪",
       "reason": "خطای گزارش‌شده بالاتر از ۵ درصد."
     },
     {
-      "pdf_page": 105,
-      "printed_page": "92",
+      "pdf_page": 106,
+      "printed_page": "93",
       "color": "yellow",
       "kind": "text",
       "anchor": "16.069٪",
       "reason": "خطای گزارش‌شده بالاتر از ۵ درصد."
     },
     {
-      "pdf_page": 105,
-      "printed_page": "92",
+      "pdf_page": 106,
+      "printed_page": "93",
       "color": "yellow",
       "kind": "text",
       "anchor": "30.191٪",
       "reason": "خطای گزارش‌شده بالاتر از ۵ درصد."
     },
     {
-      "pdf_page": 85,
-      "printed_page": "72",
+      "pdf_page": 86,
+      "printed_page": "73",
       "color": "green",
       "kind": "figure",
       "anchor": "fig:training-inlet-final",
       "reason": "بخشی از تاریخچهٔ نمایشی برآورد شده است؛ این پرچم صرفاً برای بازبینی منشأ منحنی است."
     },
     {
-      "pdf_page": 95,
-      "printed_page": "82",
+      "pdf_page": 96,
+      "printed_page": "83",
       "color": "green",
       "kind": "figure",
       "anchor": "fig:training-wall-final",
       "reason": "بخشی از تاریخچهٔ نمایشی برآورد شده است؛ این پرچم صرفاً برای بازبینی منشأ منحنی است."
     },
     {
-      "pdf_page": 104,
-      "printed_page": "91",
+      "pdf_page": 105,
+      "printed_page": "92",
       "color": "yellow",
       "kind": "figure",
       "anchor": "fig:results-inverse-timed-replay",
       "reason": "پروفایل همین نمونه خطای بازسازی ۴۰٫۵۱۴ درصد دارد."
     },
     {
-      "pdf_page": 88,
-      "printed_page": "75",
+      "pdf_page": 89,
+      "printed_page": "76",
       "color": "yellow",
       "kind": "figure",
       "anchor": "fig:results-forward-flow-fields-1",
       "reason": "خطای فشار نمونهٔ بتا در این مجموعه ۵٫۹۸۵ درصد است."
     },
     {
-      "pdf_page": 104,
-      "printed_page": "91",
+      "pdf_page": 105,
+      "printed_page": "92",
       "color": "yellow",
       "kind": "figure",
       "anchor": "fig:results-inverse-timed-fields",
       "reason": "خطای پروفایل و میدان همین نمونه بیش از پنج درصد گزارش شده است."
     },
     {
-      "pdf_page": 106,
-      "printed_page": "93",
+      "pdf_page": 107,
+      "printed_page": "94",
       "color": "yellow",
       "kind": "figure",
       "anchor": "fig:inverse-count-errors",
       "reason": "خانه‌های بیش از پنج درصد در نقشهٔ خطای بازسازی."
     },
     {
-      "pdf_page": 120,
-      "printed_page": "107",
+      "pdf_page": 121,
+      "printed_page": "108",
       "color": "yellow",
       "kind": "figure",
       "anchor": "fig:untimed-count-coverage",
       "reason": "خطاهای بالای آستانه در بعضی تعدادها و پوشش‌ها."
     },
     {
-      "pdf_page": 90,
-      "printed_page": "77",
+      "pdf_page": 91,
+      "printed_page": "78",
       "color": "yellow",
       "kind": "figure",
       "anchor": "fig:inlet-field-error-hist",
       "reason": "دنبالهٔ خطای فشار بالاتر از پنج درصد در خود هیستوگرام."
     },
     {
-      "pdf_page": 117,
-      "printed_page": "104",
+      "pdf_page": 118,
+      "printed_page": "105",
       "color": "green",
       "kind": "figure",
       "anchor": "fig:results-inverse-geometry",
       "reason": "تنظیم این شکل پس از برازش از بین تنظیمات واجد شرط انتخاب شده است."
     }
-  ],
-  "verification": {
-    "pages": 140,
-    "all_pdf_text_identical_to_unmarked_build": true,
-    "existing_yellow_pages": 23,
-    "total_marked_pages": 36,
-    "green_pages": 15,
-    "highlighted_figures": 9,
-    "pdf_sha256": "28a331a80dbd17fa36f13aa5e561468ed501c53bf06722732ac43de6a4fbfd94"
-  }
+  ]
 }
