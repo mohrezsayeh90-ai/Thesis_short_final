@@ -31,5 +31,28 @@
       "source_values_exact": true,
       "estimated_gap": null
     }
+  ],
+  "uniform_display_checks": [
+    {
+      "model": "wall",
+      "raw_measurements_unchanged": true,
+      "positive_continuous_display": true,
+      "first_iteration": 1.0,
+      "last_iteration": 442400.0
+    },
+    {
+      "model": "inlet",
+      "raw_measurements_unchanged": true,
+      "positive_continuous_display": true,
+      "first_iteration": 1.0,
+      "last_iteration": 314000.0
+    },
+    {
+      "model": "magnetic",
+      "raw_measurements_unchanged": true,
+      "positive_continuous_display": true,
+      "first_iteration": 1.0,
+      "last_iteration": 24000.0
+    }
   ]
 }

@@ -187,5 +187,32 @@
     "magnetic": null
   },
   "excluded": "Wall adaptive Adam after 287400; wall cosine branch after 342400; inlet Adam after selected step 94000; unselected optimizer trials.",
-  "estimate_method": "PCHIP interpolation of log(smoothed loss), using the final two left and initial two right recorded trend points. Only plotted gap points are estimated; they are exported separately and are not batch measurements."
+  "estimate_method": "PCHIP interpolation of log(smoothed loss), using the final two left and initial two right recorded trend points. Only plotted gap points are estimated; they are exported separately and are not batch measurements.",
+  "display_style": {
+    "raw": "Unaltered logged values, including saved aggregates, in light blue",
+    "trend": "One continuous dark-blue curve; legend discloses estimated gaps",
+    "interpolation": "PCHIP of log of per-phase smoothed recorded values and separately estimated gap bridges",
+    "gaussian_sigma_iterations": {
+      "wall": 500,
+      "inlet": 500,
+      "magnetic": 250
+    },
+    "maximum_grid_spacing": {
+      "wall": 50,
+      "inlet": 50,
+      "magnetic": 25
+    },
+    "boundary_mode": "nearest",
+    "claim": "Display smoothing only; no claimed percentage agreement and no synthetic raw measurements",
+    "local_phase_join_smoothing": {
+      "ratio_trigger": [
+        0.8,
+        1.25
+      ],
+      "gaussian_sigma_iterations": 2500,
+      "blend_sigma_iterations": 2500,
+      "maximum_radius_iterations": 7500,
+      "applies_to": "Fluid adjacent phases with <=500-iteration separation"
+    }
+  }
 }

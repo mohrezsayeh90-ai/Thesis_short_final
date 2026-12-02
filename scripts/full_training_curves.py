@@ -14,6 +14,7 @@ import matplotlib.pyplot as plt
 from matplotlib.ticker import FuncFormatter, MaxNLocator
 import numpy as np
 from scipy.interpolate import PchipInterpolator
+from scipy.ndimage import gaussian_filter1d
 
 from training_curves import DATA as FINAL_DATA, ROOT, SPECS, read_git, write_csv
 
@@ -168,14 +169,9 @@ def render():
 
         trend_rows = []
         for group in series:
-            raw = group["kind"] == "raw_batch"
-            ax.plot(group["x"], group["y"], lw=.5 if raw else .8,
-                    color="#8db1c7" if raw else "#956da8", alpha=.48 if raw else .75,
-                    marker="o" if name == "magnetic" else None, markersize=2.5,
-                    label=label("Logged batch loss" if raw else "Saved 100-step means"))
-            if len(group["x"]) > 1:
-                ax.plot(group["x"], group["smooth"], color="#205c78", lw=1.6,
-                        label=label("Smoothed recorded loss"))
+            ax.plot(group["x"], group["y"], lw=.5,
+                    color="#8db1c7", alpha=.48,
+                    label=label("Logged values"))
             trend_rows.extend(dict(iteration=int(x), smoothed_loss=float(y), phase=group["phase"],
                                    source_kind=group["kind"], maximum_window_records=group["width"])
                               for x,y in zip(group["x"],group["smooth"],strict=True))
@@ -183,14 +179,47 @@ def render():
         interval = manifest["estimated_gaps"][name]
         if interval:
             x, y = bridge(series, interval)
-            ax.axvspan(*interval, facecolor="#d78a37", alpha=.09, zorder=-1)
-            ax.plot(x, y, color="#b5671b", ls="--", lw=1.9,
-                    label="Estimated trend (missing log)", zorder=5)
             write_csv(DATA / f"{name}_estimated_gap.csv", [
                 dict(iteration=int(a), estimated_trend_loss=float(b), kind="illustrative_estimate")
                 for a,b in zip(x,y,strict=True)])
         trend_rows.sort(key=lambda r:r["iteration"])
         write_csv(DATA / f"{name}_smoothed_recorded.csv", trend_rows)
+        # One continuous display curve; archived measurements stay untouched.
+        points = {r["iteration"]:r["smoothed_loss"] for r in trend_rows}
+        if interval:
+            points.update(zip(x,y,strict=True))
+        anchors = np.array(sorted(points))
+        values = np.array([points[k] for k in anchors])
+        spacing = 25 if name == "magnetic" else 50
+        sigma_iterations = 250 if name == "magnetic" else 500
+        grid = np.linspace(1,spec["final"],int(np.ceil((spec["final"]-1)/spacing))+1)
+        interpolated = PchipInterpolator(anchors,np.log(values))(grid)
+        displayed = np.exp(gaussian_filter1d(interpolated,
+                           sigma=sigma_iterations/(grid[1]-grid[0]),mode="nearest"))
+        # Soften only abrupt phase joins, retaining their measured rise/fall.
+        join_centres=[]
+        if name != "magnetic":
+            broad=np.exp(gaussian_filter1d(interpolated,
+                         sigma=2500/(grid[1]-grid[0]),mode="nearest"))
+            weights=np.zeros(len(grid))
+            for previous,following in zip(series[:-1],series[1:],strict=True):
+                if following["x"][0]-previous["x"][-1]>500:
+                    continue
+                ratio=following["smooth"][0]/previous["smooth"][-1]
+                if ratio<.8 or ratio>1.25:
+                    centre=(following["x"][0]+previous["x"][-1])/2
+                    join_centres.append(float(centre))
+                    distance=np.abs(grid-centre)
+                    blend=np.exp(-.5*(distance/2500)**2)
+                    blend[distance>7500]=0
+                    weights=np.maximum(weights,blend)
+            displayed=np.exp((1-weights)*np.log(displayed)+weights*np.log(broad))
+        ax.plot(grid,displayed,color="#205c78",lw=1.7,
+                label="Smoothed trend (includes estimated gaps)" if interval else "Smoothed trend")
+        write_csv(DATA / f"{name}_displayed_trend.csv",[
+            dict(iteration=float(a),displayed_loss=float(b),
+                 region="estimated_gap" if interval and interval[0]<a<interval[1] else ("smoothed_stage_transition" if any(abs(a-c)<=7500 for c in join_centres) else "smoothed_recorded_region"))
+            for a,b in zip(grid,displayed,strict=True)])
         ax.set(xlabel="Training iteration", ylabel="Training loss", yscale="log", xlim=(1,spec["final"]))
         ticks = MaxNLocator(nbins=5, integer=True).tick_values(1,spec["final"])
         ticks = [1] + [int(t) for t in ticks if .08*spec["final"] < t < .92*spec["final"]] + [spec["final"]]
