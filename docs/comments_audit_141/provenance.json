@@ -30,17 +30,15 @@
   "red_text": 54,
   "consolidated_actions": 46,
   "action_categories": {
-    "✅ انجام‌شده": 39,
-    "موکول‌شده": 3,
-    "باقی‌مانده یا نیازمند بررسی": 3,
-    "نیمه‌انجام‌شده": 1
+    "✅ انجام‌شده": 43,
+    "موکول‌شده": 3
   },
   "method": "Flattened PDF comments are not PDF annotation objects. Word inventory transcribed all rows; original PDF pages checked for context. Direct notes mapped manually to present sections/source lines/page ranges; remaining markers carry explicit confidence and thematic-match labels. No automatic thematic match is a claim of verbatim text retention.",
   "citation_order_check": "All 60 BibTeX entries match first-citation order in the recursive aux stream. No descending multi-key cite group found in chapter sources.",
-  "thesis_changes": "Editorial corrections through A42, including removal of specified formation-result sections; numerical archives unchanged",
-  "report_scope": "Progress through A42; A20,A22,A38 deferred to final stage; deleted locations retain historical links",
-  "current_thesis_pdf_sha256": "338792e22b2e510814356b12d9e4d6b8b76c27a52ac2580461a463488327b673",
-  "current_thesis_pages": 139,
+  "thesis_changes": "Editorial corrections through A46, including removal of specified formation-result sections; numerical archives unchanged",
+  "report_scope": "Progress through A46; A20,A22,A38 deferred to final stage; deleted locations retain historical links",
+  "current_thesis_pdf_sha256": "4ac5aea36d286312711797c8d1e140f0e6b98457577890a4ad6d262956bfe873",
+  "current_thesis_pages": 140,
   "completed_actions": [
     "A01",
     "A02",
@@ -80,9 +78,13 @@
     "A39",
     "A40",
     "A41",
-    "A42"
+    "A42",
+    "A43",
+    "A44",
+    "A45",
+    "A46"
   ],
-  "current_report_scope": "Eight quick editorial corrections in A33–A42, A39 previously complete, A38 deferred. No new scientific code or numerical solve.",
+  "current_report_scope": "All quick editorial corrections through A46 completed; only A20,A22,A38 deferred. No numerical data or model changes.",
   "audit_thesis_changes": "none",
   "audit_verification": {
     "report_pdf_pages": 8,
@@ -93,46 +95,30 @@
     "term_occurrence_rows": 36
   },
   "current_verification": {
-    "batch": "A33–A42",
-    "thesis_pages": 139,
+    "batch": "A43–A46",
+    "thesis_pages": 140,
     "completed_in_batch": [
-      "A33",
-      "A34",
-      "A35",
-      "A36",
-      "A37",
-      "A40",
-      "A41",
-      "A42"
+      "A43",
+      "A44",
+      "A45",
+      "A46"
     ],
-    "previously_complete": [
-      "A39"
-    ],
+    "total_completed_actions": 43,
+    "remaining_actions": 3,
     "deferred_to_final_stage": [
+      "A20",
+      "A22",
       "A38"
     ],
-    "total_completed_actions": 39,
-    "remaining_actions": 7,
     "report_pages": 11,
     "all_249_requests_preserved": true,
-    "removed_result_labels": [
-      "sec:results-formation-dense",
-      "fig:results-formation-dense",
-      "tab:results-formation-dense",
-      "sec:results-formation-clearance",
-      "fig:results-formation-clearance",
-      "sec:results-formation-launcher-count",
-      "tab:results-formation-size",
-      "fig:results-formation-launcher-count"
-    ],
-    "removed_markers_explicitly_tracked": 25,
-    "wall_geometry_definition_preserved_in_technical_note": true,
-    "all_other_numbered_equation_blocks_unchanged": true,
-    "all_four_histogram_data_archives_unchanged": true,
+    "numbered_equations_and_table_data_unchanged": true,
+    "numerical_archives_and_figures_unchanged": true,
+    "histogram_placement_visually_checked": true,
     "training_figures_preserved": 3,
     "undefined_references": false,
     "missing_glyphs": false,
     "no_new_numerical_computation": true,
-    "thesis_pdf_sha256": "338792e22b2e510814356b12d9e4d6b8b76c27a52ac2580461a463488327b673"
+    "thesis_pdf_sha256": "4ac5aea36d286312711797c8d1e140f0e6b98457577890a4ad6d262956bfe873"
   }
 }

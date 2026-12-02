@@ -1,14 +1,10 @@
 {
-  "batch": "A33–A42",
+  "batch": "A43–A46",
   "completed_in_batch": [
-    "A33",
-    "A34",
-    "A35",
-    "A36",
-    "A37",
-    "A40",
-    "A41",
-    "A42"
+    "A43",
+    "A44",
+    "A45",
+    "A46"
   ],
   "advisor_role_user_confirmed": "استاد مشاور",
   "items": [
@@ -350,38 +346,38 @@
     },
     {
       "id": "A43",
-      "completed": false,
-      "checkmark": "❌",
-      "status": "باقی‌مانده",
-      "implementation": "",
+      "completed": true,
+      "checkmark": "✅",
+      "status": "اصلاح شد",
+      "implementation": "شرح و کپشن هیستوگرام دیواره به فراوانی خطا در هزار نقطهٔ تصادفی محدود شدند. قید پنج هندسه از آن‌ها برداشته شد؛ منشأ هندسه‌ها و سهم نمونه‌ها در مستند نمونه‌برداری محفوظ است.",
       "deferred_reason": ""
     },
     {
       "id": "A44",
-      "completed": false,
-      "checkmark": "❌",
-      "status": "بخشی انجام شده",
-      "implementation": "",
+      "completed": true,
+      "checkmark": "✅",
+      "status": "اصلاح شد",
+      "implementation": "هیستوگرام میدان ورودی پس از صفحات مقایسهٔ میدان و کنار هیستوگرام مسیر جریان قرار گرفت. برای هر چهار هیستوگرام، مانع شناوری گذاشته شد تا پیش از ورود به بخش بعد نمایش داده شوند. شرح تصادفی‌بودن نمونه‌های مسیر جریان نیز هماهنگ شد.",
       "deferred_reason": ""
     },
     {
       "id": "A45",
-      "completed": false,
-      "checkmark": "❌",
-      "status": "باقی‌مانده",
-      "implementation": "",
+      "completed": true,
+      "checkmark": "✅",
+      "status": "اصلاح شد",
+      "implementation": "بذر در تمام فایل‌های فعال فصل‌ها با مقدار آغازگر تولید نویز یا تحقق نویز، متناسب با معنی، جایگزین شد. اعداد آغازگر، تعداد تحقق‌ها و داده‌ها تغییر نکردند.",
       "deferred_reason": ""
     },
     {
       "id": "A46",
-      "completed": false,
-      "checkmark": "❌",
-      "status": "باقی‌مانده",
-      "implementation": "",
+      "completed": true,
+      "checkmark": "✅",
+      "status": "اصلاح شد",
+      "implementation": "گزارش آزمون مقدماتی و طراحی نهایی به یک بند کوتاه فشرده شد؛ زمان‌های پاسخ، نه طرح مستقیم، شش طرح تنظیم‌شده و خطای پیش و پس از تنظیم حفظ شدند.",
       "deferred_reason": ""
     }
   ],
-  "current_thesis_pages": 139,
+  "current_thesis_pages": 140,
   "history": [
     {
       "batch": "A01–A15",
@@ -456,9 +452,17 @@
       "deferred": [
         "A38"
       ]
+    },
+    {
+      "batch": "A43–A46",
+      "newly_completed": [
+        "A43",
+        "A44",
+        "A45",
+        "A46"
+      ],
+      "deferred": []
     }
   ],
-  "deferred_in_batch": [
-    "A38"
-  ]
+  "deferred_in_batch": []
 }

@@ -53,11 +53,11 @@
     "current_line_end": 48,
     "current_printed_pages": [
       "1",
-      "126"
+      "127"
     ],
     "current_pdf_pages": [
       "1",
-      "139"
+      "140"
     ],
     "current_section": "صفحات آغازین",
     "mapping_confidence": "شناسایی مستقیم یادداشت و منبع",
@@ -1736,7 +1736,8 @@
     "current_line_start": 1305,
     "current_line_end": 1312,
     "current_printed_pages": [
-      "56–57"
+      "56",
+      "57"
     ],
     "current_pdf_pages": [
       "69",
@@ -2726,9 +2727,10 @@
     "interpretation": "از همین ورودی مرکز تخت و اشارهٔ مرکز تخت در Re=70 هنوز هستند. نثر و کپشن کوتاه با محور هزار نقطهٔ تصادفی تنظیم شوند؛ منشأ تک‌حالت انتخابی در روش/منبع داده محفوظ بماند تا نمونهٔ منتخب نمایندهٔ همهٔ ورودی‌ها معرفی نشود.",
     "current_file": "chapters/results.tex",
     "current_line_start": 356,
-    "current_line_end": 364,
+    "current_line_end": 356,
     "current_printed_pages": [
-      "73–74"
+      "73",
+      "74"
     ],
     "current_pdf_pages": [
       "86",
@@ -2764,14 +2766,15 @@
     "status": "اصلاح شد",
     "interpretation": "متن هنوز چهار تحریک منتخب و کپشن نام تحریک‌ها را دارد. توصیف هزار نمونهٔ تصادفی روشن شود و جزئیات شرایط به محل مناسب منتقل شود؛ نمونه‌ها زمانی‌اند، نه هزار مکان مستقل مکانی.",
     "current_file": "chapters/results.tex",
-    "current_line_start": 487,
-    "current_line_end": 495,
+    "current_line_start": 490,
+    "current_line_end": 499,
     "current_printed_pages": [
-      "79–80"
+      "79",
+      "81"
     ],
     "current_pdf_pages": [
       "92",
-      "93"
+      "94"
     ],
     "current_section": "4-3-2",
     "mapping_confidence": "شناسایی مستقیم یادداشت و منبع",
@@ -2801,13 +2804,13 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "4-3-3",
     "current_file": "chapters/results.tex",
-    "current_line_start": 508,
-    "current_line_end": 520,
+    "current_line_start": 512,
+    "current_line_end": 524,
     "current_printed_pages": [
-      "81"
+      "82"
     ],
     "current_pdf_pages": [
-      "94"
+      "95"
     ],
     "mapping_confidence": "تطبیق مضمونی؛ موضع مرتبط، نه لزوماً همان جملهٔ قدیمی",
     "action_id": "",
@@ -2835,13 +2838,13 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "4-3-3",
     "current_file": "chapters/results.tex",
-    "current_line_start": 520,
-    "current_line_end": 532,
+    "current_line_start": 524,
+    "current_line_end": 536,
     "current_printed_pages": [
-      "82"
+      "83"
     ],
     "current_pdf_pages": [
-      "95"
+      "96"
     ],
     "mapping_confidence": "تطبیق مضمونی؛ موضع مرتبط، نه لزوماً همان جملهٔ قدیمی",
     "action_id": "",
@@ -2869,13 +2872,13 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "4-3-3",
     "current_file": "chapters/results.tex",
-    "current_line_start": 542,
-    "current_line_end": 551,
+    "current_line_start": 546,
+    "current_line_end": 555,
     "current_printed_pages": [
-      "83"
+      "84"
     ],
     "current_pdf_pages": [
-      "96"
+      "97"
     ],
     "mapping_confidence": "برچسب قطعی شکل/جدول",
     "action_id": "",
@@ -2905,13 +2908,13 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "4-3-3",
     "current_file": "chapters/results.tex",
-    "current_line_start": 542,
-    "current_line_end": 551,
+    "current_line_start": 546,
+    "current_line_end": 555,
     "current_printed_pages": [
-      "83"
+      "84"
     ],
     "current_pdf_pages": [
-      "96"
+      "97"
     ],
     "mapping_confidence": "برچسب قطعی شکل/جدول",
     "action_id": "",
@@ -2941,13 +2944,13 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "4-3-3",
     "current_file": "chapters/results.tex",
-    "current_line_start": 612,
-    "current_line_end": 621,
+    "current_line_start": 616,
+    "current_line_end": 625,
     "current_printed_pages": [
-      "87"
+      "88"
     ],
     "current_pdf_pages": [
-      "100"
+      "101"
     ],
     "mapping_confidence": "برچسب قطعی شکل/جدول",
     "action_id": "",
@@ -2977,13 +2980,13 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "4-3-3",
     "current_file": "chapters/results.tex",
-    "current_line_start": 612,
-    "current_line_end": 621,
+    "current_line_start": 616,
+    "current_line_end": 625,
     "current_printed_pages": [
-      "87"
+      "88"
     ],
     "current_pdf_pages": [
-      "100"
+      "101"
     ],
     "mapping_confidence": "برچسب قطعی شکل/جدول",
     "action_id": "",
@@ -3013,13 +3016,13 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "4-3-3",
     "current_file": "chapters/results.tex",
-    "current_line_start": 633,
-    "current_line_end": 642,
+    "current_line_start": 637,
+    "current_line_end": 646,
     "current_printed_pages": [
-      "87"
+      "88"
     ],
     "current_pdf_pages": [
-      "100"
+      "101"
     ],
     "mapping_confidence": "برچسب قطعی شکل/جدول",
     "action_id": "",
@@ -3049,13 +3052,13 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "4-3-3",
     "current_file": "chapters/results.tex",
-    "current_line_start": 633,
-    "current_line_end": 642,
+    "current_line_start": 637,
+    "current_line_end": 646,
     "current_printed_pages": [
-      "87"
+      "88"
     ],
     "current_pdf_pages": [
-      "100"
+      "101"
     ],
     "mapping_confidence": "برچسب قطعی شکل/جدول",
     "action_id": "",
@@ -3084,17 +3087,16 @@
     "old_pdf_page": 125,
     "source_file": "Theasis_Comments_B.pdf",
     "action_id": "A43",
-    "status": "باقی‌مانده",
+    "status": "اصلاح شد",
     "interpretation": "قید پنج هندسه در شرح و کپشن هنوز هست؛ نثر کوتاه با فراوانی خطا در هزار نقطهٔ تصادفی تنظیم شود. ترکیب نمونه‌ها از هندسه‌های منتخب در منشأ داده مشخص بماند.",
     "current_file": "chapters/results.tex",
-    "current_line_start": 650,
-    "current_line_end": 658,
+    "current_line_start": 654,
+    "current_line_end": 663,
     "current_printed_pages": [
-      "87–88"
+      "89"
     ],
     "current_pdf_pages": [
-      "100",
-      "101"
+      "102"
     ],
     "current_section": "4-3-3",
     "mapping_confidence": "شناسایی مستقیم یادداشت و منبع",
@@ -3109,9 +3111,9 @@
         "102–103"
       ]
     },
-    "checkmark": "❌",
-    "completed": false,
-    "implementation": "",
+    "checkmark": "✅",
+    "completed": true,
+    "implementation": "شرح و کپشن هیستوگرام دیواره به فراوانی خطا در هزار نقطهٔ تصادفی محدود شدند. قید پنج هندسه از آن‌ها برداشته شد؛ منشأ هندسه‌ها و سهم نمونه‌ها در مستند نمونه‌برداری محفوظ است.",
     "deferred_reason": ""
   },
   {
@@ -3123,17 +3125,16 @@
     "old_pdf_page": 126,
     "source_file": "Theasis_Comments_B.pdf",
     "action_id": "A43",
-    "status": "باقی‌مانده",
+    "status": "اصلاح شد",
     "interpretation": "قید پنج هندسه در شرح و کپشن هنوز هست؛ نثر کوتاه با فراوانی خطا در هزار نقطهٔ تصادفی تنظیم شود. ترکیب نمونه‌ها از هندسه‌های منتخب در منشأ داده مشخص بماند.",
     "current_file": "chapters/results.tex",
-    "current_line_start": 650,
-    "current_line_end": 658,
+    "current_line_start": 654,
+    "current_line_end": 663,
     "current_printed_pages": [
-      "87–88"
+      "89"
     ],
     "current_pdf_pages": [
-      "100",
-      "101"
+      "102"
     ],
     "current_section": "4-3-3",
     "mapping_confidence": "شناسایی مستقیم یادداشت و منبع",
@@ -3148,9 +3149,9 @@
         "102–103"
       ]
     },
-    "checkmark": "❌",
-    "completed": false,
-    "implementation": "",
+    "checkmark": "✅",
+    "completed": true,
+    "implementation": "شرح و کپشن هیستوگرام دیواره به فراوانی خطا در هزار نقطهٔ تصادفی محدود شدند. قید پنج هندسه از آن‌ها برداشته شد؛ منشأ هندسه‌ها و سهم نمونه‌ها در مستند نمونه‌برداری محفوظ است.",
     "deferred_reason": ""
   },
   {
@@ -3162,22 +3163,20 @@
     "old_pdf_page": 126,
     "source_file": "Theasis_Comments_B.pdf",
     "action_id": "A44",
-    "status": "بخشی انجام شده",
+    "status": "اصلاح شد",
     "interpretation": "چهار هیستوگرام موجود بررسی شدند. مغناطیس و دیواره در انتهای زیربخش‌اند؛ هیستوگرام میدان ورودی پیش از صفحات مقایسهٔ میدان است. هیستوگرام مسیر جریان جداست؛ ترتیب نهایی هر چهار شکل و FloatBarrier باید هنگام اجرا تنظیم شود.",
     "current_file": "chapters/results.tex",
     "current_line_start": 356,
-    "current_line_end": 658,
+    "current_line_end": 663,
     "current_printed_pages": [
-      "74",
       "77",
-      "80",
-      "88"
+      "81",
+      "89"
     ],
     "current_pdf_pages": [
-      "87",
       "90",
-      "93",
-      "101"
+      "94",
+      "102"
     ],
     "current_section": "4-3-1",
     "mapping_confidence": "شناسایی مستقیم یادداشت و منبع",
@@ -3198,9 +3197,9 @@
         "103"
       ]
     },
-    "checkmark": "❌",
-    "completed": false,
-    "implementation": "",
+    "checkmark": "✅",
+    "completed": true,
+    "implementation": "هیستوگرام میدان ورودی پس از صفحات مقایسهٔ میدان و کنار هیستوگرام مسیر جریان قرار گرفت. برای هر چهار هیستوگرام، مانع شناوری گذاشته شد تا پیش از ورود به بخش بعد نمایش داده شوند. شرح تصادفی‌بودن نمونه‌های مسیر جریان نیز هماهنگ شد.",
     "deferred_reason": ""
   },
   {
@@ -3213,13 +3212,13 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "4-4-1",
     "current_file": "chapters/results.tex",
-    "current_line_start": 711,
-    "current_line_end": 723,
+    "current_line_start": 716,
+    "current_line_end": 728,
     "current_printed_pages": [
-      "89"
+      "90"
     ],
     "current_pdf_pages": [
-      "102"
+      "103"
     ],
     "mapping_confidence": "تطبیق مضمونی؛ موضع مرتبط، نه لزوماً همان جملهٔ قدیمی",
     "action_id": "",
@@ -3247,13 +3246,13 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "4-4-1",
     "current_file": "chapters/results.tex",
-    "current_line_start": 735,
-    "current_line_end": 747,
+    "current_line_start": 740,
+    "current_line_end": 752,
     "current_printed_pages": [
-      "91"
+      "92"
     ],
     "current_pdf_pages": [
-      "104"
+      "105"
     ],
     "mapping_confidence": "تطبیق مضمونی؛ موضع مرتبط، نه لزوماً همان جملهٔ قدیمی",
     "action_id": "",
@@ -3281,13 +3280,13 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "4-4-1",
     "current_file": "chapters/results.tex",
-    "current_line_start": 713,
-    "current_line_end": 722,
+    "current_line_start": 718,
+    "current_line_end": 727,
     "current_printed_pages": [
-      "91"
+      "92"
     ],
     "current_pdf_pages": [
-      "104"
+      "105"
     ],
     "mapping_confidence": "برچسب قطعی شکل/جدول",
     "action_id": "",
@@ -3317,13 +3316,13 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "4-4-1",
     "current_file": "chapters/results.tex",
-    "current_line_start": 713,
-    "current_line_end": 722,
+    "current_line_start": 718,
+    "current_line_end": 727,
     "current_printed_pages": [
-      "91"
+      "92"
     ],
     "current_pdf_pages": [
-      "104"
+      "105"
     ],
     "mapping_confidence": "برچسب قطعی شکل/جدول",
     "action_id": "",
@@ -3353,13 +3352,13 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "4-4-1",
     "current_file": "chapters/results.tex",
-    "current_line_start": 771,
-    "current_line_end": 783,
+    "current_line_start": 776,
+    "current_line_end": 788,
     "current_printed_pages": [
-      "91"
+      "92"
     ],
     "current_pdf_pages": [
-      "104"
+      "105"
     ],
     "mapping_confidence": "تطبیق مضمونی؛ موضع مرتبط، نه لزوماً همان جملهٔ قدیمی",
     "action_id": "",
@@ -3390,10 +3389,10 @@
     "current_line_start": 33,
     "current_line_end": 45,
     "current_printed_pages": [
-      "94"
+      "95"
     ],
     "current_pdf_pages": [
-      "107"
+      "108"
     ],
     "mapping_confidence": "تطبیق مضمونی؛ موضع مرتبط، نه لزوماً همان جملهٔ قدیمی",
     "action_id": "",
@@ -3424,10 +3423,10 @@
     "current_line_start": 37,
     "current_line_end": 49,
     "current_printed_pages": [
-      "95"
+      "96"
     ],
     "current_pdf_pages": [
-      "108"
+      "109"
     ],
     "mapping_confidence": "تطبیق مضمونی؛ موضع مرتبط، نه لزوماً همان جملهٔ قدیمی",
     "action_id": "",
@@ -3458,10 +3457,10 @@
     "current_line_start": 45,
     "current_line_end": 57,
     "current_printed_pages": [
-      "96"
+      "97"
     ],
     "current_pdf_pages": [
-      "109"
+      "110"
     ],
     "mapping_confidence": "تطبیق مضمونی؛ موضع مرتبط، نه لزوماً همان جملهٔ قدیمی",
     "action_id": "",
@@ -3492,10 +3491,10 @@
     "current_line_start": 53,
     "current_line_end": 65,
     "current_printed_pages": [
-      "97"
+      "98"
     ],
     "current_pdf_pages": [
-      "110"
+      "111"
     ],
     "mapping_confidence": "تطبیق مضمونی؛ موضع مرتبط، نه لزوماً همان جملهٔ قدیمی",
     "action_id": "",
@@ -3526,10 +3525,10 @@
     "current_line_start": 61,
     "current_line_end": 73,
     "current_printed_pages": [
-      "99"
+      "100"
     ],
     "current_pdf_pages": [
-      "112"
+      "113"
     ],
     "mapping_confidence": "تطبیق مضمونی؛ موضع مرتبط، نه لزوماً همان جملهٔ قدیمی",
     "action_id": "",
@@ -3560,10 +3559,10 @@
     "current_line_start": 65,
     "current_line_end": 77,
     "current_printed_pages": [
-      "99"
+      "100"
     ],
     "current_pdf_pages": [
-      "112"
+      "113"
     ],
     "mapping_confidence": "تطبیق مضمونی؛ موضع مرتبط، نه لزوماً همان جملهٔ قدیمی",
     "action_id": "",
@@ -3594,10 +3593,10 @@
     "current_line_start": 73,
     "current_line_end": 85,
     "current_printed_pages": [
-      "100"
+      "101"
     ],
     "current_pdf_pages": [
-      "113"
+      "114"
     ],
     "mapping_confidence": "تطبیق مضمونی؛ موضع مرتبط، نه لزوماً همان جملهٔ قدیمی",
     "action_id": "",
@@ -3628,10 +3627,10 @@
     "current_line_start": 77,
     "current_line_end": 89,
     "current_printed_pages": [
-      "100"
+      "101"
     ],
     "current_pdf_pages": [
-      "113"
+      "114"
     ],
     "mapping_confidence": "تطبیق مضمونی؛ موضع مرتبط، نه لزوماً همان جملهٔ قدیمی",
     "action_id": "",
@@ -3662,10 +3661,10 @@
     "current_line_start": 77,
     "current_line_end": 89,
     "current_printed_pages": [
-      "100"
+      "101"
     ],
     "current_pdf_pages": [
-      "113"
+      "114"
     ],
     "mapping_confidence": "تطبیق مضمونی؛ موضع مرتبط، نه لزوماً همان جملهٔ قدیمی",
     "action_id": "",
@@ -3696,10 +3695,10 @@
     "current_line_start": 93,
     "current_line_end": 99,
     "current_printed_pages": [
-      "100"
+      "101"
     ],
     "current_pdf_pages": [
-      "113"
+      "114"
     ],
     "mapping_confidence": "تطبیق مضمونی؛ موضع مرتبط، نه لزوماً همان جملهٔ قدیمی",
     "action_id": "",
@@ -3727,13 +3726,13 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "4-4-3",
     "current_file": "chapters/results.tex",
-    "current_line_start": 791,
-    "current_line_end": 803,
+    "current_line_start": 796,
+    "current_line_end": 808,
     "current_printed_pages": [
-      "101"
+      "102"
     ],
     "current_pdf_pages": [
-      "114"
+      "115"
     ],
     "mapping_confidence": "تطبیق مضمونی؛ موضع مرتبط، نه لزوماً همان جملهٔ قدیمی",
     "action_id": "",
@@ -3761,13 +3760,13 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "4-4-3",
     "current_file": "chapters/results.tex",
-    "current_line_start": 803,
-    "current_line_end": 815,
+    "current_line_start": 808,
+    "current_line_end": 820,
     "current_printed_pages": [
-      "101"
+      "102"
     ],
     "current_pdf_pages": [
-      "114"
+      "115"
     ],
     "mapping_confidence": "تطبیق مضمونی؛ موضع مرتبط، نه لزوماً همان جملهٔ قدیمی",
     "action_id": "",
@@ -3795,13 +3794,13 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "4-4-3",
     "current_file": "chapters/results.tex",
-    "current_line_start": 811,
-    "current_line_end": 823,
+    "current_line_start": 816,
+    "current_line_end": 828,
     "current_printed_pages": [
-      "101"
+      "102"
     ],
     "current_pdf_pages": [
-      "114"
+      "115"
     ],
     "mapping_confidence": "تطبیق مضمونی؛ موضع مرتبط، نه لزوماً همان جملهٔ قدیمی",
     "action_id": "",
@@ -3829,13 +3828,13 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "4-4-3",
     "current_file": "chapters/results.tex",
-    "current_line_start": 824,
-    "current_line_end": 833,
+    "current_line_start": 829,
+    "current_line_end": 838,
     "current_printed_pages": [
-      "101"
+      "102"
     ],
     "current_pdf_pages": [
-      "114"
+      "115"
     ],
     "mapping_confidence": "برچسب قطعی شکل/جدول",
     "action_id": "",
@@ -3865,13 +3864,13 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "4-4-3",
     "current_file": "chapters/results.tex",
-    "current_line_start": 824,
-    "current_line_end": 833,
+    "current_line_start": 829,
+    "current_line_end": 838,
     "current_printed_pages": [
-      "101"
+      "102"
     ],
     "current_pdf_pages": [
-      "114"
+      "115"
     ],
     "mapping_confidence": "برچسب قطعی شکل/جدول",
     "action_id": "",
@@ -3901,13 +3900,13 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "4-4-3",
     "current_file": "chapters/results.tex",
-    "current_line_start": 846,
-    "current_line_end": 855,
+    "current_line_start": 851,
+    "current_line_end": 860,
     "current_printed_pages": [
-      "102"
+      "103"
     ],
     "current_pdf_pages": [
-      "115"
+      "116"
     ],
     "mapping_confidence": "برچسب قطعی شکل/جدول",
     "action_id": "",
@@ -3937,13 +3936,13 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "4-4-3",
     "current_file": "chapters/results.tex",
-    "current_line_start": 855,
-    "current_line_end": 867,
+    "current_line_start": 860,
+    "current_line_end": 872,
     "current_printed_pages": [
-      "102"
+      "103"
     ],
     "current_pdf_pages": [
-      "115"
+      "116"
     ],
     "mapping_confidence": "تطبیق مضمونی؛ موضع مرتبط، نه لزوماً همان جملهٔ قدیمی",
     "action_id": "",
@@ -3971,13 +3970,13 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "4-4-3",
     "current_file": "chapters/results.tex",
-    "current_line_start": 863,
-    "current_line_end": 875,
+    "current_line_start": 868,
+    "current_line_end": 880,
     "current_printed_pages": [
-      "102"
+      "103"
     ],
     "current_pdf_pages": [
-      "115"
+      "116"
     ],
     "mapping_confidence": "تطبیق مضمونی؛ موضع مرتبط، نه لزوماً همان جملهٔ قدیمی",
     "action_id": "",
@@ -4005,13 +4004,13 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "4-4-3",
     "current_file": "chapters/results.tex",
-    "current_line_start": 871,
-    "current_line_end": 883,
+    "current_line_start": 876,
+    "current_line_end": 888,
     "current_printed_pages": [
-      "102"
+      "103"
     ],
     "current_pdf_pages": [
-      "115"
+      "116"
     ],
     "mapping_confidence": "تطبیق مضمونی؛ موضع مرتبط، نه لزوماً همان جملهٔ قدیمی",
     "action_id": "",
@@ -4039,13 +4038,13 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "4-4-3",
     "current_file": "chapters/results.tex",
-    "current_line_start": 879,
-    "current_line_end": 891,
+    "current_line_start": 884,
+    "current_line_end": 896,
     "current_printed_pages": [
-      "102"
+      "103"
     ],
     "current_pdf_pages": [
-      "115"
+      "116"
     ],
     "mapping_confidence": "تطبیق مضمونی؛ موضع مرتبط، نه لزوماً همان جملهٔ قدیمی",
     "action_id": "",
@@ -4072,22 +4071,26 @@
     "old_pdf_page": 141,
     "source_file": "Theasis_Comments_B.pdf",
     "action_id": "A45",
-    "status": "باقی‌مانده",
+    "status": "اصلاح شد",
     "interpretation": "در نتایج و کپشن‌ها و نیز فصل سوم بذر باقی است. چون مراد seed تولید نویز است، عبارت مقدار آغازگر تولید نویز یا تحقق نویز مناسب است؛ چینش ذرات در این محل معنی علمی را عوض می‌کند.",
     "current_file": "chapters/results.tex",
-    "current_line_start": 861,
-    "current_line_end": 981,
+    "current_line_start": 866,
+    "current_line_end": 986,
     "current_printed_pages": [
       "57",
-      "102–106"
+      "103",
+      "104",
+      "105",
+      "106",
+      "107"
     ],
     "current_pdf_pages": [
       "70",
-      "115",
       "116",
       "117",
       "118",
-      "119"
+      "119",
+      "120"
     ],
     "current_section": "4-4-3",
     "mapping_confidence": "شناسایی مستقیم یادداشت و منبع",
@@ -4104,9 +4107,9 @@
         "117–121"
       ]
     },
-    "checkmark": "❌",
-    "completed": false,
-    "implementation": "",
+    "checkmark": "✅",
+    "completed": true,
+    "implementation": "بذر در تمام فایل‌های فعال فصل‌ها با مقدار آغازگر تولید نویز یا تحقق نویز، متناسب با معنی، جایگزین شد. اعداد آغازگر، تعداد تحقق‌ها و داده‌ها تغییر نکردند.",
     "deferred_reason": ""
   },
   {
@@ -4119,13 +4122,13 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "4-4-3",
     "current_file": "chapters/results.tex",
-    "current_line_start": 891,
-    "current_line_end": 903,
+    "current_line_start": 896,
+    "current_line_end": 908,
     "current_printed_pages": [
-      "103"
+      "104"
     ],
     "current_pdf_pages": [
-      "116"
+      "117"
     ],
     "mapping_confidence": "تطبیق مضمونی؛ موضع مرتبط، نه لزوماً همان جملهٔ قدیمی",
     "action_id": "",
@@ -4153,13 +4156,13 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "4-4-3",
     "current_file": "chapters/results.tex",
-    "current_line_start": 895,
-    "current_line_end": 904,
+    "current_line_start": 900,
+    "current_line_end": 909,
     "current_printed_pages": [
-      "103"
+      "104"
     ],
     "current_pdf_pages": [
-      "116"
+      "117"
     ],
     "mapping_confidence": "برچسب قطعی شکل/جدول",
     "action_id": "",
@@ -4189,13 +4192,13 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "4-4-3",
     "current_file": "chapters/results.tex",
-    "current_line_start": 907,
-    "current_line_end": 919,
+    "current_line_start": 912,
+    "current_line_end": 924,
     "current_printed_pages": [
-      "103"
+      "104"
     ],
     "current_pdf_pages": [
-      "116"
+      "117"
     ],
     "mapping_confidence": "تطبیق مضمونی؛ موضع مرتبط، نه لزوماً همان جملهٔ قدیمی",
     "action_id": "",
@@ -4223,13 +4226,13 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "4-4-3",
     "current_file": "chapters/results.tex",
-    "current_line_start": 910,
-    "current_line_end": 919,
+    "current_line_start": 915,
+    "current_line_end": 924,
     "current_printed_pages": [
-      "104"
+      "105"
     ],
     "current_pdf_pages": [
-      "117"
+      "118"
     ],
     "mapping_confidence": "برچسب قطعی شکل/جدول",
     "action_id": "",
@@ -4259,13 +4262,13 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "4-4-3",
     "current_file": "chapters/results.tex",
-    "current_line_start": 925,
-    "current_line_end": 934,
+    "current_line_start": 930,
+    "current_line_end": 939,
     "current_printed_pages": [
-      "105"
+      "106"
     ],
     "current_pdf_pages": [
-      "118"
+      "119"
     ],
     "mapping_confidence": "برچسب قطعی شکل/جدول",
     "action_id": "",
@@ -4295,13 +4298,13 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "4-4-3",
     "current_file": "chapters/results.tex",
-    "current_line_start": 925,
-    "current_line_end": 934,
+    "current_line_start": 930,
+    "current_line_end": 939,
     "current_printed_pages": [
-      "105"
+      "106"
     ],
     "current_pdf_pages": [
-      "118"
+      "119"
     ],
     "mapping_confidence": "برچسب قطعی شکل/جدول",
     "action_id": "",
@@ -4331,13 +4334,13 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "4-4-3",
     "current_file": "chapters/results.tex",
-    "current_line_start": 925,
-    "current_line_end": 934,
+    "current_line_start": 930,
+    "current_line_end": 939,
     "current_printed_pages": [
-      "105"
+      "106"
     ],
     "current_pdf_pages": [
-      "118"
+      "119"
     ],
     "mapping_confidence": "برچسب قطعی شکل/جدول",
     "action_id": "",
@@ -4367,13 +4370,13 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "4-4-3",
     "current_file": "chapters/results.tex",
-    "current_line_start": 925,
-    "current_line_end": 934,
+    "current_line_start": 930,
+    "current_line_end": 939,
     "current_printed_pages": [
-      "105"
+      "106"
     ],
     "current_pdf_pages": [
-      "118"
+      "119"
     ],
     "mapping_confidence": "برچسب قطعی شکل/جدول",
     "action_id": "",
@@ -4403,13 +4406,13 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "4-4-3",
     "current_file": "chapters/results.tex",
-    "current_line_start": 925,
-    "current_line_end": 934,
+    "current_line_start": 930,
+    "current_line_end": 939,
     "current_printed_pages": [
-      "105"
+      "106"
     ],
     "current_pdf_pages": [
-      "118"
+      "119"
     ],
     "mapping_confidence": "برچسب قطعی شکل/جدول",
     "action_id": "",
@@ -4439,13 +4442,13 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "4-4-3",
     "current_file": "chapters/results.tex",
-    "current_line_start": 925,
-    "current_line_end": 934,
+    "current_line_start": 930,
+    "current_line_end": 939,
     "current_printed_pages": [
-      "105"
+      "106"
     ],
     "current_pdf_pages": [
-      "118"
+      "119"
     ],
     "mapping_confidence": "برچسب قطعی شکل/جدول",
     "action_id": "",
@@ -4475,13 +4478,13 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "4-4-3",
     "current_file": "chapters/results.tex",
-    "current_line_start": 925,
-    "current_line_end": 934,
+    "current_line_start": 930,
+    "current_line_end": 939,
     "current_printed_pages": [
-      "105"
+      "106"
     ],
     "current_pdf_pages": [
-      "118"
+      "119"
     ],
     "mapping_confidence": "برچسب قطعی شکل/جدول",
     "action_id": "",
@@ -4511,13 +4514,13 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "4-4-3",
     "current_file": "chapters/results.tex",
-    "current_line_start": 925,
-    "current_line_end": 934,
+    "current_line_start": 930,
+    "current_line_end": 939,
     "current_printed_pages": [
-      "105"
+      "106"
     ],
     "current_pdf_pages": [
-      "118"
+      "119"
     ],
     "mapping_confidence": "برچسب قطعی شکل/جدول",
     "action_id": "",
@@ -4547,13 +4550,13 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "4-4-3",
     "current_file": "chapters/results.tex",
-    "current_line_start": 925,
-    "current_line_end": 934,
+    "current_line_start": 930,
+    "current_line_end": 939,
     "current_printed_pages": [
-      "105"
+      "106"
     ],
     "current_pdf_pages": [
-      "118"
+      "119"
     ],
     "mapping_confidence": "برچسب قطعی شکل/جدول",
     "action_id": "",
@@ -4583,13 +4586,13 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "4-4-3",
     "current_file": "chapters/results.tex",
-    "current_line_start": 925,
-    "current_line_end": 934,
+    "current_line_start": 930,
+    "current_line_end": 939,
     "current_printed_pages": [
-      "105"
+      "106"
     ],
     "current_pdf_pages": [
-      "118"
+      "119"
     ],
     "mapping_confidence": "برچسب قطعی شکل/جدول",
     "action_id": "",
@@ -4619,13 +4622,13 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "4-4-3",
     "current_file": "chapters/results.tex",
-    "current_line_start": 925,
-    "current_line_end": 934,
+    "current_line_start": 930,
+    "current_line_end": 939,
     "current_printed_pages": [
-      "105"
+      "106"
     ],
     "current_pdf_pages": [
-      "118"
+      "119"
     ],
     "mapping_confidence": "برچسب قطعی شکل/جدول",
     "action_id": "",
@@ -4655,13 +4658,13 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "4-4-3",
     "current_file": "chapters/results.tex",
-    "current_line_start": 925,
-    "current_line_end": 934,
+    "current_line_start": 930,
+    "current_line_end": 939,
     "current_printed_pages": [
-      "105"
+      "106"
     ],
     "current_pdf_pages": [
-      "118"
+      "119"
     ],
     "mapping_confidence": "برچسب قطعی شکل/جدول",
     "action_id": "",
@@ -4691,13 +4694,13 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "4-4-3",
     "current_file": "chapters/results.tex",
-    "current_line_start": 973,
-    "current_line_end": 982,
+    "current_line_start": 978,
+    "current_line_end": 987,
     "current_printed_pages": [
-      "106"
+      "107"
     ],
     "current_pdf_pages": [
-      "119"
+      "120"
     ],
     "mapping_confidence": "برچسب قطعی شکل/جدول",
     "action_id": "",
@@ -4727,13 +4730,13 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "4-4-3",
     "current_file": "chapters/results.tex",
-    "current_line_start": 973,
-    "current_line_end": 982,
+    "current_line_start": 978,
+    "current_line_end": 987,
     "current_printed_pages": [
-      "106"
+      "107"
     ],
     "current_pdf_pages": [
-      "119"
+      "120"
     ],
     "mapping_confidence": "برچسب قطعی شکل/جدول",
     "action_id": "",
@@ -4762,16 +4765,16 @@
     "old_pdf_page": 150,
     "source_file": "Theasis_Comments_B.pdf",
     "action_id": "A46",
-    "status": "باقی‌مانده",
+    "status": "اصلاح شد",
     "interpretation": "دو بند آزمون مقدماتی و آمار ۹ طرح مستقیم و ۶ طرح تنظیم‌شده هنوز مفصل‌اند؛ نتیجهٔ نهایی و خطای خروج کوتاه‌تر گزارش شود و تفاوت حل اولیه و پس از تنظیم حفظ شود.",
     "current_file": "chapters/results.tex",
-    "current_line_start": 1133,
+    "current_line_start": 1138,
     "current_line_end": 1144,
     "current_printed_pages": [
-      "112"
+      "113"
     ],
     "current_pdf_pages": [
-      "125"
+      "126"
     ],
     "current_section": "4-4-6",
     "mapping_confidence": "شناسایی مستقیم یادداشت و منبع",
@@ -4786,9 +4789,9 @@
         "127"
       ]
     },
-    "checkmark": "❌",
-    "completed": false,
-    "implementation": "",
+    "checkmark": "✅",
+    "completed": true,
+    "implementation": "گزارش آزمون مقدماتی و طراحی نهایی به یک بند کوتاه فشرده شد؛ زمان‌های پاسخ، نه طرح مستقیم، شش طرح تنظیم‌شده و خطای پیش و پس از تنظیم حفظ شدند.",
     "deferred_reason": ""
   },
   {
@@ -4801,13 +4804,13 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "4-4-6",
     "current_file": "chapters/results.tex",
-    "current_line_start": 1138,
+    "current_line_start": 1143,
     "current_line_end": 1150,
     "current_printed_pages": [
-      "112"
+      "113"
     ],
     "current_pdf_pages": [
-      "125"
+      "126"
     ],
     "mapping_confidence": "تطبیق مضمونی؛ موضع مرتبط، نه لزوماً همان جملهٔ قدیمی",
     "action_id": "",
@@ -4836,13 +4839,13 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "4-4-6",
     "current_file": "chapters/results.tex",
-    "current_line_start": 1134,
+    "current_line_start": 1139,
     "current_line_end": 1146,
     "current_printed_pages": [
-      "112"
+      "113"
     ],
     "current_pdf_pages": [
-      "125"
+      "126"
     ],
     "mapping_confidence": "تطبیق مضمونی؛ موضع مرتبط، نه لزوماً همان جملهٔ قدیمی",
     "action_id": "",
@@ -5854,9 +5857,34 @@
     "current_line_start": 12,
     "current_line_end": 106,
     "current_printed_pages": [
-      "28–42",
-      "44–47",
-      "49–57",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "44",
+      "45",
+      "46",
+      "47",
+      "49",
+      "50",
+      "51",
+      "52",
+      "53",
+      "54",
+      "55",
+      "56",
+      "57",
       "59"
     ],
     "current_pdf_pages": [
@@ -5923,7 +5951,8 @@
     "current_line_start": 146,
     "current_line_end": 179,
     "current_printed_pages": [
-      "31–32"
+      "31",
+      "32"
     ],
     "current_pdf_pages": [
       "44",
@@ -6038,7 +6067,8 @@
     "current_line_start": 211,
     "current_line_end": 231,
     "current_printed_pages": [
-      "32–33",
+      "32",
+      "33",
       "64",
       "69"
     ],
@@ -6123,7 +6153,8 @@
     "current_line_start": 211,
     "current_line_end": 264,
     "current_printed_pages": [
-      "32–33",
+      "32",
+      "33",
       "64",
       "66",
       "69"
@@ -6212,7 +6243,8 @@
     "current_line_start": 232,
     "current_line_end": 265,
     "current_printed_pages": [
-      "33–34"
+      "33",
+      "34"
     ],
     "current_pdf_pages": [
       "46",
@@ -6251,14 +6283,18 @@
     "current_line_start": 12,
     "current_line_end": 20,
     "current_printed_pages": [
-      "117–121"
+      "118",
+      "119",
+      "120",
+      "121",
+      "122"
     ],
     "current_pdf_pages": [
-      "130",
       "131",
       "132",
       "133",
-      "134"
+      "134",
+      "135"
     ],
     "current_section": "گزارش/مراجع",
     "mapping_confidence": "شناسایی مستقیم یادداشت و منبع",
@@ -6327,10 +6363,116 @@
     "current_line_start": 1,
     "current_line_end": 1156,
     "current_printed_pages": [
-      "4–42",
-      "44–47",
-      "49–57",
-      "59–116"
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "44",
+      "45",
+      "46",
+      "47",
+      "49",
+      "50",
+      "51",
+      "52",
+      "53",
+      "54",
+      "55",
+      "56",
+      "57",
+      "59",
+      "60",
+      "61",
+      "62",
+      "63",
+      "64",
+      "65",
+      "66",
+      "67",
+      "68",
+      "69",
+      "70",
+      "71",
+      "72",
+      "73",
+      "74",
+      "75",
+      "76",
+      "78",
+      "79",
+      "80",
+      "81",
+      "82",
+      "83",
+      "84",
+      "85",
+      "86",
+      "87",
+      "88",
+      "89",
+      "90",
+      "91",
+      "92",
+      "93",
+      "94",
+      "95",
+      "96",
+      "97",
+      "98",
+      "99",
+      "100",
+      "101",
+      "102",
+      "103",
+      "104",
+      "105",
+      "106",
+      "107",
+      "108",
+      "109",
+      "110",
+      "111",
+      "112",
+      "113",
+      "114",
+      "115",
+      "116",
+      "117"
     ],
     "current_pdf_pages": [
       "17",
@@ -6403,7 +6545,6 @@
       "87",
       "88",
       "89",
-      "90",
       "91",
       "92",
       "93",
@@ -6442,7 +6583,8 @@
       "126",
       "127",
       "128",
-      "129"
+      "129",
+      "130"
     ],
     "current_section": "2",
     "mapping_confidence": "شناسایی مستقیم یادداشت و منبع",
@@ -6557,7 +6699,8 @@
     "current_line_start": 94,
     "current_line_end": 106,
     "current_printed_pages": [
-      "35–36"
+      "35",
+      "36"
     ],
     "current_pdf_pages": [
       "48",
@@ -6638,7 +6781,8 @@
     "current_line_start": 375,
     "current_line_end": 405,
     "current_printed_pages": [
-      "37–38"
+      "37",
+      "38"
     ],
     "current_pdf_pages": [
       "50",
@@ -7006,7 +7150,8 @@
     "current_line_start": 1305,
     "current_line_end": 1312,
     "current_printed_pages": [
-      "56–57"
+      "56",
+      "57"
     ],
     "current_pdf_pages": [
       "69",
@@ -7045,7 +7190,9 @@
     "current_line_start": 4,
     "current_line_end": 85,
     "current_printed_pages": [
-      "60–62"
+      "60",
+      "61",
+      "62"
     ],
     "current_pdf_pages": [
       "73",
@@ -7900,13 +8047,13 @@
     "source_file": "Thesis_Comments6.pdf",
     "current_section": "4-3-3",
     "current_file": "chapters/results.tex",
-    "current_line_start": 542,
-    "current_line_end": 551,
+    "current_line_start": 546,
+    "current_line_end": 555,
     "current_printed_pages": [
-      "83"
+      "84"
     ],
     "current_pdf_pages": [
-      "96"
+      "97"
     ],
     "mapping_confidence": "برچسب قطعی شکل/جدول",
     "action_id": "",
@@ -7936,13 +8083,13 @@
     "source_file": "Thesis_Comments6.pdf",
     "current_section": "4-3-3",
     "current_file": "chapters/results.tex",
-    "current_line_start": 612,
-    "current_line_end": 621,
+    "current_line_start": 616,
+    "current_line_end": 625,
     "current_printed_pages": [
-      "87"
+      "88"
     ],
     "current_pdf_pages": [
-      "100"
+      "101"
     ],
     "mapping_confidence": "برچسب قطعی شکل/جدول",
     "action_id": "",
@@ -7972,13 +8119,13 @@
     "source_file": "Thesis_Comments6.pdf",
     "current_section": "4-3-3",
     "current_file": "chapters/results.tex",
-    "current_line_start": 612,
-    "current_line_end": 621,
+    "current_line_start": 616,
+    "current_line_end": 625,
     "current_printed_pages": [
-      "87"
+      "88"
     ],
     "current_pdf_pages": [
-      "100"
+      "101"
     ],
     "mapping_confidence": "برچسب قطعی شکل/جدول",
     "action_id": "",
@@ -8008,13 +8155,13 @@
     "source_file": "Thesis_Comments6.pdf",
     "current_section": "4-3-3",
     "current_file": "chapters/results.tex",
-    "current_line_start": 633,
-    "current_line_end": 642,
+    "current_line_start": 637,
+    "current_line_end": 646,
     "current_printed_pages": [
-      "87"
+      "88"
     ],
     "current_pdf_pages": [
-      "100"
+      "101"
     ],
     "mapping_confidence": "برچسب قطعی شکل/جدول",
     "action_id": "",
@@ -8044,13 +8191,13 @@
     "source_file": "Thesis_Comments6.pdf",
     "current_section": "4-3-3",
     "current_file": "chapters/results.tex",
-    "current_line_start": 633,
-    "current_line_end": 642,
+    "current_line_start": 637,
+    "current_line_end": 646,
     "current_printed_pages": [
-      "87"
+      "88"
     ],
     "current_pdf_pages": [
-      "100"
+      "101"
     ],
     "mapping_confidence": "برچسب قطعی شکل/جدول",
     "action_id": "",
@@ -8080,13 +8227,13 @@
     "source_file": "Thesis_Comments6.pdf",
     "current_section": "4-4-1",
     "current_file": "chapters/results.tex",
-    "current_line_start": 711,
-    "current_line_end": 723,
+    "current_line_start": 716,
+    "current_line_end": 728,
     "current_printed_pages": [
-      "89"
+      "90"
     ],
     "current_pdf_pages": [
-      "102"
+      "103"
     ],
     "mapping_confidence": "تطبیق مضمونی؛ موضع مرتبط، نه لزوماً همان جملهٔ قدیمی",
     "action_id": "",
@@ -8114,13 +8261,13 @@
     "source_file": "Thesis_Comments6.pdf",
     "current_section": "4-4-1",
     "current_file": "chapters/results.tex",
-    "current_line_start": 735,
-    "current_line_end": 747,
+    "current_line_start": 740,
+    "current_line_end": 752,
     "current_printed_pages": [
-      "91"
+      "92"
     ],
     "current_pdf_pages": [
-      "104"
+      "105"
     ],
     "mapping_confidence": "تطبیق مضمونی؛ موضع مرتبط، نه لزوماً همان جملهٔ قدیمی",
     "action_id": "",
@@ -8148,13 +8295,13 @@
     "source_file": "Thesis_Comments6.pdf",
     "current_section": "4-4-1",
     "current_file": "chapters/results.tex",
-    "current_line_start": 713,
-    "current_line_end": 722,
+    "current_line_start": 718,
+    "current_line_end": 727,
     "current_printed_pages": [
-      "91"
+      "92"
     ],
     "current_pdf_pages": [
-      "104"
+      "105"
     ],
     "mapping_confidence": "برچسب قطعی شکل/جدول",
     "action_id": "",
@@ -8184,13 +8331,13 @@
     "source_file": "Thesis_Comments6.pdf",
     "current_section": "4-4-1",
     "current_file": "chapters/results.tex",
-    "current_line_start": 713,
-    "current_line_end": 722,
+    "current_line_start": 718,
+    "current_line_end": 727,
     "current_printed_pages": [
-      "91"
+      "92"
     ],
     "current_pdf_pages": [
-      "104"
+      "105"
     ],
     "mapping_confidence": "برچسب قطعی شکل/جدول",
     "action_id": "",
@@ -8220,13 +8367,13 @@
     "source_file": "Thesis_Comments6.pdf",
     "current_section": "4-4-1",
     "current_file": "chapters/results.tex",
-    "current_line_start": 771,
-    "current_line_end": 783,
+    "current_line_start": 776,
+    "current_line_end": 788,
     "current_printed_pages": [
-      "91"
+      "92"
     ],
     "current_pdf_pages": [
-      "104"
+      "105"
     ],
     "mapping_confidence": "تطبیق مضمونی؛ موضع مرتبط، نه لزوماً همان جملهٔ قدیمی",
     "action_id": "",
@@ -8257,10 +8404,10 @@
     "current_line_start": 33,
     "current_line_end": 45,
     "current_printed_pages": [
-      "94"
+      "95"
     ],
     "current_pdf_pages": [
-      "107"
+      "108"
     ],
     "mapping_confidence": "تطبیق مضمونی؛ موضع مرتبط، نه لزوماً همان جملهٔ قدیمی",
     "action_id": "",
@@ -8291,10 +8438,10 @@
     "current_line_start": 37,
     "current_line_end": 49,
     "current_printed_pages": [
-      "95"
+      "96"
     ],
     "current_pdf_pages": [
-      "108"
+      "109"
     ],
     "mapping_confidence": "تطبیق مضمونی؛ موضع مرتبط، نه لزوماً همان جملهٔ قدیمی",
     "action_id": "",
@@ -8325,10 +8472,10 @@
     "current_line_start": 45,
     "current_line_end": 57,
     "current_printed_pages": [
-      "96"
+      "97"
     ],
     "current_pdf_pages": [
-      "109"
+      "110"
     ],
     "mapping_confidence": "تطبیق مضمونی؛ موضع مرتبط، نه لزوماً همان جملهٔ قدیمی",
     "action_id": "",
@@ -8359,10 +8506,10 @@
     "current_line_start": 53,
     "current_line_end": 65,
     "current_printed_pages": [
-      "97"
+      "98"
     ],
     "current_pdf_pages": [
-      "110"
+      "111"
     ],
     "mapping_confidence": "تطبیق مضمونی؛ موضع مرتبط، نه لزوماً همان جملهٔ قدیمی",
     "action_id": "",
@@ -8393,10 +8540,10 @@
     "current_line_start": 61,
     "current_line_end": 73,
     "current_printed_pages": [
-      "99"
+      "100"
     ],
     "current_pdf_pages": [
-      "112"
+      "113"
     ],
     "mapping_confidence": "تطبیق مضمونی؛ موضع مرتبط، نه لزوماً همان جملهٔ قدیمی",
     "action_id": "",
@@ -8427,10 +8574,10 @@
     "current_line_start": 65,
     "current_line_end": 77,
     "current_printed_pages": [
-      "99"
+      "100"
     ],
     "current_pdf_pages": [
-      "112"
+      "113"
     ],
     "mapping_confidence": "تطبیق مضمونی؛ موضع مرتبط، نه لزوماً همان جملهٔ قدیمی",
     "action_id": "",
@@ -8461,10 +8608,10 @@
     "current_line_start": 73,
     "current_line_end": 85,
     "current_printed_pages": [
-      "100"
+      "101"
     ],
     "current_pdf_pages": [
-      "113"
+      "114"
     ],
     "mapping_confidence": "تطبیق مضمونی؛ موضع مرتبط، نه لزوماً همان جملهٔ قدیمی",
     "action_id": "",
@@ -8495,10 +8642,10 @@
     "current_line_start": 77,
     "current_line_end": 89,
     "current_printed_pages": [
-      "100"
+      "101"
     ],
     "current_pdf_pages": [
-      "113"
+      "114"
     ],
     "mapping_confidence": "تطبیق مضمونی؛ موضع مرتبط، نه لزوماً همان جملهٔ قدیمی",
     "action_id": "",
@@ -8529,10 +8676,10 @@
     "current_line_start": 77,
     "current_line_end": 89,
     "current_printed_pages": [
-      "100"
+      "101"
     ],
     "current_pdf_pages": [
-      "113"
+      "114"
     ],
     "mapping_confidence": "تطبیق مضمونی؛ موضع مرتبط، نه لزوماً همان جملهٔ قدیمی",
     "action_id": "",
@@ -8563,10 +8710,10 @@
     "current_line_start": 93,
     "current_line_end": 99,
     "current_printed_pages": [
-      "100"
+      "101"
     ],
     "current_pdf_pages": [
-      "113"
+      "114"
     ],
     "mapping_confidence": "تطبیق مضمونی؛ موضع مرتبط، نه لزوماً همان جملهٔ قدیمی",
     "action_id": "",
@@ -8594,8 +8741,8 @@
     "source_file": "Thesis_Comments6.pdf",
     "current_section": "4-4-3",
     "current_file": "chapters/results.tex",
-    "current_line_start": 791,
-    "current_line_end": 985,
+    "current_line_start": 796,
+    "current_line_end": 990,
     "current_printed_pages": [
       "103–108"
     ],
@@ -8624,8 +8771,8 @@
     "source_file": "Thesis_Comments6.pdf",
     "current_section": "4-4-3",
     "current_file": "chapters/results.tex",
-    "current_line_start": 791,
-    "current_line_end": 985,
+    "current_line_start": 796,
+    "current_line_end": 990,
     "current_printed_pages": [
       "103–108"
     ],
@@ -8654,13 +8801,13 @@
     "source_file": "Thesis_Comments6.pdf",
     "current_section": "4-4-6",
     "current_file": "chapters/results.tex",
-    "current_line_start": 1130,
-    "current_line_end": 1142,
+    "current_line_start": 1135,
+    "current_line_end": 1144,
     "current_printed_pages": [
-      "112"
+      "113"
     ],
     "current_pdf_pages": [
-      "125"
+      "126"
     ],
     "mapping_confidence": "تطبیق مضمونی؛ موضع مرتبط، نه لزوماً همان جملهٔ قدیمی",
     "action_id": "",
@@ -8689,13 +8836,13 @@
     "source_file": "Thesis_Comments6.pdf",
     "current_section": "4-4-6",
     "current_file": "chapters/results.tex",
-    "current_line_start": 1134,
+    "current_line_start": 1139,
     "current_line_end": 1146,
     "current_printed_pages": [
-      "112"
+      "113"
     ],
     "current_pdf_pages": [
-      "125"
+      "126"
     ],
     "mapping_confidence": "تطبیق مضمونی؛ موضع مرتبط، نه لزوماً همان جملهٔ قدیمی",
     "action_id": "",
@@ -8759,10 +8906,116 @@
     "current_line_start": 1,
     "current_line_end": 1156,
     "current_printed_pages": [
-      "4–42",
-      "44–47",
-      "49–57",
-      "59–116"
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "44",
+      "45",
+      "46",
+      "47",
+      "49",
+      "50",
+      "51",
+      "52",
+      "53",
+      "54",
+      "55",
+      "56",
+      "57",
+      "59",
+      "60",
+      "61",
+      "62",
+      "63",
+      "64",
+      "65",
+      "66",
+      "67",
+      "68",
+      "69",
+      "70",
+      "71",
+      "72",
+      "73",
+      "74",
+      "75",
+      "76",
+      "78",
+      "79",
+      "80",
+      "81",
+      "82",
+      "83",
+      "84",
+      "85",
+      "86",
+      "87",
+      "88",
+      "89",
+      "90",
+      "91",
+      "92",
+      "93",
+      "94",
+      "95",
+      "96",
+      "97",
+      "98",
+      "99",
+      "100",
+      "101",
+      "102",
+      "103",
+      "104",
+      "105",
+      "106",
+      "107",
+      "108",
+      "109",
+      "110",
+      "111",
+      "112",
+      "113",
+      "114",
+      "115",
+      "116",
+      "117"
     ],
     "current_pdf_pages": [
       "17",
@@ -8835,7 +9088,6 @@
       "87",
       "88",
       "89",
-      "90",
       "91",
       "92",
       "93",
@@ -8874,7 +9126,8 @@
       "126",
       "127",
       "128",
-      "129"
+      "129",
+      "130"
     ],
     "current_section": "2",
     "mapping_confidence": "شناسایی مستقیم یادداشت و منبع",
@@ -8913,10 +9166,92 @@
     "current_line_start": 1,
     "current_line_end": 1415,
     "current_printed_pages": [
-      "28–42",
-      "44–47",
-      "49–57",
-      "59–116"
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "44",
+      "45",
+      "46",
+      "47",
+      "49",
+      "50",
+      "51",
+      "52",
+      "53",
+      "54",
+      "55",
+      "56",
+      "57",
+      "59",
+      "60",
+      "61",
+      "62",
+      "63",
+      "64",
+      "65",
+      "66",
+      "67",
+      "68",
+      "69",
+      "70",
+      "71",
+      "72",
+      "73",
+      "74",
+      "75",
+      "76",
+      "78",
+      "79",
+      "80",
+      "81",
+      "82",
+      "83",
+      "84",
+      "85",
+      "86",
+      "87",
+      "88",
+      "89",
+      "90",
+      "91",
+      "92",
+      "93",
+      "94",
+      "95",
+      "96",
+      "97",
+      "98",
+      "99",
+      "100",
+      "101",
+      "102",
+      "103",
+      "104",
+      "105",
+      "106",
+      "107",
+      "108",
+      "109",
+      "110",
+      "111",
+      "112",
+      "113",
+      "114",
+      "115",
+      "116",
+      "117"
     ],
     "current_pdf_pages": [
       "41",
@@ -8965,7 +9300,6 @@
       "87",
       "88",
       "89",
-      "90",
       "91",
       "92",
       "93",
@@ -9004,7 +9338,8 @@
       "126",
       "127",
       "128",
-      "129"
+      "129",
+      "130"
     ],
     "current_section": "3",
     "mapping_confidence": "شناسایی مستقیم یادداشت و منبع",
@@ -9041,7 +9376,8 @@
     "current_line_start": 32,
     "current_line_end": 34,
     "current_printed_pages": [
-      "28–29"
+      "28",
+      "29"
     ],
     "current_pdf_pages": [
       "41",
@@ -9080,7 +9416,8 @@
     "current_line_start": 34,
     "current_line_end": 34,
     "current_printed_pages": [
-      "28–29"
+      "28",
+      "29"
     ],
     "current_pdf_pages": [
       "41",
@@ -9309,7 +9646,8 @@
     "current_line_start": 211,
     "current_line_end": 264,
     "current_printed_pages": [
-      "32–33",
+      "32",
+      "33",
       "64",
       "66",
       "69"
@@ -9360,7 +9698,8 @@
     "current_line_start": 211,
     "current_line_end": 231,
     "current_printed_pages": [
-      "32–33",
+      "32",
+      "33",
       "64",
       "69"
     ],
@@ -9407,7 +9746,8 @@
     "current_line_start": 211,
     "current_line_end": 264,
     "current_printed_pages": [
-      "32–33",
+      "32",
+      "33",
       "64",
       "66",
       "69"

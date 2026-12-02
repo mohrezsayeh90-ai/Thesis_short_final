@@ -19,11 +19,11 @@ def category(x):
  if x['status'] in ['موکول به اجازهٔ جداگانه','به اولویت بعد موکول شده']:return 'موکول‌شده'
  return 'باقی‌مانده یا نیازمند بررسی'
 counts=collections.Counter(category(x) for x in a)
-intro='''این گزارش، پیگیری اصلاحات پس از مرحلهٔ شناسایی است. مبنای شناسایی نسخهٔ ۱۴۱صفحه‌ای ثبت 24cf6024 بود؛ نسخهٔ فعلی پایان‌نامه ۱۴۲ صفحه دارد. موارد ۱ تا ۱۵ قبلاً تکمیل شدند. در بازهٔ ۱۵ تا ۲۵، اصلاحات فوریِ ۱۶، ۱۷، ۱۸، ۲۳ و ۲۴ اجرا شدند؛ ۱۵، ۱۹، ۲۱ و ۲۵ از قبل تأییدشده‌اند. در بازهٔ ۲۶ تا ۳۲، مورد ۲۶ قبلاً انجام شده و موارد ۲۷ تا ۳۲ تکمیل شدند. در بازهٔ ۳۳ تا ۴۲، هشت اصلاح متنی اجرا شد، مورد ۳۹ از قبل انجام شده بود و اعتبارسنجی عددی FEM در مورد ۳۸ برای مرحلهٔ آخر باقی ماند. موارد ۲۰ و ۲۲، به‌دلیل نیاز به بازبینی گسترده و تطبیق لاگ، همچنان برای مرحلهٔ آخر با علامت ❌ باقی مانده‌اند.
+intro='''این گزارش، پیگیری اصلاحات پس از مرحلهٔ شناسایی است. مبنای شناسایی نسخهٔ ۱۴۱صفحه‌ای ثبت 24cf6024 بود؛ نسخهٔ فعلی پایان‌نامه ۱۴۲ صفحه دارد. موارد ۱ تا ۱۵ قبلاً تکمیل شدند. در بازهٔ ۱۵ تا ۲۵، اصلاحات فوریِ ۱۶، ۱۷، ۱۸، ۲۳ و ۲۴ اجرا شدند؛ ۱۵، ۱۹، ۲۱ و ۲۵ از قبل تأییدشده‌اند. در بازهٔ ۲۶ تا ۳۲، مورد ۲۶ قبلاً انجام شده و موارد ۲۷ تا ۳۲ تکمیل شدند. در بازهٔ ۳۳ تا ۴۲، هشت اصلاح متنی اجرا شد، مورد ۳۹ از قبل انجام شده بود و اعتبارسنجی عددی FEM در مورد ۳۸ برای مرحلهٔ آخر باقی ماند. چهار مورد ۴۳ تا ۴۶ نیز اکنون تکمیل شدند؛ فقط موارد ۲۰، ۲۲ و ۳۸ به‌عنوان کارهای موکول‌شده باقی‌اند. موارد ۲۰ و ۲۲، به‌دلیل نیاز به بازبینی گسترده و تطبیق لاگ، همچنان برای مرحلهٔ آخر با علامت ❌ باقی مانده‌اند.
 
 فهرست ورد دارای ۲۴۹ ردیف است: ۵۲ یادداشت، ۱۴۳ هایلایت و ۵۴ متن قرمز. ۵۲ یادداشت با ادغام تکرارها به ۴۶ کار مستقل تبدیل شد. هایلایت و قرمزبودن متن به‌تنهایی دستور حذف، تغییر عدد یا محاسبهٔ تازه محسوب نشده است.
 
-شمارهٔ چاپی با شمارهٔ PDF متفاوت است. محل مستقیم یادداشت‌ها با بخش، صفحه/بازهٔ صفحات فعلی و خط منبع مشخص شده است. در فهرست کامل، تطبیق بعضی نشانه‌های فصل دوم و متن‌های حذف‌شده مضمونی است و صریحاً برچسب خورده؛ این‌ها محل مرتبط‌اند و ادعای وجود عین جملهٔ قدیمی ندارند. شماره‌های داخل شرحِ هر یادداشت، متعلق به همان نسخهٔ قدیمی‌اند مگر ستون محل فعلی. محل اصلاحات فوری تا مورد ۴۲ مستقیم کنترل شده است؛ برای سایر موارد، محل مبنا به صفحهٔ متناظر جدید منتقل شده و قطعیت تطبیق در فهرست کامل مشخص است.
+شمارهٔ چاپی با شمارهٔ PDF متفاوت است. محل مستقیم یادداشت‌ها با بخش، صفحه/بازهٔ صفحات فعلی و خط منبع مشخص شده است. در فهرست کامل، تطبیق بعضی نشانه‌های فصل دوم و متن‌های حذف‌شده مضمونی است و صریحاً برچسب خورده؛ این‌ها محل مرتبط‌اند و ادعای وجود عین جملهٔ قدیمی ندارند. شماره‌های داخل شرحِ هر یادداشت، متعلق به همان نسخهٔ قدیمی‌اند مگر ستون محل فعلی. محل اصلاحات فوری تا مورد ۴۶ مستقیم کنترل شده است؛ برای سایر موارد، محل مبنا به صفحهٔ متناظر جدید منتقل شده و قطعیت تطبیق در فهرست کامل مشخص است.
 
 متن فصل دوم کوتاه‌شدهٔ جدید و روش فعلی بازسازی بدون زمان، مبنا می‌مانند. درصدهای قدیمی خطای نسبی v به معیار جدید برنمی‌گردند. تغییر توضیح روش یا حذف محدودیت علمی، نباید رفتار مدل واقعاً استفاده‌شده را متفاوت معرفی کند.
 '''
@@ -37,7 +37,7 @@ notes='''۱. سمت دکتر محمد صادق کریمی با تأیید کار
 ۸. ترتیب کتاب‌نامه در نسخهٔ مبنا با ۶۰ مرجع و در نسخهٔ فعلی با ۶۳ مرجع مطابق نخستین استناد است؛ دو مدخل تازه مربوط به Adam و L-BFGS هستند و منبع موجود لاگاریس نیز اکنون در روش استناد شده است. تکرار مرجع ۱ پس از ۱۶ لزوماً خطا نیست.
 '''
 intro=intro.replace('۱۴۲',current_pages_fa)
-md=['# پیگیری اصلاحات پایان‌نامه — تا مورد ۴۲','',intro,'## نتیجهٔ دسته‌بندی','', '\n'.join(f'- {k}: {v}' for k,v in counts.items()),'', '## نکات تعیین‌کننده پیش از اجرا','',notes,'## فهرست ۴۶ کار مستقل','', '| انجام | کار | یادداشت‌های مبدأ | موضوع | محل فعلی: چاپی / PDF | وضعیت |','|---|---|---|---|---|---|']
+md=['# پیگیری اصلاحات پایان‌نامه — تا مورد ۴۶','',intro,'## نتیجهٔ دسته‌بندی','', '\n'.join(f'- {k}: {v}' for k,v in counts.items()),'', '## نکات تعیین‌کننده پیش از اجرا','',notes,'## فهرست ۴۶ کار مستقل','', '| انجام | کار | یادداشت‌های مبدأ | موضوع | محل فعلی: چاپی / PDF | وضعیت |','|---|---|---|---|---|---|']
 for x in a:
  loc='، '.join(x['current_printed_pages'])+' / '+('، '.join(x['current_pdf_pages']) or ('در نسخهٔ فعلی ندارد' if x.get('location_removed') else 'گزارش'))
  md.append(f"| {x['checkmark']} | [{x['id']}](#{x['id'].lower()}) | {', '.join(x['source_ids'])} | {x['title']} | {loc} | {x['status']} |")
@@ -61,7 +61,7 @@ for r in inv:
  if r.get('removed_from_current'):
   current='این موضع با اجرای A40 حذف شده و در نسخهٔ فعلی محل ندارد.\nمنبع پیش از حذف: '+r.get('source_url','')
  rows.append('<tr data-kind="'+esc(r['kind'])+'">'+''.join('<td>'+esc(str(v)).replace('\n','<br>')+'</td>' for v in [r['id'],r['kind'],old,r['request'],current,r.get('checkmark','')+' '+r['status'],r.get('action_id') or r.get('related_action',''),r['interpretation']+' '+r.get('implementation','')+' '+r.get('deferred_reason','')])+'</tr>')
-htmltext='''<!doctype html><html lang="fa" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>تطبیق ۲۴۹ کامنت با پایان‌نامهٔ ۱۴۱صفحه‌ای</title><style>body{font:15px/1.9 Tahoma,Arial,sans-serif;margin:24px;color:#213547}header{position:sticky;top:0;background:#fff;padding:12px;border-bottom:2px solid #27718a}input,select{font:inherit;padding:8px;margin:6px;border:1px solid #bbb;border-radius:4px}table{border-collapse:collapse;width:100%;font-size:13px}th,td{border:1px solid #ccd4da;padding:9px;vertical-align:top}th{background:#e8f0f4}tr:nth-child(even){background:#f7f9fa}td:first-child{direction:ltr;white-space:nowrap}h1{font-size:23px}a{color:#176181}@media print{header{position:static}input,select{display:none}table{font-size:9px}}</style><header><h1>تطبیق کامنت‌ها با نسخهٔ ۱۴۱صفحه‌ای</h1><p>پیگیری اصلاحات؛ اصلاحات فوری تا مورد ۴۲ انجام شده‌اند؛ موارد ۲۰، ۲۲ و ۳۸ برای مرحلهٔ آخر مانده‌اند. نسخهٔ فعلی ۱۴۲ صفحه دارد. محل‌های «تطبیق مضمونی» محل مرتبط‌اند و وجود عین جملهٔ قدیمی را تأیید نمی‌کنند.</p><input id="q" placeholder="جست‌وجو در شناسه، موضوع، محل یا وضعیت" style="width:45%"><select id="kind"><option value="">همهٔ موارد</option><option>یادداشت</option><option>هایلایت</option><option>متن قرمز</option></select><strong id="count"></strong><p><a href="Comments_Audit_141.pdf">گزارش ۴۶ کار مستقل PDF</a> · <a href="all_comments.csv">دریافت CSV</a></p></header><table><thead><tr>'''+''.join('<th>'+v+'</th>' for v in ['شناسه','نوع','محل قدیمی','درخواست یا موضوع','محل در نسخهٔ فعلی','وضعیت','کار مرتبط','تفسیر و وابستگی'])+'''</tr></thead><tbody>'''+''.join(rows)+'''</tbody></table><script>const rows=[...document.querySelectorAll('tbody tr')];function filter(){let n=0;for(const r of rows){let ok=(!kind.value||r.dataset.kind===kind.value)&&r.textContent.includes(q.value);r.hidden=!ok;if(ok)n++}count.textContent=n+' مورد از '+rows.length}q.oninput=filter;kind.onchange=filter;filter()</script></html>'''
+htmltext='''<!doctype html><html lang="fa" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>تطبیق ۲۴۹ کامنت با پایان‌نامهٔ ۱۴۱صفحه‌ای</title><style>body{font:15px/1.9 Tahoma,Arial,sans-serif;margin:24px;color:#213547}header{position:sticky;top:0;background:#fff;padding:12px;border-bottom:2px solid #27718a}input,select{font:inherit;padding:8px;margin:6px;border:1px solid #bbb;border-radius:4px}table{border-collapse:collapse;width:100%;font-size:13px}th,td{border:1px solid #ccd4da;padding:9px;vertical-align:top}th{background:#e8f0f4}tr:nth-child(even){background:#f7f9fa}td:first-child{direction:ltr;white-space:nowrap}h1{font-size:23px}a{color:#176181}@media print{header{position:static}input,select{display:none}table{font-size:9px}}</style><header><h1>تطبیق کامنت‌ها با نسخهٔ ۱۴۱صفحه‌ای</h1><p>پیگیری اصلاحات؛ اصلاحات فوری تا مورد ۴۶ انجام شده‌اند؛ موارد ۲۰، ۲۲ و ۳۸ برای مرحلهٔ آخر مانده‌اند. نسخهٔ فعلی ۱۴۲ صفحه دارد. محل‌های «تطبیق مضمونی» محل مرتبط‌اند و وجود عین جملهٔ قدیمی را تأیید نمی‌کنند.</p><input id="q" placeholder="جست‌وجو در شناسه، موضوع، محل یا وضعیت" style="width:45%"><select id="kind"><option value="">همهٔ موارد</option><option>یادداشت</option><option>هایلایت</option><option>متن قرمز</option></select><strong id="count"></strong><p><a href="Comments_Audit_141.pdf">گزارش ۴۶ کار مستقل PDF</a> · <a href="all_comments.csv">دریافت CSV</a></p></header><table><thead><tr>'''+''.join('<th>'+v+'</th>' for v in ['شناسه','نوع','محل قدیمی','درخواست یا موضوع','محل در نسخهٔ فعلی','وضعیت','کار مرتبط','تفسیر و وابستگی'])+'''</tr></thead><tbody>'''+''.join(rows)+'''</tbody></table><script>const rows=[...document.querySelectorAll('tbody tr')];function filter(){let n=0;for(const r of rows){let ok=(!kind.value||r.dataset.kind===kind.value)&&r.textContent.includes(q.value);r.hidden=!ok;if(ok)n++}count.textContent=n+' مورد از '+rows.length}q.oninput=filter;kind.onchange=filter;filter()</script></html>'''
 htmltext=htmltext.replace('۱۴۲',current_pages_fa)
 (D/'all_comments.html').write_text(htmltext)
 # Current terminology concordance, separate from the immutable historical inventory.
@@ -81,7 +81,7 @@ def para(text,bold=False,color=None):
  p=doc.add_paragraph();pr=p._p.get_or_add_pPr();bi=OxmlElement('w:bidi');pr.append(bi);r=p.add_run(text);r.bold=bold
  if color:r.font.color.rgb=RGBColor.from_string(color)
  return p
-para('پیگیری اصلاحات پایان‌نامه — تا مورد ۴۲',True)
+para('پیگیری اصلاحات پایان‌نامه — تا مورد ۴۶',True)
 for t in intro.split('\n\n'):para(t.strip())
 para('نتیجهٔ دسته‌بندی',True)
 for k,v in counts.items():para(f'{k}: {v}')
@@ -118,7 +118,7 @@ preamble=r'''\documentclass[11pt,a4paper]{article}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{5pt}
 \begin{document}
-\begin{center}\Large\textbf{پیگیری اصلاحات پایان‌نامه — تا مورد ۴۲}\end{center}
+\begin{center}\Large\textbf{پیگیری اصلاحات پایان‌نامه — تا مورد ۴۶}\end{center}
 '''
 parts=[preamble]
 for t in intro.split('\n\n'):parts.append(tex(t.strip()).replace('24cf6024',r'\lr{24cf6024}')+'\n'+r'\par')
@@ -143,6 +143,6 @@ parts.append(r'\end{document}')
 provenance=json.loads((D/'provenance.json').read_text())
 provenance.setdefault('audit_thesis_changes',provenance.get('thesis_changes','none'))
 provenance.setdefault('audit_verification',provenance.pop('verification',{}))
-provenance.update(thesis_changes='Editorial corrections through A42, including removal of specified formation-result sections; numerical archives unchanged',report_scope='Progress through A42; A20,A22,A38 deferred to final stage; deleted locations retain historical links',current_thesis_pdf_sha256=hashlib.sha256((R/'thesis.pdf').read_bytes()).hexdigest(),current_thesis_pages=current_pages,completed_actions=[x['id'] for x in a if x.get('completed')],action_categories=dict(counts),current_report_scope='Eight quick editorial corrections in A33–A42, A39 previously complete, A38 deferred. No new scientific code or numerical solve.')
+provenance.update(thesis_changes='Editorial corrections through A46, including removal of specified formation-result sections; numerical archives unchanged',report_scope='Progress through A46; A20,A22,A38 deferred to final stage; deleted locations retain historical links',current_thesis_pdf_sha256=hashlib.sha256((R/'thesis.pdf').read_bytes()).hexdigest(),current_thesis_pages=current_pages,completed_actions=[x['id'] for x in a if x.get('completed')],action_categories=dict(counts),current_report_scope='All quick editorial corrections through A46 completed; only A20,A22,A38 deferred. No numerical data or model changes.')
 (D/'provenance.json').write_text(json.dumps(provenance,ensure_ascii=False,indent=2)+'\n')
 print(dict(counts))
