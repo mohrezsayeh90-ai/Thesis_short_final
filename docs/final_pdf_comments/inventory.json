@@ -1,0 +1,85 @@
+{
+  "source_file": "Tehsis_Comments_final.pdf",
+  "source_sha256": "ba47a942eb3fe5d408739f4aa7f49e85d5f6a8155461ee48fb43aa93ae373b52",
+  "inherited_review_annotations": 51,
+  "new_flattened_comments": 7,
+  "items": [
+    {
+      "id": 1,
+      "source_pdf_page": 23,
+      "source_printed_page": 10,
+      "request": "حذف بند محدودیت اطلاعات حسگرها و جمله‌های وابسته",
+      "status": "completed",
+      "original_comment": "این محدودیت که با زرد نشون دادی رو \nاصلا ذکر نکن و در این پاراگراف هر \nجمله ای که به این مورد اشاره میکنه رو \nحذف کن",
+      "source_files": [
+        "chapters/literature.tex"
+      ]
+    },
+    {
+      "id": 2,
+      "source_pdf_page": 32,
+      "source_printed_page": 19,
+      "request": "حذف جملهٔ محدودبودن موفقیت بازسازی به خانوادهٔ ورودی",
+      "status": "completed",
+      "original_comment": "این جمله موفقیت بازسازی به .... محدود \nمی ماند. رو کامل حذف کن",
+      "source_files": [
+        "chapters/literature.tex"
+      ]
+    },
+    {
+      "id": 3,
+      "source_pdf_page": 38,
+      "source_printed_page": 25,
+      "request": "حذف جملهٔ استقلال میدان و توضیح هم‌مدل وابسته",
+      "status": "completed",
+      "original_comment": "این قسمت زرد رو حذف کن و اصلا \nحرفی از این چیزی که گفتی نزن",
+      "source_files": [
+        "chapters/literature.tex"
+      ]
+    },
+    {
+      "id": 4,
+      "source_pdf_page": 42,
+      "source_printed_page": 29,
+      "request": "حذف جملهٔ سبز دربارهٔ جملهٔ منبع و مستقل‌بودن میدان",
+      "status": "completed",
+      "original_comment": "این جمله رو هم حذف کن",
+      "source_files": [
+        "chapters/theory.tex"
+      ]
+    },
+    {
+      "id": 5,
+      "source_pdf_page": 67,
+      "source_printed_page": 54,
+      "request": "حذف دو جملهٔ سبزِ اصلاح دامنه و حساسیت دو شبکه",
+      "status": "completed",
+      "original_comment": "دو جمله سبز این صفحه رو هم حذف کن",
+      "source_files": [
+        "chapters/theory.tex"
+      ]
+    },
+    {
+      "id": 6,
+      "source_pdf_page": 74,
+      "source_printed_page": 61,
+      "request": "حذف دو جملهٔ سبز دربارهٔ میدان تجویزی و نیروی برآ",
+      "status": "completed",
+      "original_comment": "این جمله سبز رو هم حذف کن",
+      "source_files": [
+        "chapters/results.tex"
+      ]
+    },
+    {
+      "id": 7,
+      "source_pdf_page": 86,
+      "source_printed_page": 73,
+      "request": "حذف کامل بازهٔ باقیماندهٔ مومنتوم تا شرط پذیرش سرعت عرضی",
+      "status": "completed",
+      "original_comment": "این جمله باقیمانده مومنتوم رو کامل حذف \n بیشتر بود0.05که نوشته از \n نمونه از ....... شرط پذیرش برای معیار جدید سرعت عرضی9کلا در این صفحه از از باقی مانده مومنتوم در  \nتعریف نشد. \nکامل حذف کن",
+      "source_files": [
+        "chapters/results.tex"
+      ]
+    }
+  ]
+}

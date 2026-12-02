@@ -9,5 +9,7 @@
     "plane_poiseuille",
     "DFG_2D_1"
   ],
-  "excluded_case": "planar_FDA_nozzle_not_run"
+  "excluded_case": "planar_FDA_nozzle_not_run",
+  "current_thesis_pdf_sha256": "0ac46160169b61f4855514b43bb6ace500e04f3b85bf8ab625d15ddeb002e8c1",
+  "current_stage": "final_user_pdf_comments_applied"
 }

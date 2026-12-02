@@ -1,0 +1,10 @@
+{
+  "comments_completed": 7,
+  "comments_pending": 0,
+  "pdf_pages": 141,
+  "thesis_pdf_sha256": "0ac46160169b61f4855514b43bb6ace500e04f3b85bf8ab625d15ddeb002e8c1",
+  "equations_and_tables_unchanged": true,
+  "figures_and_benchmark_data_unchanged": true,
+  "fem_validation_section_preserved": true,
+  "no_undefined_references": true
+}
