@@ -30,16 +30,16 @@
   "red_text": 54,
   "consolidated_actions": 46,
   "action_categories": {
-    "✅ انجام‌شده": 20,
-    "باقی‌مانده یا نیازمند بررسی": 19,
-    "نیمه‌انجام‌شده": 5,
-    "موکول‌شده": 2
+    "✅ انجام‌شده": 25,
+    "موکول‌شده": 4,
+    "باقی‌مانده یا نیازمند بررسی": 14,
+    "نیمه‌انجام‌شده": 3
   },
   "method": "Flattened PDF comments are not PDF annotation objects. Word inventory transcribed all rows; original PDF pages checked for context. Direct notes mapped manually to present sections/source lines/page ranges; remaining markers carry explicit confidence and thematic-match labels. No automatic thematic match is a claim of verbatim text retention.",
   "citation_order_check": "All 60 BibTeX entries match first-citation order in the recursive aux stream. No descending multi-key cite group found in chapter sources.",
-  "thesis_changes": "A01–A15 implemented",
-  "report_scope": "Progress after execution A01–A15; baseline audit kept as historical metadata",
-  "current_thesis_pdf_sha256": "0a2cf9bde6bab3c84c4b85888e957833107d7d11b3aec45f8f8f431d59198b42",
+  "thesis_changes": "A01–A15 and quick corrections A16,A17,A18,A23,A24 implemented",
+  "report_scope": "Progress through A25; A20 and A22 deferred to last stage; baseline audit metadata preserved",
+  "current_thesis_pdf_sha256": "6915ffe5f0e9f621c76857c0477f9481f9ccc77fead17f46f25e8e225102ba2a",
   "current_thesis_pages": 142,
   "completed_actions": [
     "A01",
@@ -57,13 +57,18 @@
     "A13",
     "A14",
     "A15",
+    "A16",
+    "A17",
+    "A18",
     "A19",
     "A21",
+    "A23",
+    "A24",
     "A25",
     "A26",
     "A39"
   ],
-  "current_report_scope": "Execution A01–A15 only; other actions retain their prior state; historical inventory and original requests preserved.",
+  "current_report_scope": "Quick text corrections through A25; A20 and A22 deferred. No scientific code or numerical computation added.",
   "audit_thesis_changes": "none",
   "audit_verification": {
     "report_pdf_pages": 8,
@@ -74,38 +79,35 @@
     "term_occurrence_rows": 36
   },
   "current_verification": {
+    "batch": "A15–A25",
     "thesis_pages": 142,
-    "completed_batch": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15
+    "completed_in_batch": [
+      "A16",
+      "A17",
+      "A18",
+      "A23",
+      "A24"
     ],
-    "total_completed_actions": 20,
-    "remaining_actions": 26,
-    "report_pages": 9,
-    "all_249_original_requests_preserved": true,
+    "previously_complete": [
+      "A15",
+      "A19",
+      "A21",
+      "A25"
+    ],
+    "deferred_to_final_stage": [
+      "A20",
+      "A22"
+    ],
+    "total_completed_actions": 25,
+    "remaining_actions": 21,
+    "report_pages": 10,
+    "all_249_requests_preserved": true,
     "equation_blocks_unchanged": true,
-    "release_coordinates_exactly_preserved": [
-      "0.01251",
-      "0.28749"
-    ],
-    "bibliography_entries_in_first_citation_order": 63,
-    "undefined_citations_or_references": false,
-    "latin_decimal_ranges_checked": true,
-    "training_figures_preserved": 3,
+    "training_steps_unchanged": true,
+    "algorithm_explanation_steps": 6,
+    "undefined_references": false,
+    "missing_glyphs": false,
     "numerical_archives_unchanged": true,
-    "advisor_role_user_confirmed": true
+    "no_scientific_code_or_numerical_computation_added": true
   }
 }

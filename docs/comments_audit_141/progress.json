@@ -1,21 +1,11 @@
 {
-  "batch": "A01–A15",
+  "batch": "A15–A25",
   "completed_in_batch": [
-    "A01",
-    "A02",
-    "A03",
-    "A04",
-    "A05",
-    "A06",
-    "A07",
-    "A08",
-    "A09",
-    "A10",
-    "A11",
-    "A12",
-    "A13",
-    "A14",
-    "A15"
+    "A16",
+    "A17",
+    "A18",
+    "A23",
+    "A24"
   ],
   "advisor_role_user_confirmed": "استاد مشاور",
   "items": [
@@ -24,323 +14,415 @@
       "completed": true,
       "checkmark": "✅",
       "status": "اصلاح شد",
-      "implementation": "نام دکتر محمد صادق کریمی با تأیید کاربر به‌عنوان استاد مشاور در جلد فارسی و انگلیسی درج شد."
+      "implementation": "نام دکتر محمد صادق کریمی با تأیید کاربر به‌عنوان استاد مشاور در جلد فارسی و انگلیسی درج شد.",
+      "deferred_reason": ""
     },
     {
       "id": "A02",
       "completed": true,
       "checkmark": "✅",
       "status": "اصلاح شد",
-      "implementation": "برچسب نسخهٔ بازبینی و review draft از تاریخ جلدهای فارسی و انگلیسی حذف شد."
+      "implementation": "برچسب نسخهٔ بازبینی و review draft از تاریخ جلدهای فارسی و انگلیسی حذف شد.",
+      "deferred_reason": ""
     },
     {
       "id": "A03",
       "completed": true,
       "checkmark": "✅",
       "status": "اصلاح شد",
-      "implementation": "سپاسگزاری با قدردانی از استاد راهنما و مشاور، پدر و مادر و همسر مطابق مضمون یادداشت بازنویسی شد."
+      "implementation": "سپاسگزاری با قدردانی از استاد راهنما و مشاور، پدر و مادر و همسر مطابق مضمون یادداشت بازنویسی شد.",
+      "deferred_reason": ""
     },
     {
       "id": "A04",
       "completed": true,
       "checkmark": "✅",
       "status": "اصلاح شد",
-      "implementation": "متن تقدیم به یاد درگذشتگان آرزومند حضور در شریف و به خانوادهٔ کاکازاده در پایین صفحهٔ سپاس درج شد."
+      "implementation": "متن تقدیم به یاد درگذشتگان آرزومند حضور در شریف و به خانوادهٔ کاکازاده در پایین صفحهٔ سپاس درج شد.",
+      "deferred_reason": ""
     },
     {
       "id": "A05",
       "completed": true,
       "checkmark": "✅",
       "status": "اصلاح شد",
-      "implementation": "اصطلاح در تمام فایل‌های فعال فصل‌ها و چکیدهٔ فارسی به شبکهٔ عصبی مبتنی بر فیزیک یا صورت متناسب با عملگر و آموزش یکسان شد؛ عنوان‌های انگلیسی منابع تغییر نکردند."
+      "implementation": "اصطلاح در تمام فایل‌های فعال فصل‌ها و چکیدهٔ فارسی به شبکهٔ عصبی مبتنی بر فیزیک یا صورت متناسب با عملگر و آموزش یکسان شد؛ عنوان‌های انگلیسی منابع تغییر نکردند.",
+      "deferred_reason": ""
     },
     {
       "id": "A06",
       "completed": true,
       "checkmark": "✅",
       "status": "اصلاح شد",
-      "implementation": "استنادهای هدفمند به مبانی جریان، حرکت ذره، تقریب بیش‌میرا، مشتق‌گیری خودکار، اعمال قیود و یادگیری از مسیر در فصل روش افزوده شد؛ Adam و L-BFGS دو منبع اصلی تازه دارند و فصل نتایج نیز به مطالعهٔ جریان با ورودی متغیر ارجاع گرفت."
+      "implementation": "استنادهای هدفمند به مبانی جریان، حرکت ذره، تقریب بیش‌میرا، مشتق‌گیری خودکار، اعمال قیود و یادگیری از مسیر در فصل روش افزوده شد؛ Adam و L-BFGS دو منبع اصلی تازه دارند و فصل نتایج نیز به مطالعهٔ جریان با ورودی متغیر ارجاع گرفت.",
+      "deferred_reason": ""
     },
     {
       "id": "A07",
       "completed": true,
       "checkmark": "✅",
       "status": "اصلاح شد",
-      "implementation": "بند معرفی عمومی جریان به هندسه، شرایط مرزی و مجهول‌بودن ورودی محدود شد؛ جزئیات پروفایل در بخش تخصصی حفظ شد."
+      "implementation": "بند معرفی عمومی جریان به هندسه، شرایط مرزی و مجهول‌بودن ورودی محدود شد؛ جزئیات پروفایل در بخش تخصصی حفظ شد.",
+      "deferred_reason": ""
     },
     {
       "id": "A08",
       "completed": true,
       "checkmark": "✅",
       "status": "اصلاح شد",
-      "implementation": "تعبیر به‌صورت تحلیلی تجویز می‌شود از بند معرفی عمومی حذف شد؛ کاربردهای ضروری تحلیلی در اعتبارسنجی و انتگرال زمانی حفظ شدند."
+      "implementation": "تعبیر به‌صورت تحلیلی تجویز می‌شود از بند معرفی عمومی حذف شد؛ کاربردهای ضروری تحلیلی در اعتبارسنجی و انتگرال زمانی حفظ شدند.",
+      "deferred_reason": ""
     },
     {
       "id": "A09",
       "completed": true,
       "checkmark": "✅",
       "status": "اصلاح شد",
-      "implementation": "وابستگی درگ به سرعت لغزش و نبود جملهٔ منبع حرکت ذره در معادلات جریان جایگزین عبارت کوپل یک‌طرفه شد."
+      "implementation": "وابستگی درگ به سرعت لغزش و نبود جملهٔ منبع حرکت ذره در معادلات جریان جایگزین عبارت کوپل یک‌طرفه شد.",
+      "deferred_reason": ""
     },
     {
       "id": "A10",
       "completed": true,
       "checkmark": "✅",
       "status": "اصلاح شد",
-      "implementation": "شرط کوچک‌بودن زمان آرامش نسبت به زمان تغییر نیرو و جریان و استناد مستقیم به Furlani2006Transport کنار تعریف بیش‌میرا افزوده شد."
+      "implementation": "شرط کوچک‌بودن زمان آرامش نسبت به زمان تغییر نیرو و جریان و استناد مستقیم به Furlani2006Transport کنار تعریف بیش‌میرا افزوده شد.",
+      "deferred_reason": ""
     },
     {
       "id": "A11",
       "completed": true,
       "checkmark": "✅",
       "status": "اصلاح شد",
-      "implementation": "جملهٔ مشخص‌شده حذف شد؛ رابطهٔ بی‌بعد جریان و حرکت ذره و تمام مقادیر مدل حفظ شدند."
+      "implementation": "جملهٔ مشخص‌شده حذف شد؛ رابطهٔ بی‌بعد جریان و حرکت ذره و تمام مقادیر مدل حفظ شدند.",
+      "deferred_reason": ""
     },
     {
       "id": "A12",
       "completed": true,
       "checkmark": "✅",
       "status": "اصلاح شد",
-      "implementation": "شماتیک مسیر بازترسیم شد؛ فاصلهٔ برچسب‌ها، فرمول، پیکان‌ها و کادرها در تصویر و اندازهٔ چاپ کنترل شدند."
+      "implementation": "شماتیک مسیر بازترسیم شد؛ فاصلهٔ برچسب‌ها، فرمول، پیکان‌ها و کادرها در تصویر و اندازهٔ چاپ کنترل شدند.",
+      "deferred_reason": ""
     },
     {
       "id": "A13",
       "completed": true,
       "checkmark": "✅",
       "status": "اصلاح شد",
-      "implementation": "۲۵ گرهٔ ویژگی ثابت و پنج واحد خروجی خطی، اتصالات و شمار ۱۲۵ وزن مطابق مدل فعلی رسم شدند؛ لایهٔ پنهانِ استفاده‌نشده اضافه نشد."
+      "implementation": "۲۵ گرهٔ ویژگی ثابت و پنج واحد خروجی خطی، اتصالات و شمار ۱۲۵ وزن مطابق مدل فعلی رسم شدند؛ لایهٔ پنهانِ استفاده‌نشده اضافه نشد.",
+      "deferred_reason": ""
     },
     {
       "id": "A14",
       "completed": true,
       "checkmark": "✅",
       "status": "اصلاح شد",
-      "implementation": "پنج بازهٔ جدول با رقم لاتین و جداکنندهٔ اعشاری نقطه نمایش داده می‌شوند؛ مقدار بازه‌ها تغییر نکرده است."
+      "implementation": "پنج بازهٔ جدول با رقم لاتین و جداکنندهٔ اعشاری نقطه نمایش داده می‌شوند؛ مقدار بازه‌ها تغییر نکرده است.",
+      "deferred_reason": ""
     },
     {
       "id": "A15",
       "completed": true,
       "checkmark": "✅",
       "status": "اصلاح شد",
-      "implementation": "دو مختصهٔ طولانی با تعریف دقیق فاصلهٔ d_p*/2+10^-5 از هر دیواره جایگزین شدند؛ از H*=0.30 و d_p*=0.025 همان 0.01251 و 0.28749 حاصل می‌شود."
+      "implementation": "دو مختصهٔ طولانی با تعریف دقیق فاصلهٔ d_p*/2+10^-5 از هر دیواره جایگزین شدند؛ از H*=0.30 و d_p*=0.025 همان 0.01251 و 0.28749 حاصل می‌شود.",
+      "deferred_reason": ""
     },
     {
       "id": "A16",
-      "completed": false,
-      "checkmark": "❌",
-      "status": "باقی‌مانده",
-      "implementation": ""
+      "completed": true,
+      "checkmark": "✅",
+      "status": "اصلاح شد",
+      "implementation": "سن پرواز در فصل مرور، روش و نتایج با مدت حرکت جایگزین شد و عبارت‌های وابسته از نظر دستور زبان هماهنگ شدند؛ نماد a_i و مقدارهای عددی آن تغییر نکردند.",
+      "deferred_reason": ""
     },
     {
       "id": "A17",
-      "completed": false,
-      "checkmark": "❌",
-      "status": "باقی‌مانده",
-      "implementation": ""
+      "completed": true,
+      "checkmark": "✅",
+      "status": "اصلاح شد",
+      "implementation": "ساعت مشترک، ساعت اندازه‌گیری و ساعت مشاهده در متن فعال به زمان مشترک، زمان اندازه‌گیری و زمان مشاهده تبدیل شدند؛ عنوان، کپشن و فهرست‌ها نیز هماهنگ می‌شوند.",
+      "deferred_reason": ""
     },
     {
       "id": "A18",
-      "completed": false,
-      "checkmark": "❌",
-      "status": "باقی‌مانده با وابستگی علمی",
-      "implementation": ""
+      "completed": true,
+      "checkmark": "✅",
+      "status": "اصلاح شد",
+      "implementation": "جملهٔ مشخص‌شده از بخش انتخاب برنامه حذف شد. معادلات حرکت، وابستگی درگ به سرعت لغزش و تعریف قید هندسی فاصله محفوظ‌اند؛ مدل تماس تازه‌ای معرفی نشده است.",
+      "deferred_reason": ""
     },
     {
       "id": "A19",
       "completed": true,
       "checkmark": "✅",
       "status": "قبلاً انجام شده",
-      "implementation": ""
+      "implementation": "",
+      "deferred_reason": ""
     },
     {
       "id": "A20",
       "completed": false,
       "checkmark": "❌",
-      "status": "بخشی انجام شده",
-      "implementation": ""
+      "status": "برای مرحلهٔ آخر — بازبینی گسترده",
+      "implementation": "",
+      "deferred_reason": "مطابق دستور این نوبت، بازبینی سراسری همهٔ معادلات و سازگاری مقیاس‌ها فعلاً انجام نمی‌شود. صورت‌بندی‌های تخصصی بی‌بعد موجود حفظ شدند."
     },
     {
       "id": "A21",
       "completed": true,
       "checkmark": "✅",
       "status": "قبلاً انجام شده",
-      "implementation": ""
+      "implementation": "",
+      "deferred_reason": ""
     },
     {
       "id": "A22",
       "completed": false,
       "checkmark": "❌",
-      "status": "تعارض عددی؛ نیازمند لاگ",
-      "implementation": ""
+      "status": "برای مرحلهٔ آخر — تطبیق لاگ آموزش",
+      "implementation": "",
+      "deferred_reason": "تعیین اعداد آموزش به بررسی لاگ و وزن اجرای اصلی نیاز دارد؛ در این نوبت به درخواست کاربر پیگیری طولانی انجام نمی‌شود و اعداد فعلی بدون شاهد تغییر نمی‌کنند."
     },
     {
       "id": "A23",
-      "completed": false,
-      "checkmark": "❌",
-      "status": "باقی‌مانده",
-      "implementation": ""
+      "completed": true,
+      "checkmark": "✅",
+      "status": "اصلاح شد",
+      "implementation": "جملهٔ هر طرح غیرکامل، جداگانه رد می‌شود از بند تعریف زمان مشترک حذف شد؛ سایر تعریف‌ها و معادلهٔ زمان‌بندی محفوظ‌اند.",
+      "deferred_reason": ""
     },
     {
       "id": "A24",
-      "completed": false,
-      "checkmark": "❌",
-      "status": "بخشی انجام شده",
-      "implementation": ""
+      "completed": true,
+      "checkmark": "✅",
+      "status": "اصلاح شد",
+      "implementation": "شرح موجود به شش گام کوتاه تبدیل شد: ساخت نامزد، تعیین سرعت/مکان، کنترل حدود و ظرفیت، جایگزینی و امتیازدهی، پالایش محلی و بازپخش مستقل. تعداد ۱۸۱ زمان، پنج سرعت محوری و دامنهٔ پالایش شش‌ذره‌ای حفظ شدند؛ کد یا محاسبهٔ تازه‌ای تولید نشد.",
+      "deferred_reason": ""
     },
     {
       "id": "A25",
       "completed": true,
       "checkmark": "✅",
       "status": "در نسخهٔ فعلی سازگار",
-      "implementation": "ترتیب ۶۳ مدخلِ نسخهٔ فعلی با نخستین استناد در فایل‌های aux تطبیق داده شد؛ نسخهٔ مبنای ۶۰مدخلی نیز از قبل سازگار بود."
+      "implementation": "ترتیب ۶۳ مدخلِ نسخهٔ فعلی با نخستین استناد در فایل‌های aux تطبیق داده شد؛ نسخهٔ مبنای ۶۰مدخلی نیز از قبل سازگار بود.",
+      "deferred_reason": ""
     },
     {
       "id": "A26",
       "completed": true,
       "checkmark": "✅",
       "status": "در این گزارش انجام شد",
-      "implementation": ""
+      "implementation": "",
+      "deferred_reason": ""
     },
     {
       "id": "A27",
       "completed": false,
       "checkmark": "❌",
       "status": "موکول به اجازهٔ جداگانه",
-      "implementation": ""
+      "implementation": "",
+      "deferred_reason": ""
     },
     {
       "id": "A28",
       "completed": false,
       "checkmark": "❌",
       "status": "باقی‌مانده",
-      "implementation": ""
+      "implementation": "",
+      "deferred_reason": ""
     },
     {
       "id": "A29",
       "completed": false,
       "checkmark": "❌",
       "status": "بخشی انجام شده",
-      "implementation": ""
+      "implementation": "",
+      "deferred_reason": ""
     },
     {
       "id": "A30",
       "completed": false,
       "checkmark": "❌",
       "status": "باقی‌مانده",
-      "implementation": ""
+      "implementation": "",
+      "deferred_reason": ""
     },
     {
       "id": "A31",
       "completed": false,
       "checkmark": "❌",
       "status": "نیازمند تصمیم علمی",
-      "implementation": ""
+      "implementation": "",
+      "deferred_reason": ""
     },
     {
       "id": "A32",
       "completed": false,
       "checkmark": "❌",
       "status": "باقی‌مانده",
-      "implementation": ""
+      "implementation": "",
+      "deferred_reason": ""
     },
     {
       "id": "A33",
       "completed": false,
       "checkmark": "❌",
       "status": "باقی‌مانده با وابستگی علمی",
-      "implementation": ""
+      "implementation": "",
+      "deferred_reason": ""
     },
     {
       "id": "A34",
       "completed": false,
       "checkmark": "❌",
       "status": "باقی‌مانده با ارجاع‌های وابسته",
-      "implementation": ""
+      "implementation": "",
+      "deferred_reason": ""
     },
     {
       "id": "A35",
       "completed": false,
       "checkmark": "❌",
       "status": "باقی‌مانده با وابستگی علمی",
-      "implementation": ""
+      "implementation": "",
+      "deferred_reason": ""
     },
     {
       "id": "A36",
       "completed": false,
       "checkmark": "❌",
       "status": "بخشی انجام شده",
-      "implementation": ""
+      "implementation": "",
+      "deferred_reason": ""
     },
     {
       "id": "A37",
       "completed": false,
       "checkmark": "❌",
       "status": "باقی‌مانده با وابستگی علمی",
-      "implementation": ""
+      "implementation": "",
+      "deferred_reason": ""
     },
     {
       "id": "A38",
       "completed": false,
       "checkmark": "❌",
       "status": "به اولویت بعد موکول شده",
-      "implementation": ""
+      "implementation": "",
+      "deferred_reason": ""
     },
     {
       "id": "A39",
       "completed": true,
       "checkmark": "✅",
       "status": "در این گزارش انجام شد",
-      "implementation": ""
+      "implementation": "",
+      "deferred_reason": ""
     },
     {
       "id": "A40",
       "completed": false,
       "checkmark": "❌",
       "status": "باقی‌مانده با حذف ارجاع‌های وابسته",
-      "implementation": ""
+      "implementation": "",
+      "deferred_reason": ""
     },
     {
       "id": "A41",
       "completed": false,
       "checkmark": "❌",
       "status": "باقی‌مانده",
-      "implementation": ""
+      "implementation": "",
+      "deferred_reason": ""
     },
     {
       "id": "A42",
       "completed": false,
       "checkmark": "❌",
       "status": "باقی‌مانده",
-      "implementation": ""
+      "implementation": "",
+      "deferred_reason": ""
     },
     {
       "id": "A43",
       "completed": false,
       "checkmark": "❌",
       "status": "باقی‌مانده",
-      "implementation": ""
+      "implementation": "",
+      "deferred_reason": ""
     },
     {
       "id": "A44",
       "completed": false,
       "checkmark": "❌",
       "status": "بخشی انجام شده",
-      "implementation": ""
+      "implementation": "",
+      "deferred_reason": ""
     },
     {
       "id": "A45",
       "completed": false,
       "checkmark": "❌",
       "status": "باقی‌مانده",
-      "implementation": ""
+      "implementation": "",
+      "deferred_reason": ""
     },
     {
       "id": "A46",
       "completed": false,
       "checkmark": "❌",
       "status": "باقی‌مانده",
-      "implementation": ""
+      "implementation": "",
+      "deferred_reason": ""
     }
   ],
-  "current_thesis_pages": 142
+  "current_thesis_pages": 142,
+  "history": [
+    {
+      "batch": "A01–A15",
+      "completed_in_batch": [
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A05",
+        "A06",
+        "A07",
+        "A08",
+        "A09",
+        "A10",
+        "A11",
+        "A12",
+        "A13",
+        "A14",
+        "A15"
+      ]
+    },
+    {
+      "batch": "A15–A25",
+      "newly_completed": [
+        "A16",
+        "A17",
+        "A18",
+        "A23",
+        "A24"
+      ],
+      "previously_complete": [
+        "A15",
+        "A19",
+        "A21",
+        "A25"
+      ],
+      "deferred": [
+        "A20",
+        "A22"
+      ]
+    }
+  ],
+  "deferred_in_batch": [
+    "A20",
+    "A22"
+  ]
 }

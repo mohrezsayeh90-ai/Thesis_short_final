@@ -34,7 +34,8 @@
     },
     "checkmark": "✅",
     "completed": true,
-    "implementation": "نام دکتر محمد صادق کریمی با تأیید کاربر به‌عنوان استاد مشاور در جلد فارسی و انگلیسی درج شد."
+    "implementation": "نام دکتر محمد صادق کریمی با تأیید کاربر به‌عنوان استاد مشاور در جلد فارسی و انگلیسی درج شد.",
+    "deferred_reason": ""
   },
   {
     "id": "B1.2",
@@ -74,7 +75,8 @@
     },
     "checkmark": "✅",
     "completed": true,
-    "implementation": "برچسب نسخهٔ بازبینی و review draft از تاریخ جلدهای فارسی و انگلیسی حذف شد."
+    "implementation": "برچسب نسخهٔ بازبینی و review draft از تاریخ جلدهای فارسی و انگلیسی حذف شد.",
+    "deferred_reason": ""
   },
   {
     "id": "B2.1",
@@ -111,7 +113,8 @@
     },
     "checkmark": "✅",
     "completed": true,
-    "implementation": "سپاسگزاری با قدردانی از استاد راهنما و مشاور، پدر و مادر و همسر مطابق مضمون یادداشت بازنویسی شد."
+    "implementation": "سپاسگزاری با قدردانی از استاد راهنما و مشاور، پدر و مادر و همسر مطابق مضمون یادداشت بازنویسی شد.",
+    "deferred_reason": ""
   },
   {
     "id": "B2.2",
@@ -148,7 +151,8 @@
     },
     "checkmark": "✅",
     "completed": true,
-    "implementation": "متن تقدیم به یاد درگذشتگان آرزومند حضور در شریف و به خانوادهٔ کاکازاده در پایین صفحهٔ سپاس درج شد."
+    "implementation": "متن تقدیم به یاد درگذشتگان آرزومند حضور در شریف و به خانوادهٔ کاکازاده در پایین صفحهٔ سپاس درج شد.",
+    "deferred_reason": ""
   },
   {
     "id": "B3.1",
@@ -1078,8 +1082,8 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "3-3-1",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 470,
-    "current_line_end": 474,
+    "current_line_start": 465,
+    "current_line_end": 469,
     "current_printed_pages": [
       "39"
     ],
@@ -1112,8 +1116,8 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "3-4-1",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 864,
-    "current_line_end": 869,
+    "current_line_start": 859,
+    "current_line_end": 864,
     "current_printed_pages": [
       "47"
     ],
@@ -1146,8 +1150,8 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "3-4-2",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 938,
-    "current_line_end": 950,
+    "current_line_start": 933,
+    "current_line_end": 945,
     "current_printed_pages": [
       "49"
     ],
@@ -1180,8 +1184,8 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "3-4-3",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 974,
-    "current_line_end": 986,
+    "current_line_start": 969,
+    "current_line_end": 981,
     "current_printed_pages": [
       "50"
     ],
@@ -1214,8 +1218,8 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "3-4-3",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 986,
-    "current_line_end": 998,
+    "current_line_start": 981,
+    "current_line_end": 993,
     "current_printed_pages": [
       "50"
     ],
@@ -1248,8 +1252,8 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "3-4-3",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 990,
-    "current_line_end": 1002,
+    "current_line_start": 985,
+    "current_line_end": 997,
     "current_printed_pages": [
       "50"
     ],
@@ -1282,8 +1286,8 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "3-4-3",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 994,
-    "current_line_end": 1006,
+    "current_line_start": 989,
+    "current_line_end": 1001,
     "current_printed_pages": [
       "50"
     ],
@@ -1316,8 +1320,8 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "3-4-3",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 974,
-    "current_line_end": 986,
+    "current_line_start": 969,
+    "current_line_end": 981,
     "current_printed_pages": [
       "50"
     ],
@@ -1350,8 +1354,8 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "3-4-3",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 1010,
-    "current_line_end": 1022,
+    "current_line_start": 1005,
+    "current_line_end": 1017,
     "current_printed_pages": [
       "50"
     ],
@@ -1384,8 +1388,8 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "3-4-3",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 1018,
-    "current_line_end": 1030,
+    "current_line_start": 1013,
+    "current_line_end": 1025,
     "current_printed_pages": [
       "50"
     ],
@@ -1418,8 +1422,8 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "3-4-3",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 1026,
-    "current_line_end": 1038,
+    "current_line_start": 1021,
+    "current_line_end": 1033,
     "current_printed_pages": [
       "50"
     ],
@@ -1452,8 +1456,8 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "3-4-3",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 1026,
-    "current_line_end": 1038,
+    "current_line_start": 1021,
+    "current_line_end": 1033,
     "current_printed_pages": [
       "50"
     ],
@@ -1486,8 +1490,8 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "3-4-3",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 1046,
-    "current_line_end": 1058,
+    "current_line_start": 1041,
+    "current_line_end": 1053,
     "current_printed_pages": [
       "51"
     ],
@@ -1520,8 +1524,8 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "3-4-3",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 1050,
-    "current_line_end": 1062,
+    "current_line_start": 1045,
+    "current_line_end": 1057,
     "current_printed_pages": [
       "51"
     ],
@@ -1554,8 +1558,8 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "3-4-3",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 1058,
-    "current_line_end": 1070,
+    "current_line_start": 1053,
+    "current_line_end": 1065,
     "current_printed_pages": [
       "51"
     ],
@@ -1588,8 +1592,8 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "3-5",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 1303,
-    "current_line_end": 1315,
+    "current_line_start": 1298,
+    "current_line_end": 1310,
     "current_printed_pages": [
       "55"
     ],
@@ -1622,8 +1626,8 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "3-5",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 1307,
-    "current_line_end": 1319,
+    "current_line_start": 1302,
+    "current_line_end": 1314,
     "current_printed_pages": [
       "55"
     ],
@@ -1656,8 +1660,8 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "3-5",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 1315,
-    "current_line_end": 1327,
+    "current_line_start": 1310,
+    "current_line_end": 1322,
     "current_printed_pages": [
       "55"
     ],
@@ -1690,8 +1694,8 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "3-5",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 1327,
-    "current_line_end": 1339,
+    "current_line_start": 1322,
+    "current_line_end": 1334,
     "current_printed_pages": [
       "56"
     ],
@@ -1726,8 +1730,8 @@
     "status": "باقی‌مانده با وابستگی علمی",
     "interpretation": "جملهٔ مرجع‌های رزروشده برای آزمون نهایی در این اجرا ارزیابی نشدند همچنان هست. حذف جمله نباید به ادعای انجام آزمون مستقلِ انجام‌نشده تبدیل شود؛ دامنهٔ ارزیابی باید روشن بماند.",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 1344,
-    "current_line_end": 1349,
+    "current_line_start": 1339,
+    "current_line_end": 1344,
     "current_printed_pages": [
       "56"
     ],
@@ -1749,7 +1753,8 @@
     },
     "checkmark": "❌",
     "completed": false,
-    "implementation": ""
+    "implementation": "",
+    "deferred_reason": ""
   },
   {
     "id": "B94.2",
@@ -1761,8 +1766,8 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "3-5",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 1339,
-    "current_line_end": 1351,
+    "current_line_start": 1334,
+    "current_line_end": 1346,
     "current_printed_pages": [
       "56"
     ],
@@ -1796,8 +1801,8 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "3-5",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 1395,
-    "current_line_end": 1407,
+    "current_line_start": 1390,
+    "current_line_end": 1402,
     "current_printed_pages": [
       "57"
     ],
@@ -1830,8 +1835,8 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "3-5",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 1307,
-    "current_line_end": 1319,
+    "current_line_start": 1302,
+    "current_line_end": 1314,
     "current_printed_pages": [
       "55"
     ],
@@ -1864,8 +1869,8 @@
     "source_file": "Theasis_Comments_B.pdf",
     "current_section": "3-5",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 1251,
-    "current_line_end": 1263,
+    "current_line_start": 1246,
+    "current_line_end": 1258,
     "current_printed_pages": [
       "54"
     ],
@@ -2619,7 +2624,8 @@
     },
     "checkmark": "❌",
     "completed": false,
-    "implementation": ""
+    "implementation": "",
+    "deferred_reason": ""
   },
   {
     "id": "B119.1",
@@ -2656,7 +2662,8 @@
     },
     "checkmark": "❌",
     "completed": false,
-    "implementation": ""
+    "implementation": "",
+    "deferred_reason": ""
   },
   {
     "id": "B120.1",
@@ -2978,7 +2985,8 @@
     },
     "checkmark": "❌",
     "completed": false,
-    "implementation": ""
+    "implementation": "",
+    "deferred_reason": ""
   },
   {
     "id": "B126.1",
@@ -3016,7 +3024,8 @@
     },
     "checkmark": "❌",
     "completed": false,
-    "implementation": ""
+    "implementation": "",
+    "deferred_reason": ""
   },
   {
     "id": "B126.2",
@@ -3065,7 +3074,8 @@
     },
     "checkmark": "❌",
     "completed": false,
-    "implementation": ""
+    "implementation": "",
+    "deferred_reason": ""
   },
   {
     "id": "B127.1",
@@ -3970,7 +3980,8 @@
     },
     "checkmark": "❌",
     "completed": false,
-    "implementation": ""
+    "implementation": "",
+    "deferred_reason": ""
   },
   {
     "id": "B141.2",
@@ -4651,7 +4662,8 @@
     },
     "checkmark": "❌",
     "completed": false,
-    "implementation": ""
+    "implementation": "",
+    "deferred_reason": ""
   },
   {
     "id": "B150.2",
@@ -5710,7 +5722,7 @@
     "old_pdf_page": 65,
     "source_file": "Thesis_Comments6.pdf",
     "action_id": "A20",
-    "status": "بخشی انجام شده",
+    "status": "برای مرحلهٔ آخر — بازبینی گسترده",
     "interpretation": "صورت‌بندی‌های تخصصی آرایش، ورودی، دیواره و مغناطیس بی‌بعدند؛ روابط عمومی ابتدای فصل هنوز بُعددارند. باید معادلات عمومی و مقیاس‌های هر مسئله با هم بازبینی شوند؛ حذف روابط فیزیکی مرجع لازم نیست.",
     "current_file": "chapters/theory.tex",
     "current_line_start": 12,
@@ -5767,7 +5779,8 @@
     },
     "checkmark": "❌",
     "completed": false,
-    "implementation": ""
+    "implementation": "",
+    "deferred_reason": "مطابق دستور این نوبت، بازبینی سراسری همهٔ معادلات و سازگاری مقیاس‌ها فعلاً انجام نمی‌شود. صورت‌بندی‌های تخصصی بی‌بعد موجود حفظ شدند."
   },
   {
     "id": "C68.1",
@@ -5805,7 +5818,8 @@
     },
     "checkmark": "✅",
     "completed": true,
-    "implementation": "۲۵ گرهٔ ویژگی ثابت و پنج واحد خروجی خطی، اتصالات و شمار ۱۲۵ وزن مطابق مدل فعلی رسم شدند؛ لایهٔ پنهانِ استفاده‌نشده اضافه نشد."
+    "implementation": "۲۵ گرهٔ ویژگی ثابت و پنج واحد خروجی خطی، اتصالات و شمار ۱۲۵ وزن مطابق مدل فعلی رسم شدند؛ لایهٔ پنهانِ استفاده‌نشده اضافه نشد.",
+    "deferred_reason": ""
   },
   {
     "id": "C69.1",
@@ -5842,7 +5856,8 @@
     },
     "checkmark": "✅",
     "completed": true,
-    "implementation": ""
+    "implementation": "",
+    "deferred_reason": ""
   },
   {
     "id": "C69.2",
@@ -5853,7 +5868,7 @@
     "old_pdf_page": 69,
     "source_file": "Thesis_Comments6.pdf",
     "action_id": "A22",
-    "status": "تعارض عددی؛ نیازمند لاگ",
+    "status": "برای مرحلهٔ آخر — تطبیق لاگ آموزش",
     "interpretation": "یادداشت ۱۶۰۰۰ و ۳۲۰۰۰ را می‌خواهد، ولی متن فعلی ۱۶۰۰ گام عرضی، ۳۰۰۰ گام افقی، ۲۰۸ تکرار L-BFGS و وزن نهایی ۴۸۰۸ را گزارش می‌کند. پیش از هر تغییر، لاگ و وزن همان اجرای نهایی باید تطبیق داده شوند؛ اعداد یادداشت نباید خودکار جایگزین شوند.",
     "current_file": "chapters/theory.tex",
     "current_line_start": 188,
@@ -5879,7 +5894,8 @@
     },
     "checkmark": "❌",
     "completed": false,
-    "implementation": ""
+    "implementation": "",
+    "deferred_reason": "تعیین اعداد آموزش به بررسی لاگ و وزن اجرای اصلی نیاز دارد؛ در این نوبت به درخواست کاربر پیگیری طولانی انجام نمی‌شود و اعداد فعلی بدون شاهد تغییر نمی‌کنند."
   },
   {
     "id": "C69.3",
@@ -5890,7 +5906,7 @@
     "old_pdf_page": 69,
     "source_file": "Thesis_Comments6.pdf",
     "action_id": "A17",
-    "status": "باقی‌مانده",
+    "status": "اصلاح شد",
     "interpretation": "عنوان و توضیح ساعت مشترک هنوز هستند؛ زمان مشترک در سراسر متن مرتبط استفاده شود. برچسب داخلی LaTeX نیازی به تغییر ندارد.",
     "current_file": "chapters/theory.tex",
     "current_line_start": 211,
@@ -5923,9 +5939,10 @@
         "81"
       ]
     },
-    "checkmark": "❌",
-    "completed": false,
-    "implementation": ""
+    "checkmark": "✅",
+    "completed": true,
+    "implementation": "ساعت مشترک، ساعت اندازه‌گیری و ساعت مشاهده در متن فعال به زمان مشترک، زمان اندازه‌گیری و زمان مشاهده تبدیل شدند؛ عنوان، کپشن و فهرست‌ها نیز هماهنگ می‌شوند.",
+    "deferred_reason": ""
   },
   {
     "id": "C70.1",
@@ -5962,7 +5979,8 @@
     },
     "checkmark": "✅",
     "completed": true,
-    "implementation": "دو مختصهٔ طولانی با تعریف دقیق فاصلهٔ d_p*/2+10^-5 از هر دیواره جایگزین شدند؛ از H*=0.30 و d_p*=0.025 همان 0.01251 و 0.28749 حاصل می‌شود."
+    "implementation": "دو مختصهٔ طولانی با تعریف دقیق فاصلهٔ d_p*/2+10^-5 از هر دیواره جایگزین شدند؛ از H*=0.30 و d_p*=0.025 همان 0.01251 و 0.28749 حاصل می‌شود.",
+    "deferred_reason": ""
   },
   {
     "id": "C70.2",
@@ -5973,11 +5991,11 @@
     "old_pdf_page": 70,
     "source_file": "Thesis_Comments6.pdf",
     "action_id": "A16",
-    "status": "باقی‌مانده",
+    "status": "اصلاح شد",
     "interpretation": "سن پرواز در تعریف، نامزدسازی و پالایش وجود دارد؛ مدت حرکت یا زمان پرواز به‌صورت یکسان در متن و عنوان‌های مرتبط به‌کار رود.",
     "current_file": "chapters/theory.tex",
     "current_line_start": 211,
-    "current_line_end": 268,
+    "current_line_end": 264,
     "current_printed_pages": [
       "32–33",
       "64",
@@ -6010,9 +6028,10 @@
         "81"
       ]
     },
-    "checkmark": "❌",
-    "completed": false,
-    "implementation": ""
+    "checkmark": "✅",
+    "completed": true,
+    "implementation": "سن پرواز در فصل مرور، روش و نتایج با مدت حرکت جایگزین شد و عبارت‌های وابسته از نظر دستور زبان هماهنگ شدند؛ نماد a_i و مقدارهای عددی آن تغییر نکردند.",
+    "deferred_reason": ""
   },
   {
     "id": "C70.3a",
@@ -6023,7 +6042,7 @@
     "old_pdf_page": 70,
     "source_file": "Thesis_Comments6.pdf",
     "action_id": "A23",
-    "status": "باقی‌مانده",
+    "status": "اصلاح شد",
     "interpretation": "جملهٔ هر طرح غیرکامل، جداگانه رد می‌شود هنوز هست؛ حذف جمله در محل مشخص‌شده ثبت شد.",
     "current_file": "chapters/theory.tex",
     "current_line_start": 228,
@@ -6047,9 +6066,10 @@
         "46"
       ]
     },
-    "checkmark": "❌",
-    "completed": false,
-    "implementation": ""
+    "checkmark": "✅",
+    "completed": true,
+    "implementation": "جملهٔ هر طرح غیرکامل، جداگانه رد می‌شود از بند تعریف زمان مشترک حذف شد؛ سایر تعریف‌ها و معادلهٔ زمان‌بندی محفوظ‌اند.",
+    "deferred_reason": ""
   },
   {
     "id": "C70.3b",
@@ -6060,16 +6080,17 @@
     "old_pdf_page": 70,
     "source_file": "Thesis_Comments6.pdf",
     "action_id": "A24",
-    "status": "بخشی انجام شده",
+    "status": "اصلاح شد",
     "interpretation": "ساخت نامزد، تخصیص، چند گذر جایگزینی و پالایش در متن موجود است؛ شرح مرحله‌به‌مرحلهٔ ساده‌تر و ثبت پرسش در فهرست انتهایی لازم است. صورت دقیق الگوریتم باید از پیاده‌سازی فعلی پیروی کند.",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 233,
-    "current_line_end": 269,
+    "current_line_start": 232,
+    "current_line_end": 265,
     "current_printed_pages": [
-      "33"
+      "33–34"
     ],
     "current_pdf_pages": [
-      "46"
+      "46",
+      "47"
     ],
     "current_section": "3-2-4",
     "mapping_confidence": "شناسایی مستقیم یادداشت و منبع",
@@ -6084,9 +6105,10 @@
         "46"
       ]
     },
-    "checkmark": "❌",
-    "completed": false,
-    "implementation": ""
+    "checkmark": "✅",
+    "completed": true,
+    "implementation": "شرح موجود به شش گام کوتاه تبدیل شد: ساخت نامزد، تعیین سرعت/مکان، کنترل حدود و ظرفیت، جایگزینی و امتیازدهی، پالایش محلی و بازپخش مستقل. تعداد ۱۸۱ زمان، پنج سرعت محوری و دامنهٔ پالایش شش‌ذره‌ای حفظ شدند؛ کد یا محاسبهٔ تازه‌ای تولید نشد.",
+    "deferred_reason": ""
   },
   {
     "id": "C71.1",
@@ -6127,7 +6149,8 @@
     },
     "checkmark": "✅",
     "completed": true,
-    "implementation": ""
+    "implementation": "ترتیب ۶۳ مدخلِ نسخهٔ فعلی با نخستین استناد در فایل‌های aux تطبیق داده شد؛ نسخهٔ مبنای ۶۰مدخلی نیز از قبل سازگار بود.",
+    "deferred_reason": ""
   },
   {
     "id": "C71.2",
@@ -6160,7 +6183,8 @@
     },
     "checkmark": "✅",
     "completed": true,
-    "implementation": ""
+    "implementation": "",
+    "deferred_reason": ""
   },
   {
     "id": "C72.1",
@@ -6316,7 +6340,8 @@
     },
     "checkmark": "✅",
     "completed": true,
-    "implementation": "اصطلاح در تمام فایل‌های فعال فصل‌ها و چکیدهٔ فارسی به شبکهٔ عصبی مبتنی بر فیزیک یا صورت متناسب با عملگر و آموزش یکسان شد؛ عنوان‌های انگلیسی منابع تغییر نکردند."
+    "implementation": "اصطلاح در تمام فایل‌های فعال فصل‌ها و چکیدهٔ فارسی به شبکهٔ عصبی مبتنی بر فیزیک یا صورت متناسب با عملگر و آموزش یکسان شد؛ عنوان‌های انگلیسی منابع تغییر نکردند.",
+    "deferred_reason": ""
   },
   {
     "id": "C73.1",
@@ -6330,8 +6355,8 @@
     "status": "موکول به اجازهٔ جداگانه",
     "interpretation": "خود یادداشت خواسته فعلاً انجام‌نشده بماند و فقط پس از اجازه دو جملهٔ متوالی با یک حرف ربط وصل شوند؛ نه اتصال سه‌تایی و نه بازنویسی ساختار جمله‌ها. این مرحله صرفاً شناسایی است.",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 297,
-    "current_line_end": 473,
+    "current_line_start": 292,
+    "current_line_end": 468,
     "current_printed_pages": [
       "35–39"
     ],
@@ -6357,7 +6382,8 @@
     },
     "checkmark": "❌",
     "completed": false,
-    "implementation": ""
+    "implementation": "",
+    "deferred_reason": ""
   },
   {
     "id": "C73.2",
@@ -6371,8 +6397,8 @@
     "status": "باقی‌مانده",
     "interpretation": "جملهٔ پروفایل سرعت با اسپلاین مکعبی نمایش داده می‌شود هنوز هست؛ حذف همان جمله و حفظ تعریف‌های ضروری بعدی ثبت شد.",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 346,
-    "current_line_end": 348,
+    "current_line_start": 341,
+    "current_line_end": 343,
     "current_printed_pages": [
       "36"
     ],
@@ -6394,7 +6420,8 @@
     },
     "checkmark": "❌",
     "completed": false,
-    "implementation": ""
+    "implementation": "",
+    "deferred_reason": ""
   },
   {
     "id": "C74.1a",
@@ -6439,7 +6466,8 @@
     },
     "checkmark": "❌",
     "completed": false,
-    "implementation": ""
+    "implementation": "",
+    "deferred_reason": ""
   },
   {
     "id": "C74.1b",
@@ -6453,8 +6481,8 @@
     "status": "باقی‌مانده",
     "interpretation": "نماد psi_lift در رابطه هست، ولی تعریف ساده و روشن از تابع پایهٔ برآورده‌کنندهٔ شرایط مرزی و نقش اصلاح آموخته‌شده کافی نیست؛ تعریف کوتاه افزوده شود.",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 376,
-    "current_line_end": 423,
+    "current_line_start": 371,
+    "current_line_end": 418,
     "current_printed_pages": [
       "36–37"
     ],
@@ -6477,7 +6505,8 @@
     },
     "checkmark": "❌",
     "completed": false,
-    "implementation": ""
+    "implementation": "",
+    "deferred_reason": ""
   },
   {
     "id": "C74.2",
@@ -6491,8 +6520,8 @@
     "status": "نیازمند تصمیم علمی",
     "interpretation": "درخواست حذف D_O، تقریب اوسین، اصلاح فشار و رابطهٔ مربوط ثبت شد. این اجزا واقعاً در ساختار وزن نهایی استفاده شده‌اند. می‌توان نثر را حول یادگیری اصلاح حل پایه و معادلات کامل بازنوشت یا جزئیات را منتقل کرد؛ حذف از فرمول و ادعای استفاده‌نشدن، تغییر مدل محسوب می‌شود.",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 382,
-    "current_line_end": 423,
+    "current_line_start": 377,
+    "current_line_end": 418,
     "current_printed_pages": [
       "37"
     ],
@@ -6514,7 +6543,8 @@
     },
     "checkmark": "❌",
     "completed": false,
-    "implementation": ""
+    "implementation": "",
+    "deferred_reason": ""
   },
   {
     "id": "C76.1",
@@ -6526,8 +6556,8 @@
     "source_file": "Thesis_Comments6.pdf",
     "current_section": "3-3-1",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 470,
-    "current_line_end": 474,
+    "current_line_start": 465,
+    "current_line_end": 469,
     "current_printed_pages": [
       "39"
     ],
@@ -6563,8 +6593,8 @@
     "status": "باقی‌مانده",
     "interpretation": "از در بازسازی‌های به‌روزشده تا در فصل نتایج گزارش می‌شوند هنوز وجود دارد؛ بازهٔ دقیق حذف شناسایی شد. گزارش وزن نهایی و ارجاع به ارزیابی، در جای مناسب نتایج حفظ شود.",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 468,
-    "current_line_end": 473,
+    "current_line_start": 463,
+    "current_line_end": 468,
     "current_printed_pages": [
       "39"
     ],
@@ -6586,7 +6616,8 @@
     },
     "checkmark": "❌",
     "completed": false,
-    "implementation": ""
+    "implementation": "",
+    "deferred_reason": ""
   },
   {
     "id": "C78.1",
@@ -6600,8 +6631,8 @@
     "status": "باقی‌مانده با وابستگی علمی",
     "interpretation": "بند تقریب بیش‌میرا و اثرهای حذف‌شده موجود است؛ حذف یا جابه‌جایی آن نباید این مدل را با مدل اینرسی‌دار بخش رهگیری یکسان جلوه دهد.",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 584,
-    "current_line_end": 585,
+    "current_line_start": 579,
+    "current_line_end": 580,
     "current_printed_pages": [
       "41"
     ],
@@ -6623,7 +6654,8 @@
     },
     "checkmark": "❌",
     "completed": false,
-    "implementation": ""
+    "implementation": "",
+    "deferred_reason": ""
   },
   {
     "id": "C80.1",
@@ -6637,8 +6669,8 @@
     "status": "باقی‌مانده با ارجاع‌های وابسته",
     "interpretation": "شرح دو اسپلاین درجهٔ پنج، خط میانی و عرض موضعی و رابطهٔ دیواره‌ها هنوز هست. اگر حذف شود، نمادهای b و h در نگاشت و مشتق‌ها باید تعریف کوتاه جایگزین داشته باشند.",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 661,
-    "current_line_end": 669,
+    "current_line_start": 656,
+    "current_line_end": 664,
     "current_printed_pages": [
       "42"
     ],
@@ -6660,7 +6692,8 @@
     },
     "checkmark": "❌",
     "completed": false,
-    "implementation": ""
+    "implementation": "",
+    "deferred_reason": ""
   },
   {
     "id": "C80.2",
@@ -6674,8 +6707,8 @@
     "status": "باقی‌مانده با وابستگی علمی",
     "interpretation": "حدود عرض، انحراف خط میانی و شیب موجودند؛ حذف از این بند ثبت شد، ولی دامنهٔ اعتبار نمونه‌های آموزش و آزمون باید در محل مناسب محفوظ بماند.",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 677,
-    "current_line_end": 681,
+    "current_line_start": 672,
+    "current_line_end": 676,
     "current_printed_pages": [
       "42"
     ],
@@ -6697,7 +6730,8 @@
     },
     "checkmark": "❌",
     "completed": false,
-    "implementation": ""
+    "implementation": "",
+    "deferred_reason": ""
   },
   {
     "id": "C81.1",
@@ -6711,8 +6745,8 @@
     "status": "بخشی انجام شده",
     "interpretation": "SOAP، بازهٔ ۳۹۲۴۰۰ تا ۴۴۲۴۰۰، اندازهٔ batch و برنامهٔ نرخ یادگیری نوشته شده و نمودار آموزش در نتایج هست؛ متن هنوز مفصل است و می‌تواند به جزئیات ضروری محدود شود.",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 722,
-    "current_line_end": 733,
+    "current_line_start": 717,
+    "current_line_end": 728,
     "current_printed_pages": [
       "44"
     ],
@@ -6734,7 +6768,8 @@
     },
     "checkmark": "❌",
     "completed": false,
-    "implementation": ""
+    "implementation": "",
+    "deferred_reason": ""
   },
   {
     "id": "C83.1",
@@ -6746,8 +6781,8 @@
     "source_file": "Thesis_Comments6.pdf",
     "current_section": "3-4-1",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 864,
-    "current_line_end": 869,
+    "current_line_start": 859,
+    "current_line_end": 864,
     "current_printed_pages": [
       "47"
     ],
@@ -6780,8 +6815,8 @@
     "source_file": "Thesis_Comments6.pdf",
     "current_section": "3-4-2",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 938,
-    "current_line_end": 950,
+    "current_line_start": 933,
+    "current_line_end": 945,
     "current_printed_pages": [
       "49"
     ],
@@ -6814,8 +6849,8 @@
     "source_file": "Thesis_Comments6.pdf",
     "current_section": "3-5",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 1339,
-    "current_line_end": 1351,
+    "current_line_start": 1334,
+    "current_line_end": 1346,
     "current_printed_pages": [
       "56"
     ],
@@ -6851,8 +6886,8 @@
     "status": "باقی‌مانده با وابستگی علمی",
     "interpretation": "جملهٔ مرجع‌های رزروشده برای آزمون نهایی در این اجرا ارزیابی نشدند همچنان هست. حذف جمله نباید به ادعای انجام آزمون مستقلِ انجام‌نشده تبدیل شود؛ دامنهٔ ارزیابی باید روشن بماند.",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 1344,
-    "current_line_end": 1349,
+    "current_line_start": 1339,
+    "current_line_end": 1344,
     "current_printed_pages": [
       "56"
     ],
@@ -6874,7 +6909,8 @@
     },
     "checkmark": "❌",
     "completed": false,
-    "implementation": ""
+    "implementation": "",
+    "deferred_reason": ""
   },
   {
     "id": "C95.1a",
@@ -6913,7 +6949,8 @@
     },
     "checkmark": "❌",
     "completed": false,
-    "implementation": ""
+    "implementation": "",
+    "deferred_reason": ""
   },
   {
     "id": "C95.1b",
@@ -6946,7 +6983,8 @@
     },
     "checkmark": "✅",
     "completed": true,
-    "implementation": ""
+    "implementation": "",
+    "deferred_reason": ""
   },
   {
     "id": "C105.1",
@@ -6986,7 +7024,8 @@
     },
     "checkmark": "❌",
     "completed": false,
-    "implementation": ""
+    "implementation": "",
+    "deferred_reason": ""
   },
   {
     "id": "C106.1",
@@ -8620,7 +8659,8 @@
     },
     "checkmark": "✅",
     "completed": true,
-    "implementation": "اصطلاح در تمام فایل‌های فعال فصل‌ها و چکیدهٔ فارسی به شبکهٔ عصبی مبتنی بر فیزیک یا صورت متناسب با عملگر و آموزش یکسان شد؛ عنوان‌های انگلیسی منابع تغییر نکردند."
+    "implementation": "اصطلاح در تمام فایل‌های فعال فصل‌ها و چکیدهٔ فارسی به شبکهٔ عصبی مبتنی بر فیزیک یا صورت متناسب با عملگر و آموزش یکسان شد؛ عنوان‌های انگلیسی منابع تغییر نکردند.",
+    "deferred_reason": ""
   },
   {
     "id": "F63.1",
@@ -8635,7 +8675,7 @@
     "interpretation": "فصل دوم تازه ده منبع افزوده دارد، اما این به‌معنی تکمیل استنادهای روش و نتایج نیست. برای معادله، الگوریتم و ادعای مشخص، مرجع مرتبط انتخاب شود؛ افزودن مرجع نامرتبط صرفاً برای افزایش تعداد پیشنهاد نمی‌شود.",
     "current_file": "chapters/theory.tex",
     "current_line_start": 1,
-    "current_line_end": 1452,
+    "current_line_end": 1447,
     "current_printed_pages": [
       "28–42",
       "44–47",
@@ -8750,7 +8790,8 @@
     },
     "checkmark": "✅",
     "completed": true,
-    "implementation": "استنادهای هدفمند به مبانی جریان، حرکت ذره، تقریب بیش‌میرا، مشتق‌گیری خودکار، اعمال قیود و یادگیری از مسیر در فصل روش افزوده شد؛ Adam و L-BFGS دو منبع اصلی تازه دارند و فصل نتایج نیز به مطالعهٔ جریان با ورودی متغیر ارجاع گرفت."
+    "implementation": "استنادهای هدفمند به مبانی جریان، حرکت ذره، تقریب بیش‌میرا، مشتق‌گیری خودکار، اعمال قیود و یادگیری از مسیر در فصل روش افزوده شد؛ Adam و L-BFGS دو منبع اصلی تازه دارند و فصل نتایج نیز به مطالعهٔ جریان با ورودی متغیر ارجاع گرفت.",
+    "deferred_reason": ""
   },
   {
     "id": "F63.2",
@@ -8788,7 +8829,8 @@
     },
     "checkmark": "✅",
     "completed": true,
-    "implementation": "بند معرفی عمومی جریان به هندسه، شرایط مرزی و مجهول‌بودن ورودی محدود شد؛ جزئیات پروفایل در بخش تخصصی حفظ شد."
+    "implementation": "بند معرفی عمومی جریان به هندسه، شرایط مرزی و مجهول‌بودن ورودی محدود شد؛ جزئیات پروفایل در بخش تخصصی حفظ شد.",
+    "deferred_reason": ""
   },
   {
     "id": "F64.1",
@@ -8826,7 +8868,8 @@
     },
     "checkmark": "✅",
     "completed": true,
-    "implementation": "تعبیر به‌صورت تحلیلی تجویز می‌شود از بند معرفی عمومی حذف شد؛ کاربردهای ضروری تحلیلی در اعتبارسنجی و انتگرال زمانی حفظ شدند."
+    "implementation": "تعبیر به‌صورت تحلیلی تجویز می‌شود از بند معرفی عمومی حذف شد؛ کاربردهای ضروری تحلیلی در اعتبارسنجی و انتگرال زمانی حفظ شدند.",
+    "deferred_reason": ""
   },
   {
     "id": "F64.2",
@@ -8863,7 +8906,8 @@
     },
     "checkmark": "✅",
     "completed": true,
-    "implementation": "وابستگی درگ به سرعت لغزش و نبود جملهٔ منبع حرکت ذره در معادلات جریان جایگزین عبارت کوپل یک‌طرفه شد."
+    "implementation": "وابستگی درگ به سرعت لغزش و نبود جملهٔ منبع حرکت ذره در معادلات جریان جایگزین عبارت کوپل یک‌طرفه شد.",
+    "deferred_reason": ""
   },
   {
     "id": "F65.1",
@@ -8900,7 +8944,8 @@
     },
     "checkmark": "✅",
     "completed": true,
-    "implementation": "شرط کوچک‌بودن زمان آرامش نسبت به زمان تغییر نیرو و جریان و استناد مستقیم به Furlani2006Transport کنار تعریف بیش‌میرا افزوده شد."
+    "implementation": "شرط کوچک‌بودن زمان آرامش نسبت به زمان تغییر نیرو و جریان و استناد مستقیم به Furlani2006Transport کنار تعریف بیش‌میرا افزوده شد.",
+    "deferred_reason": ""
   },
   {
     "id": "F66.1",
@@ -8937,7 +8982,8 @@
     },
     "checkmark": "✅",
     "completed": true,
-    "implementation": "جملهٔ مشخص‌شده حذف شد؛ رابطهٔ بی‌بعد جریان و حرکت ذره و تمام مقادیر مدل حفظ شدند."
+    "implementation": "جملهٔ مشخص‌شده حذف شد؛ رابطهٔ بی‌بعد جریان و حرکت ذره و تمام مقادیر مدل حفظ شدند.",
+    "deferred_reason": ""
   },
   {
     "id": "F66.2",
@@ -8974,7 +9020,8 @@
     },
     "checkmark": "✅",
     "completed": true,
-    "implementation": "شماتیک مسیر بازترسیم شد؛ فاصلهٔ برچسب‌ها، فرمول، پیکان‌ها و کادرها در تصویر و اندازهٔ چاپ کنترل می‌شود."
+    "implementation": "شماتیک مسیر بازترسیم شد؛ فاصلهٔ برچسب‌ها، فرمول، پیکان‌ها و کادرها در تصویر و اندازهٔ چاپ کنترل شدند.",
+    "deferred_reason": ""
   },
   {
     "id": "F67.1",
@@ -9011,7 +9058,8 @@
     },
     "checkmark": "✅",
     "completed": true,
-    "implementation": "پنج بازهٔ جدول با رقم لاتین و جداکنندهٔ اعشاری نقطه نمایش داده می‌شوند؛ مقدار بازه‌ها تغییر نکرده است."
+    "implementation": "پنج بازهٔ جدول با رقم لاتین و جداکنندهٔ اعشاری نقطه نمایش داده می‌شوند؛ مقدار بازه‌ها تغییر نکرده است.",
+    "deferred_reason": ""
   },
   {
     "id": "F68.1",
@@ -9022,11 +9070,11 @@
     "old_pdf_page": 68,
     "source_file": "متن با نکات نیاز به تغییر.pdf",
     "action_id": "A16",
-    "status": "باقی‌مانده",
+    "status": "اصلاح شد",
     "interpretation": "سن پرواز در تعریف، نامزدسازی و پالایش وجود دارد؛ مدت حرکت یا زمان پرواز به‌صورت یکسان در متن و عنوان‌های مرتبط به‌کار رود.",
     "current_file": "chapters/theory.tex",
     "current_line_start": 211,
-    "current_line_end": 268,
+    "current_line_end": 264,
     "current_printed_pages": [
       "32–33",
       "64",
@@ -9059,9 +9107,10 @@
         "81"
       ]
     },
-    "checkmark": "❌",
-    "completed": false,
-    "implementation": ""
+    "checkmark": "✅",
+    "completed": true,
+    "implementation": "سن پرواز در فصل مرور، روش و نتایج با مدت حرکت جایگزین شد و عبارت‌های وابسته از نظر دستور زبان هماهنگ شدند؛ نماد a_i و مقدارهای عددی آن تغییر نکردند.",
+    "deferred_reason": ""
   },
   {
     "id": "F68.2",
@@ -9072,7 +9121,7 @@
     "old_pdf_page": 68,
     "source_file": "متن با نکات نیاز به تغییر.pdf",
     "action_id": "A17",
-    "status": "باقی‌مانده",
+    "status": "اصلاح شد",
     "interpretation": "عنوان و توضیح ساعت مشترک هنوز هستند؛ زمان مشترک در سراسر متن مرتبط استفاده شود. برچسب داخلی LaTeX نیازی به تغییر ندارد.",
     "current_file": "chapters/theory.tex",
     "current_line_start": 211,
@@ -9105,9 +9154,10 @@
         "81"
       ]
     },
-    "checkmark": "❌",
-    "completed": false,
-    "implementation": ""
+    "checkmark": "✅",
+    "completed": true,
+    "implementation": "ساعت مشترک، ساعت اندازه‌گیری و ساعت مشاهده در متن فعال به زمان مشترک، زمان اندازه‌گیری و زمان مشاهده تبدیل شدند؛ عنوان، کپشن و فهرست‌ها نیز هماهنگ می‌شوند.",
+    "deferred_reason": ""
   },
   {
     "id": "F68.3",
@@ -9118,11 +9168,11 @@
     "old_pdf_page": 68,
     "source_file": "متن با نکات نیاز به تغییر.pdf",
     "action_id": "A16",
-    "status": "باقی‌مانده",
+    "status": "اصلاح شد",
     "interpretation": "سن پرواز در تعریف، نامزدسازی و پالایش وجود دارد؛ مدت حرکت یا زمان پرواز به‌صورت یکسان در متن و عنوان‌های مرتبط به‌کار رود.",
     "current_file": "chapters/theory.tex",
     "current_line_start": 211,
-    "current_line_end": 268,
+    "current_line_end": 264,
     "current_printed_pages": [
       "32–33",
       "64",
@@ -9155,9 +9205,10 @@
         "81"
       ]
     },
-    "checkmark": "❌",
-    "completed": false,
-    "implementation": ""
+    "checkmark": "✅",
+    "completed": true,
+    "implementation": "سن پرواز در فصل مرور، روش و نتایج با مدت حرکت جایگزین شد و عبارت‌های وابسته از نظر دستور زبان هماهنگ شدند؛ نماد a_i و مقدارهای عددی آن تغییر نکردند.",
+    "deferred_reason": ""
   },
   {
     "id": "F68.4",
@@ -9168,11 +9219,11 @@
     "old_pdf_page": 68,
     "source_file": "متن با نکات نیاز به تغییر.pdf",
     "action_id": "A18",
-    "status": "باقی‌مانده با وابستگی علمی",
+    "status": "اصلاح شد",
     "interpretation": "جملهٔ نیروی تماس و برهم‌کنش ذرات محاسبه نمی‌شود هنوز هست. درخواست حذف این جمله ثبت شد؛ توضیح مدل ذره و معنای کنترل فاصله باید در محل دیگری روشن بماند.",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 266,
-    "current_line_end": 270,
+    "current_line_start": 262,
+    "current_line_end": 266,
     "current_printed_pages": [
       "33"
     ],
@@ -9192,9 +9243,10 @@
         "46"
       ]
     },
-    "checkmark": "❌",
-    "completed": false,
-    "implementation": ""
+    "checkmark": "✅",
+    "completed": true,
+    "implementation": "جملهٔ مشخص‌شده از بخش انتخاب برنامه حذف شد. معادلات حرکت، وابستگی درگ به سرعت لغزش و تعریف قید هندسی فاصله محفوظ‌اند؛ مدل تماس تازه‌ای معرفی نشده است.",
+    "deferred_reason": ""
   },
   {
     "id": "F73.1",
@@ -9208,8 +9260,8 @@
     "status": "قبلاً انجام شده",
     "interpretation": "وزن فعلی ۳۱۴۰۰۰ است؛ ۹۴۰۰۰ صریحاً پایهٔ مقایسهٔ تاریخی معرفی شده است. این درخواست به‌معنی بازگرداندن وزن قدیمی نیست. حذف شرح تاریخی درخواست جداگانهٔ C76.2 است.",
     "current_file": "chapters/theory.tex",
-    "current_line_start": 468,
-    "current_line_end": 473,
+    "current_line_start": 463,
+    "current_line_end": 468,
     "current_printed_pages": [
       "39"
     ],
@@ -9231,6 +9283,7 @@
     },
     "checkmark": "✅",
     "completed": true,
-    "implementation": ""
+    "implementation": "",
+    "deferred_reason": ""
   }
 ]
