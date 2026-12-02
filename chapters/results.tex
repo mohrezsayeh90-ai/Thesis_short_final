@@ -256,109 +256,6 @@ $v_y^*$ & $7.197\times10^{-11}$ & $2.793\times10^{-10}$ & $2.847\times10^{-10}$ 
 اعداد مطالعهٔ پایه و نمونه‌های کم‌تراکم اردک جدا از این آزمون تکمیلی نگه داشته شده‌اند.
 
 \FloatBarrier
-\زیرقسمت{مقایسهٔ رهاسازی ثابت و آزاد در هدف استادیومی}
-\label{sec:results-formation-dense}
-
-برای مقایسهٔ چیدمان‌های رهاسازی، یک هدف مشترک ۴۸ ذره‌ای انتخاب شد.
-شش پرتابگر ثابت و حالت مکان آزاد با همان نقاط مقایسه شدند.
-در هر سه اجرای جست‌وجو، برنامه‌های هر دو حالت پذیرفته شدند.
-شکل~\ref{fig:results-formation-dense} وضعیت انتهایی و برنامهٔ رهاسازی اجرای اول جست‌وجو را نشان می‌دهد.
-مراکز در هر دو حالت، به نقاط هدف نزدیک شدند.
-مکان‌ها و زمان‌های رهاسازی دو برنامه متفاوت بودند.
-حاشیهٔ فاصلهٔ هر دو برنامه نسبت به حد پذیرش مثبت بود.
-مقادیر دقیق در جدول~\ref{tab:results-formation-dense} آمده‌اند.
-
-\begin{figure}[htbp]
-\centering
-\includegraphics[width=\linewidth,height=.75\textheight,keepaspectratio]{figs/parametric_particle_pinn/F02_matched_density.pdf}
-\caption{بازپخش و زمان‌بندی رهاسازی ثابت و آزاد برای هدف مشترک ۴۸ ذره‌ای.}
-\label{fig:results-formation-dense}
-\end{figure}
-
-\begin{table}[htbp]
-\centering
-\small
-\caption{مقایسهٔ بی‌بعد برنامه‌های اجرای اول جست‌وجو برای هدف مشترک ۴۸ ذره‌ای.}
-\label{tab:results-formation-dense}
-\begin{tabular}{lccccc}
-\hline
-حالت & $T^*$ & $E_{\mathrm{RMS}}^*$ & $E_{\max}^*$ & $d_{\min}^*$ & $\Delta d^*$\\
-\hline
-ثابت & $2.3232$ & $6.594\times10^{-9}$ & $1.428\times10^{-8}$ & $0.026505$ & $5.0513\times10^{-4}$\\
-آزاد & $2.9307$ & $6.163\times10^{-9}$ & $1.514\times10^{-8}$ & $0.026289$ & $2.8852\times10^{-4}$\\
-\hline
-\end{tabular}
-\end{table}
-
-\زیرقسمت{اثر جریمهٔ فاصله در تخصیص رهاسازی}
-\label{sec:results-formation-clearance}
-
-برای هدفی ۱۸ ذره‌ای، جریمهٔ فاصله در امتیاز تخصیص تغییر کرد.
-مختصات هدف، چیدمان پرتابگرها و بودجهٔ جست‌وجو یکسان ماندند.
-\ReviewConcern{\ReviewGold{طراحی بدون جریمهٔ فاصله، در هیچ‌یک از سه اجرا پذیرفته نشد.}}
-با فعال‌کردن جریمه، هر سه برنامه پذیرفته شدند.
-در دو نمونهٔ اجرای اول جست‌وجو، همهٔ ذرات به زمان هدف رسیدند.
-بیشینهٔ خطای انتهایی هر دو نمونه، کمتر از $1.4\times10^{-8}$ بود.
-\ReviewConcern{\ReviewGold{بااین‌حال، دو ذره در برنامهٔ بدون جریمه هم‌پوشانی داشتند.}}
-\ReviewConcern{\ReviewGold{کمینهٔ فاصلهٔ جفت ۵ و ۶ در زمان $s^*=0.747$ صفر بود.}}
-در برنامهٔ دیگر، کمینهٔ فاصلهٔ جفت ۸ و ۱۴ برابر $0.0264715$ بود.
-شکل~\ref{fig:results-formation-clearance} فاصلهٔ جفت بحرانی هر برنامه را نشان می‌دهد.
-\ReviewConcern{تصویر زمان هدف به‌تنهایی، رعایت فاصله در طول حرکت را تأیید نمی‌کند.}
-
-\begin{figure}[htbp]
-\centering
-\includegraphics[width=\linewidth,height=.77\textheight,keepaspectratio]{figs/parametric_particle_pinn/F07_clearance_ablation.pdf}
-\caption[اثر جریمهٔ فاصله بر زمان‌بندی و کمینهٔ فاصلهٔ جفت‌های بحرانی.]{\ReviewConcern{\ReviewGold{اثر جریمهٔ فاصله بر زمان‌بندی و کمینهٔ فاصلهٔ جفت‌های بحرانی.}}}
-\label{fig:results-formation-clearance}
-\end{figure}
-
-\زیرقسمت{اثر تعداد ذرات، چیدمان و ظرفیت}
-\label{sec:results-formation-launcher-count}
-
-\ReviewConcern{\ReviewGold{از ۱۶۷ حالت برنامه‌ریزی‌شده، سه حالت در پیش‌بررسی ظرفیت رد شدند.}}
-\ReviewConcern{از ۱۶۴ برنامهٔ اجراشده، ۱۳۲ برنامه پذیرفته شدند.}
-\ReviewConcern{\ReviewGold{۳۲ برنامه نیز در بازپخش رد شدند.}}
-شکل~\ref{fig:results-formation-launcher-count} تعداد قبولی و حاشیهٔ فاصلهٔ اجراها را نشان می‌دهد.
-برای هر ترکیب اندازه و نوع رهاسازی، سه اجرا بررسی شد.
-جدول~\ref{tab:results-formation-size} نتایج هدف استادیومی را جمع‌بندی می‌کند.
-در مجموعهٔ استادیومی جدول~\ref{tab:results-formation-size}، بزرگ‌ترین آرایش پذیرفته‌شده ۷۲ ذره با رهاسازی آزاد داشت.
-هر شش اجرای صدذره‌ای در زمان هدف کامل شدند.
-\ReviewConcern{\ReviewGold{کمینهٔ فاصله در هر شش اجرا کمتر از قطر ذره بود.}}
-این نتیجه به تنظیمات و بودجهٔ جست‌وجوی همین اجراها مربوط است.
-
-\begin{table}[htbp]
-\centering
-\caption[تعداد برنامه‌های پذیرفته‌شده از سه اجرا برای هر هدف استادیومی.]{\ReviewGold{تعداد برنامه‌های پذیرفته‌شده از سه اجرا برای هر هدف استادیومی.}}
-\label{tab:results-formation-size}
-\begin{tabular}{ccc}
-\hline
-تعداد ذرات & شش پرتابگر ثابت & رهاسازی آزاد \\
-\hline
-$24$ & \ReviewConcern{$2/3$} & \ReviewConcern{$2/3$}\\
-$48$ & $3/3$ & $3/3$\\
-$72$ & \ReviewConcern{$0/3$} & \ReviewConcern{$2/3$}\\
-$100$ & \ReviewConcern{$0/3$} & \ReviewConcern{$0/3$}\\
-\hline
-\end{tabular}
-\end{table}
-
-در آزمون چیدمان، هدف ۲۴ ذره‌ای ثابت نگه داشته شد.
-چیدمان‌های هم‌فاصله و تودرتو برای تعدادهای متفاوت پرتابگر بررسی شدند.
-رهاسازی آزاد جداگانه گزارش شد.
-در آزمون ظرفیت، شش پرتابگر و ۲۴ نقطهٔ هدف ثابت بودند.
-\ReviewConcern{\ReviewGold{ظرفیت سه، تنها ۱۸ جایگاه فراهم کرد.}}
-\ReviewConcern{\ReviewGold{هر سه حالت ظرفیت سه، پیش از جست‌وجو کنار گذاشته شدند.}}
-\ReviewConcern{\ReviewGold{با ظرفیت چهار، یک اجرا پذیرفته شد.}}
-\ReviewConcern{\ReviewGold{در ظرفیت شش و نامحدود، به‌ترتیب سه و دو اجرا پذیرفته شدند.}}
-همهٔ نسبت‌های قبولی به اجراهای دارای جست‌وجو مربوط‌اند.
-
-\begin{figure}[htbp]
-\centering
-\includegraphics[width=\linewidth,height=.77\textheight,keepaspectratio]{figs/parametric_particle_pinn/F03_formation_sweeps.pdf}
-\caption[تعداد قبولی و حاشیهٔ فاصله در آزمون اندازه، چیدمان و ظرفیت.]{\ReviewConcern{\ReviewGold{تعداد قبولی و حاشیهٔ فاصله در آزمون اندازه، چیدمان و ظرفیت.}}}
-\label{fig:results-formation-launcher-count}
-\end{figure}
-
 \clearpage
 
 \قسمت{نتایج پیش‌بینی مستقیم با شبکهٔ عملگر عمیق}
@@ -454,14 +351,14 @@ $10$ & چهارنوسانی & $30$ & $2.321\%$ & \TransverseRevision{$1.3728$} &
 \caption{نمونهٔ تکمیلی ورودی مرکز تخت در رینولدز $70$: میدان مرجع اجزای محدود، پیش‌بینی عملگر ثابت گام $314000$ و اختلاف آن‌ها. خطای نسبی بردار سرعت $1.956\%$ و فشار $4.512\%$ است.}
 \label{fig:results-forward-flat70}
 \end{figure}
-این نمونهٔ تکمیلی به مقایسهٔ مستقیم میدان با ورودی معلوم تعلق دارد. خطای آن از خطای بازسازی وارون پروفایل متمایز است.
+\TransverseRevisionParagraph{این مقایسه، میدان جریان را برای ورودی معلوم ارزیابی می‌کند.}
 
-شکل~\ref{fig:inlet-field-error-hist} فراوانی خطا را در هزار نقطهٔ تصادفی از همین ورودی مرکز تخت نشان می‌دهد. خطای مطلق $u$ بر بیشینهٔ اندازهٔ سرعت مرجع و خطای $v$ بر سرعت متوسط ورودی تقسیم شد. مقیاس فشار، بیشینهٔ قدرمطلق فشار مرجع است.
+\TransverseRevisionParagraph{شکل~\ref{fig:inlet-field-error-hist} فراوانی خطا را در هزار نقطهٔ تصادفی نشان می‌دهد.} خطای مطلق $u$ بر بیشینهٔ اندازهٔ سرعت مرجع و خطای $v$ بر سرعت متوسط ورودی تقسیم شد. مقیاس فشار، بیشینهٔ قدرمطلق فشار مرجع است.
 
 \begin{figure}[!htbp]
 \centering
 \includegraphics[width=0.95\linewidth]{figs/five_error_charts/01_inlet.pdf}
-\caption{فراوانی خطای نقطه‌ای $u$، $v$ و $p$ نسبت به اجزای محدود برای ورودی مرکز تخت در رینولدز $70$.}
+\caption{\color{red}فراوانی خطای نرمال‌شدهٔ $u$، $v$ و $p$ نسبت به اجزای محدود در هزار نقطهٔ تصادفی.}
 \label{fig:inlet-field-error-hist}
 \end{figure}
 \begin{landscape}
@@ -583,16 +480,16 @@ $12$ & تحریک با اختلاف فاز & $-0.25$ & $-1.50$ & $2.40$ & $0.957
 
 خطای گزارش‌شده، اثر نمونه‌برداری، تقریب شبکه و اتصال پنجره‌ها را شامل می‌شود.
 این مقایسه به معادلهٔ بیش‌میرا و دو منبع ثابت مربوط است.
-حرکت براونی، گرانش و گذرای اینرسی در هر دو پاسخ حذف شدند.
+حرکت براونی، گرانش، گذرای اینرسی و تصحیح درگ نزدیک دیواره در هر دو پاسخ حذف شدند.
 دامنهٔ تحریک در حالت‌های بررسی‌شده از قید بخش~\ref{sec:forward-magnetic-operator} پیروی کرد.
 
 
-شکل~\ref{fig:magnetic-path-error-hist} هزار نمونهٔ زمانی از چهار تحریک منتخب را با حل عددی مستقل مقایسه می‌کند. اندازهٔ اختلاف مکان بی‌بعد بر بیشینهٔ اندازهٔ مکان مرجع در همان تحریک تقسیم شد.
+\TransverseRevisionParagraph{شکل~\ref{fig:magnetic-path-error-hist} فراوانی خطای مکان ذره را در هزار نمونهٔ زمانی تصادفی نشان می‌دهد.} اندازهٔ اختلاف مکان بی‌بعد بر بیشینهٔ اندازهٔ مکان مرجع در همان تحریک تقسیم شد.
 
 \begin{figure}[!htbp]
 \centering
 \includegraphics[width=0.95\linewidth]{figs/five_error_charts/04_magnetic_paths.pdf}
-\caption{فراوانی خطای نرمال‌شدهٔ مکان ذره برای پالس گاوسی، تغییر منبع، فرکانس متغیر دو منبع و تحریک متناوب خارج از محور.}
+\caption{\color{red}فراوانی خطای نرمال‌شدهٔ مکان ذره نسبت به حل عددی مستقل در هزار نمونهٔ زمانی تصادفی.}
 \label{fig:magnetic-path-error-hist}
 \end{figure}
 \clearpage

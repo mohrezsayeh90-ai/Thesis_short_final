@@ -1,12 +1,14 @@
 {
-  "batch": "A26–A32",
+  "batch": "A33–A42",
   "completed_in_batch": [
-    "A27",
-    "A28",
-    "A29",
-    "A30",
-    "A31",
-    "A32"
+    "A33",
+    "A34",
+    "A35",
+    "A36",
+    "A37",
+    "A40",
+    "A41",
+    "A42"
   ],
   "advisor_role_user_confirmed": "استاد مشاور",
   "items": [
@@ -268,82 +270,82 @@
     },
     {
       "id": "A33",
-      "completed": false,
-      "checkmark": "❌",
-      "status": "باقی‌مانده با وابستگی علمی",
-      "implementation": "",
+      "completed": true,
+      "checkmark": "✅",
+      "status": "اصلاح شد",
+      "implementation": "دو جملهٔ مشخص‌شده از شرح عملگر مغناطیسی حذف شدند. شرط اعتبار بیش‌میرایی در تعریف عمومی مدل و کوچک‌بودن زمان آرامش حفظ شد؛ اثرهای لحاظ‌نشده در بخش مقایسهٔ پاسخ‌ها روشن مانده‌اند.",
       "deferred_reason": ""
     },
     {
       "id": "A34",
-      "completed": false,
-      "checkmark": "❌",
-      "status": "باقی‌مانده با ارجاع‌های وابسته",
-      "implementation": "",
+      "completed": true,
+      "checkmark": "✅",
+      "status": "اصلاح شد",
+      "implementation": "شرح مفصل اسپلاین‌ها و رابطهٔ تعریف دیواره‌ها از متن اصلی کوتاه شدند. b و h مستقیم به‌عنوان دیوارهٔ پایین و بالا تعریف و c و g با رابطه‌های کوتاه معادل معرفی شدند؛ تعریف کامل در یادداشت فنی محفوظ است.",
       "deferred_reason": ""
     },
     {
       "id": "A35",
-      "completed": false,
-      "checkmark": "❌",
-      "status": "باقی‌مانده با وابستگی علمی",
-      "implementation": "",
+      "completed": true,
+      "checkmark": "✅",
+      "status": "اصلاح شد",
+      "implementation": "حدود عرض، انحراف و شیب از بند اصلی حذف و با پیوند به یادداشت خانوادهٔ هندسی ثبت شدند. حدود واقعی آموزش و آزمون و ضرایب مقیاس‌بندی ویژگی‌ها تغییر نکردند.",
       "deferred_reason": ""
     },
     {
       "id": "A36",
-      "completed": false,
-      "checkmark": "❌",
-      "status": "بخشی انجام شده",
-      "implementation": "",
+      "completed": true,
+      "checkmark": "✅",
+      "status": "اصلاح شد",
+      "implementation": "شرح آموزش دیواره به بازهٔ اجرای نهایی، اندازهٔ نمونه‌برداری، بهینه‌ساز SOAP و نوع برنامهٔ نرخ یادگیری فشرده شد؛ جزئیات دقیق و نمودار آموزش در بایگانی موجود محفوظ‌اند.",
       "deferred_reason": ""
     },
     {
       "id": "A37",
-      "completed": false,
-      "checkmark": "❌",
-      "status": "باقی‌مانده با وابستگی علمی",
-      "implementation": "",
+      "completed": true,
+      "checkmark": "✅",
+      "status": "اصلاح شد",
+      "implementation": "جملهٔ مشخص‌شده دربارهٔ مرجع‌های رزروشده حذف شد؛ به‌جای آن دامنهٔ گزارش به مجموعه‌های معرفی‌شده در نتایج محدود شد، بدون ادعای اجرای آزمون مستقلِ تازه.",
       "deferred_reason": ""
     },
     {
       "id": "A38",
       "completed": false,
       "checkmark": "❌",
-      "status": "به اولویت بعد موکول شده",
+      "status": "برای مرحلهٔ آخر — اعتبارسنجی عددی FEM",
       "implementation": "",
-      "deferred_reason": ""
+      "deferred_reason": "این مورد به ممیزی حل‌گر، آزمون مرجع و احتمالاً حل عددی و بررسی همگرایی نیاز دارد؛ مطابق دستور فعلی، کار محاسباتی طولانی به مرحلهٔ آخر موکول شد. اعتبارسنجی شبکهٔ مسیر، جای اعتبارسنجی مستقل حل‌گر FEM نیست."
     },
     {
       "id": "A39",
       "completed": true,
       "checkmark": "✅",
       "status": "در این گزارش انجام شد",
-      "implementation": "",
+      "implementation": "گزارش همچنان برای موارد کامل‌شده ✅ و برای کارهای کامل‌نشده، از جمله کارهای موکول‌شده، ❌ دارد.",
       "deferred_reason": ""
     },
     {
       "id": "A40",
-      "completed": false,
-      "checkmark": "❌",
-      "status": "باقی‌مانده با حذف ارجاع‌های وابسته",
-      "implementation": "",
+      "completed": true,
+      "checkmark": "✅",
+      "status": "اصلاح شد",
+      "implementation": "سه زیربخش مقایسهٔ رهاسازی ثابت و آزاد، جریمهٔ فاصله و تعداد/ظرفیت از نتایج حذف شدند. هشت برچسب مربوط به بخش، شکل و جدول حذف و اشارهٔ وابسته به آرایش استادیومی ۷۲ذره‌ای در نتیجه‌گیری نیز برداشته شد. داده‌های بایگانی پاک نشدند.",
       "deferred_reason": ""
     },
     {
       "id": "A41",
-      "completed": false,
-      "checkmark": "❌",
-      "status": "باقی‌مانده",
-      "implementation": "",
+      "completed": true,
+      "checkmark": "✅",
+      "status": "اصلاح شد",
+      "implementation": "شرح و کپشن هیستوگرام ورودی بر هزار نقطهٔ تصادفی متمرکز شدند؛ قید مرکز تخت و Re=70 از همان شرح و کپشن برداشته شد. منشأ شرایط منتخب در مستند نمونه‌برداری و پیوند بخش معیارها محفوظ است.",
       "deferred_reason": ""
     },
     {
       "id": "A42",
-      "completed": false,
-      "checkmark": "❌",
-      "status": "باقی‌مانده",
-      "implementation": "",
+      "completed": true,
+      "checkmark": "✅",
+      "status": "اصلاح شد",
+      "implementation": "شرح و کپشن هیستوگرام مغناطیس صریحاً هزار نمونهٔ زمانی تصادفی را گزارش می‌کنند؛ نام چهار تحریک از کپشن برداشته شد. مخزن نمونه‌ها و روش انتخاب بدون تکرار در مستند همراه محفوظ‌اند.",
       "deferred_reason": ""
     },
     {
@@ -379,7 +381,7 @@
       "deferred_reason": ""
     }
   ],
-  "current_thesis_pages": 142,
+  "current_thesis_pages": 139,
   "history": [
     {
       "batch": "A01–A15",
@@ -435,7 +437,28 @@
         "A26"
       ],
       "deferred": []
+    },
+    {
+      "batch": "A33–A42",
+      "newly_completed": [
+        "A33",
+        "A34",
+        "A35",
+        "A36",
+        "A37",
+        "A40",
+        "A41",
+        "A42"
+      ],
+      "previously_complete": [
+        "A39"
+      ],
+      "deferred": [
+        "A38"
+      ]
     }
   ],
-  "deferred_in_batch": []
+  "deferred_in_batch": [
+    "A38"
+  ]
 }
