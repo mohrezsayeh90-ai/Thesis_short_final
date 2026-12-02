@@ -93,8 +93,8 @@ X=\frac{x}{R_v},\qquad Z=\frac{z}{d},\qquad
 \TransverseRevisionParagraph{در آزمون سیلندر، کانال $2.2\times0.41$، قطر $D=0.1$، مرکز $(0.2,0.2)$، گرانروی سینماتیکی $0.001$ و عدد رینولدز $20$ بر پایهٔ قطر و سرعت میانگین $0.2$ بودند. اختلاف فشار در نقاط $(0.15,0.2)$ و $(0.25,0.2)$ سنجیده شد. شبکه از $1276$ به $3216$ و $8144$ مثلث ریز شد؛ جدول~\ref{tab:fem-dfg-validation} نتیجهٔ ریزترین شبکه و شکل~\ref{fig:fem-benchmark-convergence} تطابق پوازوی و کاهش اختلاف آزمون سیلندر را نشان می‌دهند. این مقایسه، آزمون حل‌گر اجزای محدود است و به‌تنهایی اعتبار شبکهٔ عملگر را تعیین نمی‌کند.}
 
 \begin{table}[!ht]
-\centering\small\color{red}
-\caption{\color{red}مقایسهٔ حل اجزای محدود و مقادیر مرجع آزمون سیلندر در ریزترین شبکه.}
+\centering\small
+\caption{مقایسهٔ حل اجزای محدود و مقادیر مرجع آزمون سیلندر در ریزترین شبکه.}
 \label{tab:fem-dfg-validation}
 \begin{tabular}{lccc}
 \hline
@@ -110,7 +110,7 @@ X=\frac{x}{R_v},\qquad Z=\frac{z}{d},\qquad
 \begin{figure}[!ht]
 \centering
 \includegraphics[width=.99\linewidth]{validation/fem_benchmarks/figures/thesis_validation_panel.pdf}
-\caption[مقایسهٔ پوازوی با پاسخ تحلیلی و مطالعهٔ شبکهٔ آزمون سیلندر.]{\color{red}الف و ب: مقایسهٔ سرعت و فشار پوازوی با پاسخ تحلیلی؛ خطای نزدیک دقت ماشین، نرخ همگرایی مکانی معناداری ندارد. ج: کاهش اختلاف درگ، لیفت و اختلاف فشار با مقادیر مرجع شفر و تورک در سه شبکه.}
+\caption[مقایسهٔ پوازوی با پاسخ تحلیلی و مطالعهٔ شبکهٔ آزمون سیلندر.]{الف و ب: مقایسهٔ سرعت و فشار پوازوی با پاسخ تحلیلی؛ خطای نزدیک دقت ماشین، نرخ همگرایی مکانی معناداری ندارد. ج: کاهش اختلاف درگ، لیفت و اختلاف فشار با مقادیر مرجع شفر و تورک در سه شبکه.}
 \label{fig:fem-benchmark-convergence}
 \end{figure}
 \FloatBarrier
@@ -234,7 +234,7 @@ $v_y^*$ & $7.197\times10^{-11}$ & $2.793\times10^{-10}$ & $2.847\times10^{-10}$ 
 
 همان شبکهٔ مسیر پارامتریکِ اعتبارسنجی‌شده، بدون تغییر وزن‌ها، برای طراحی این برنامه‌ها به‌کار رفت.
 مکان رهاسازی روی دو دیواره آزاد بود و مکان، سرعت اولیه و زمان رهاسازی برای هر ذره تعیین شد.
-ابتدا سن‌های پرواز و سرعت‌های محوری مجاز بررسی شدند.
+ابتدا مدت‌های حرکت و سرعت‌های محوری مجاز بررسی شدند.
 برای هر انتخاب، سرعت عرضی و مکان رهاسازی از نگاشت انتهایی آموخته‌شده محاسبه شد تا مرکز ذره در زمان مشترک $T^*$ به نقطهٔ هدف برسد،
 سپس تخصیص مسیرها با درنظرگرفتن فاصلهٔ هم‌زمان ذرات انجام شد.
 در نمونه‌هایی که به بهبود فاصله نیاز داشتند، مدت حرکت و سرعت محوری به‌صورت پیوسته اصلاح شدند؛ در این اصلاح، نقطهٔ هدف ثابت ماند.
@@ -306,7 +306,7 @@ $v_y^*$ & $7.197\times10^{-11}$ & $2.793\times10^{-10}$ & $2.847\times10^{-10}$ 
 \TransverseRevisionParagraph{این تفکیک آموزش فیزیکی از مقایسه با میدان مرجع، در مطالعات عملگر جریان با ورودی متغیر نیز به‌کار می‌رود~\cite{Onishi2026FlowConditions}.}
 چهار مرجع تکرارشونده برای ارزیابی مدل در طول آموزش به‌کار رفتند.
 
-{\color{red}
+{
 شکل~\ref{fig:training-inlet-final} روند تابع هزینهٔ آموزش عملگر پروفایل ورودی را از گام $1$ تا وزن نهایی گام $314000$ نشان می‌دهد.
 خط پررنگ روند هموار و نمایش کم‌رنگ تغییرات تابع هزینه را نشان می‌دهد.
 تابع هزینهٔ آموزش با درصد خطای میدان در مقایسه با اجزای محدود یکسان نیست.
@@ -314,7 +314,7 @@ $v_y^*$ & $7.197\times10^{-11}$ & $2.793\times10^{-10}$ & $2.847\times10^{-10}$ 
 \begin{figure}[!htbp]
 \centering
 \includegraphics[width=0.98\linewidth]{figs/training_curves/02_variable_inlet.pdf}
-\caption[روند آموزش عملگر پروفایل ورودی تا گام نهایی.]{\color{red}روند آموزش عملگر پروفایل ورودی از گام $1$ تا $314000$. خط پررنگ: روند هموار؛ نمایش کم‌رنگ: تغییرات تابع هزینه.}
+\caption[روند آموزش عملگر پروفایل ورودی تا گام نهایی.]{روند آموزش عملگر پروفایل ورودی از گام $1$ تا $314000$. خط پررنگ: روند هموار؛ نمایش کم‌رنگ: تغییرات تابع هزینه.}
 \label{fig:training-inlet-final}
 \end{figure}
 
@@ -402,17 +402,17 @@ $10$ & چهارنوسانی & $30$ & $2.321\%$ & \TransverseRevision{$1.3728$} &
 \begin{figure}[!htbp]
 \centering
 \includegraphics[width=0.95\linewidth]{figs/five_error_charts/01_inlet.pdf}
-\caption{\color{red}فراوانی خطای نرمال‌شدهٔ $u$، $v$ و $p$ نسبت به اجزای محدود در هزار نقطهٔ تصادفی.}
+\caption{فراوانی خطای نرمال‌شدهٔ $u$، $v$ و $p$ نسبت به اجزای محدود در هزار نقطهٔ تصادفی.}
 \label{fig:inlet-field-error-hist}
 \end{figure}
 \FloatBarrier
 
-شکل~\ref{fig:flow-path-error-hist} خطای مکان را در هزار زوج مسیر و زمان تصادفی نشان می‌دهد. {\color{red}مسیرهای متناظر با نمونه‌های تصادفی روی میدان شبکه و میدان اجزای محدود بازپخش شدند.} اندازهٔ اختلاف مکان بی‌بعد بر بیشینهٔ اندازهٔ مکان مرجع در همان حالت تقسیم شد.
+شکل~\ref{fig:flow-path-error-hist} خطای مکان را در هزار زوج مسیر و زمان تصادفی نشان می‌دهد. {مسیرهای متناظر با نمونه‌های تصادفی روی میدان شبکه و میدان اجزای محدود بازپخش شدند.} اندازهٔ اختلاف مکان بی‌بعد بر بیشینهٔ اندازهٔ مکان مرجع در همان حالت تقسیم شد.
 
 \begin{figure}[!htbp]
 \centering
 \includegraphics[width=0.95\linewidth]{figs/five_error_charts/03_flow_paths.pdf}
-\caption{\color{red}فراوانی خطای نرمال‌شدهٔ مکان ذره در هزار زوج مسیر و زمان تصادفی.}
+\caption{فراوانی خطای نرمال‌شدهٔ مکان ذره در هزار زوج مسیر و زمان تصادفی.}
 \label{fig:flow-path-error-hist}
 \end{figure}
 \FloatBarrier
@@ -430,14 +430,14 @@ $10$ & چهارنوسانی & $30$ & $2.321\%$ & \TransverseRevision{$1.3728$} &
 شبکه در هر ششره، نمونه‌های زمانی همان تحریک را دریافت کرد.
 بیشترین طول پنجرهٔ استنتاج در این مجموعه $0.0125$ بود.
 
-{\color{red}
+{
 شکل~\ref{fig:training-magnetic-final} تاریخچهٔ آموزش عملگر مغناطیسی دومنبعی را تا گام $24000$ نشان می‌دهد.
 افت اولیهٔ تابع هزینه با کاهش آهسته‌تر و نوسان‌های پایانی دنبال می‌شود؛ دقت مسیر جداگانه با حل عددی مرجع ارزیابی می‌شود.
 \par}
 \begin{figure}[!htbp]
 \centering
 \includegraphics[width=0.98\linewidth]{figs/training_curves/03_magnetic.pdf}
-\caption[روند آموزش عملگر مغناطیسی دومنبعی تا گام نهایی.]{\color{red}روند تابع هزینهٔ آموزش عملگر مغناطیسی از گام $1$ تا $24000$. خط پررنگ: روند هموار؛ خط کم‌رنگ: اتصال مقادیر ثبت‌شده.}
+\caption[روند آموزش عملگر مغناطیسی دومنبعی تا گام نهایی.]{روند تابع هزینهٔ آموزش عملگر مغناطیسی از گام $1$ تا $24000$. خط پررنگ: روند هموار؛ خط کم‌رنگ: اتصال مقادیر ثبت‌شده.}
 \label{fig:training-magnetic-final}
 \end{figure}
 
@@ -517,7 +517,7 @@ $12$ & تحریک با اختلاف فاز & $-0.25$ & $-1.50$ & $2.40$ & $0.957
 \begin{figure}[!htbp]
 \centering
 \includegraphics[width=0.95\linewidth]{figs/five_error_charts/04_magnetic_paths.pdf}
-\caption{\color{red}فراوانی خطای نرمال‌شدهٔ مکان ذره نسبت به حل عددی مستقل در هزار نمونهٔ زمانی تصادفی.}
+\caption{فراوانی خطای نرمال‌شدهٔ مکان ذره نسبت به حل عددی مستقل در هزار نمونهٔ زمانی تصادفی.}
 \label{fig:magnetic-path-error-hist}
 \end{figure}
 \FloatBarrier
@@ -530,14 +530,14 @@ $12$ & تحریک با اختلاف فاز & $-0.25$ & $-1.50$ & $2.40$ & $0.957
 وزن گام $442400$ در همهٔ مقایسه‌ها ثابت بود.
 این مجموعه شامل $19$ هندسهٔ ارزیابی اولیه و یک اسپلاین تصادفی تازه است.
 
-{\color{red}
+{
 شکل~\ref{fig:training-wall-final} مسیر آموزش منتهی به وزن نهایی عملگر دیواره را از گام $1$ تا $442400$ نشان می‌دهد.
 خط پررنگ روند هموار و نمایش کم‌رنگ تغییرات تابع هزینه را نشان می‌دهد.
 \par}
 \begin{figure}[!htbp]
 \centering
 \includegraphics[width=0.98\linewidth]{figs/training_curves/01_variable_wall.pdf}
-\caption[روند آموزش عملگر دیوارهٔ متغیر تا گام نهایی.]{\color{red}روند آموزش عملگر دیوارهٔ متغیر از گام $1$ تا $442400$. خط پررنگ: روند هموار؛ نمایش کم‌رنگ: تغییرات تابع هزینه.}
+\caption[روند آموزش عملگر دیوارهٔ متغیر تا گام نهایی.]{روند آموزش عملگر دیوارهٔ متغیر از گام $1$ تا $442400$. خط پررنگ: روند هموار؛ نمایش کم‌رنگ: تغییرات تابع هزینه.}
 \label{fig:training-wall-final}
 \end{figure}
 \TransverseRevisionParagraph{خطای بردار سرعت، سرعت محوری و فشار با نرم نسبی وزن‌دار روی نقاط مشترک محاسبه شد.}
@@ -574,7 +574,6 @@ $12$ & تحریک با اختلاف فاز & $-0.25$ & $-1.50$ & $2.40$ & $0.957
 \begin{table}[!ht]
 \centering
 \small
-\captionsetup{font={color=red}}
 \caption[خطای وزن‌دار میدان‌ها در پنج هندسهٔ منتخب برحسب درصد.]{خطای وزن‌دار میدان‌ها در پنج هندسهٔ منتخب برحسب درصد. ستون $E_{v,w}$ خطای نرمال‌شدهٔ سرعت عرضی است.}
 \label{tab:results-wall-selected-fields}
 \begin{tabular}{@{}lrrrr@{}}
@@ -644,7 +643,6 @@ $12$ & تحریک با اختلاف فاز & $-0.25$ & $-1.50$ & $2.40$ & $0.957
 
 \begin{table}[!ht]
 \centering
-\captionsetup{font={color=red}}
 \caption[میانه و بیشینهٔ خطای میدان‌ها برحسب درصد.]{میانه و بیشینهٔ خطای میدان‌ها برحسب درصد. معیار سرعت عرضی $E_{v,w}$ است.}
 \label{tab:results-wall-forward}
 \begin{tabular}{lrrrr}
@@ -664,7 +662,6 @@ $12$ & تحریک با اختلاف فاز & $-0.25$ & $-1.50$ & $2.40$ & $0.957
 \begin{figure}[!ht]
 \centering
 \includegraphics[width=0.96\linewidth]{figs/chapter4/wall-forward-errors-442400.pdf}
-\captionsetup{font={color=red}}
 \caption[خطای پیش‌بینی میدان در بیست هندسه نسبت به اجزای محدود.]{خطای پیش‌بینی میدان در بیست هندسه نسبت به اجزای محدود. پنل سرعت عرضی $E_{v,w}$ را نشان می‌دهد.
 لوزی‌ها هندسه‌های پرانحنا و خط‌چین میانهٔ مقادیر را نشان می‌دهند.}
 \label{fig:results-wall-forward-errors}
@@ -680,7 +677,7 @@ $12$ & تحریک با اختلاف فاز & $-0.25$ & $-1.50$ & $2.40$ & $0.957
 \begin{figure}[!htbp]
 \centering
 \includegraphics[width=0.95\linewidth]{figs/five_error_charts/02_wall.pdf}
-\caption{\color{red}فراوانی خطای نرمال‌شدهٔ $u$، $v$ و $p$ نسبت به اجزای محدود در هزار نقطهٔ تصادفی.}
+\caption{فراوانی خطای نرمال‌شدهٔ $u$، $v$ و $p$ نسبت به اجزای محدود در هزار نقطهٔ تصادفی.}
 \label{fig:wall-field-error-hist}
 \end{figure}
 \FloatBarrier
@@ -857,10 +854,9 @@ $E_2(f_{\mathrm{ref}}^*)$ & $E_2(\mathbf U_{\mathrm{ref}}^*)$ & $E_2(p_{\mathrm{
 \begin{table}[!htbp]
 \centering
 \small
-\captionsetup{font={color=red}}
 \caption{طرح تودرتوی رهاسازی عمودی در دو پوشش مکانی. همهٔ مقادیر بی‌بعدند.}
 \label{tab:untimed-release-design}
-\begingroup\color{red}
+\begingroup
 \begin{tabular}{@{}cccccc@{}}
 \hline
 \UntimedRevision{جفت} & \UntimedRevision{$(x_{0,\mathrm{lower}}^*,x_{0,\mathrm{upper}}^*)$} & \UntimedRevision{$y_{0,\mathrm{lower}}^*$ گسترده} & \UntimedRevision{$y_{0,\mathrm{lower}}^*$ متمرکز} & \UntimedRevision{$v_{y,0,\mathrm{lower}}^*$} & \UntimedRevision{$v_{y,0,\mathrm{upper}}^*$} \\
@@ -879,7 +875,6 @@ $E_2(f_{\mathrm{ref}}^*)$ & $E_2(\mathbf U_{\mathrm{ref}}^*)$ & $E_2(p_{\mathrm{
 \begin{figure}[!htbp]
 \centering
 \includegraphics[width=.96\linewidth,height=.70\textheight,keepaspectratio]{figs/untimed_extension/release_layouts.pdf}
-\captionsetup{font={color=red}}
 \caption{رهاسازی‌های گسترده و متمرکز و مسیرهای تمیز در ورودی ترکیبی. رنگ‌ها جفت‌های تودرتو را مشخص می‌کنند. خط‌چین‌ها مرز توقف مشاهده‌اند.}
 \label{fig:results-inverse-geometry-launches}
 \end{figure}
@@ -928,7 +923,6 @@ $E_2(f_{\mathrm{ref}}^*)$ & $E_2(\mathbf U_{\mathrm{ref}}^*)$ & $E_2(p_{\mathrm{
 \begin{figure}[!htbp]
 \centering
 \includegraphics[width=.96\linewidth,height=.70\textheight,keepaspectratio]{figs/untimed_extension/robust_eight_inlets.pdf}
-\captionsetup{font={color=red}}
 \caption{پروفایل‌های بازسازی‌شده با هشت ذره و پوشش متمرکز. هر سه تحقق نویز در همهٔ خانواده‌ها خطای ورودی زیر پنج درصد دارند. خط سیاه مرجع FEM و نوار رنگی دامنهٔ سه تحقق نویز است.}
 \label{fig:results-inverse-geometry}
 \end{figure}
@@ -943,7 +937,6 @@ $E_2(f_{\mathrm{ref}}^*)$ & $E_2(\mathbf U_{\mathrm{ref}}^*)$ & $E_2(p_{\mathrm{
 \begin{figure}[!htbp]
 \centering
 \includegraphics[width=.96\linewidth,height=.70\textheight,keepaspectratio]{figs/untimed_extension/representative_paths.pdf}
-\captionsetup{font={color=red}}
 \caption{مقایسهٔ مسیرهای تمیز FEM و بازپخش مستقل در نمونه‌های نمایشی. پنل راست فاصلهٔ هندسی را با مقیاس بزرگ‌شده نشان می‌دهد.}
 \label{fig:untimed-replay-detail}
 \end{figure}
@@ -958,10 +951,9 @@ $E_2(f_{\mathrm{ref}}^*)$ & $E_2(\mathbf U_{\mathrm{ref}}^*)$ & $E_2(p_{\mathrm{
 \centering
 \small
 \setlength{\tabcolsep}{3.2pt}
-\captionsetup{font={color=red}}
 \caption{اثر تعداد ذرات و پوشش مکانی در دادهٔ نویزی. خطای مسیر برحسب درصد ارتفاع کانال است.}
 \label{tab:results-inverse-geometry}
-\begingroup\color{red}
+\begingroup
 \begin{tabular}{@{}clccccc@{}}
 \hline
 \UntimedRevision{$N$} & \UntimedRevision{طرح} & \UntimedRevision{میانهٔ ورودی (\%)} & \UntimedRevision{بیشینهٔ ورودی (\%)} & \UntimedRevision{زیر $5\%$ از $18$} & \UntimedRevision{میانهٔ مسیر} & \UntimedRevision{بیشینهٔ مسیر} \\

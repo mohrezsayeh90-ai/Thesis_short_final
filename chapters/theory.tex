@@ -155,7 +155,7 @@ $t^*$ زمان سپری‌شده از رهاسازی همان ذره است.
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=\linewidth,height=.72\textheight,keepaspectratio]{figs/review_01_15/trajectory_architecture.pdf}
-\caption{\color{red}لایه‌های محاسباتی مدل مسیر: $25$ ویژگی ثابت زمانی، پنج خروجی خطی $A$ تا $E$ با $125$ وزن آموزش‌پذیر و ساخت پاسخ با شرایط اولیهٔ دقیق. گره‌ها ساختار واقعی ویژگی و خروجی را نشان می‌دهند؛ لایهٔ پنهانِ آموزش‌پذیر به مدل افزوده نشده است.}
+\caption{لایه‌های محاسباتی مدل مسیر: $25$ ویژگی ثابت زمانی، پنج خروجی خطی $A$ تا $E$ با $125$ وزن آموزش‌پذیر و ساخت پاسخ با شرایط اولیهٔ دقیق. گره‌ها ساختار واقعی ویژگی و خروجی را نشان می‌دهند؛ لایهٔ پنهانِ آموزش‌پذیر به مدل افزوده نشده است.}
 \label{fig:formation-parametric-method}
 \end{figure}
 
@@ -199,11 +199,11 @@ b_y(t^*)&=E(t^*)w,\qquad \sigma=0.25,\qquad U_c^*=1 .
 \hline
 کمیت & بازه \\
 \hline
-زمان سپری‌شده، $t^*$ & {\color{red}\lr{\texttt{[0, 5]}}} \\
-مکان محوری اولیه، $x_0^*$ & {\color{red}\lr{\texttt{[0, 2.2]}}} \\
-مکان عرضی اولیه، $y_0^*$ & {\color{red}\lr{\texttt{[0.0125, 0.2875]}}} \\
-سرعت محوری اولیه، $v_{x0}^*$ & {\color{red}\lr{\texttt{[-0.4, 1.5]}}} \\
-سرعت عرضی اولیه، $v_{y0}^*$ & {\color{red}\lr{\texttt{[-1.2, 1.2]}}} \\
+زمان سپری‌شده، $t^*$ & {\lr{\texttt{[0, 5]}}} \\
+مکان محوری اولیه، $x_0^*$ & {\lr{\texttt{[0, 2.2]}}} \\
+مکان عرضی اولیه، $y_0^*$ & {\lr{\texttt{[0.0125, 0.2875]}}} \\
+سرعت محوری اولیه، $v_{x0}^*$ & {\lr{\texttt{[-0.4, 1.5]}}} \\
+سرعت عرضی اولیه، $v_{y0}^*$ & {\lr{\texttt{[-1.2, 1.2]}}} \\
 \hline
 \end{tabular}
 \end{table}
@@ -233,7 +233,7 @@ s_i^*=T^*-a_i^*,\qquad t_i^*(s^*)=s^*-s_i^* .
 \label{sec:formation-release-modes}
 
 \TransverseRevisionParagraph{انتخاب برنامهٔ رهاسازی در مطالعهٔ پایه با گام‌های زیر انجام می‌شود.}
-\begingroup\color{red}
+\begingroup
 \begin{enumerate}
 \item برای هر نقطهٔ هدف، $181$ مقدار مدت حرکت بررسی می‌شود. در هر مقدار، مؤلفهٔ عرضی سرعت اولیه از مختصهٔ عرضی هدف و رابطهٔ خروجی شبکه به‌دست می‌آید.
 \item در رهاسازی ثابت، مکان پرتابگر معلوم است و سرعت محوری تعیین می‌شود. در رهاسازی آزاد، پنج مقدار سرعت محوری اولیه بررسی و مکان رهاسازی از مختصهٔ محوری هدف محاسبه می‌شود.
@@ -380,7 +380,7 @@ y_j^*&=j/256,\qquad j=0,\ldots,256,\\
 \TransverseRevisionParagraph{تابع پایهٔ معلوم $\psi_{\mathrm b}^*$، که به آن بالابر شرایط مرزی یا \lr{lift} می‌گوییم، از پروفایل ورودی و عدد رینولدز ساخته می‌شود و شرایط سرعت ورودی و دیواره‌ها را برقرار می‌کند.
 فشار پایهٔ $p_{\mathrm b}^*$ نیز یک تابع معلوم است.
 شبکه، اصلاح پاسخ نسبت به این پایه‌ها را یاد می‌گیرد؛ ساخت خروجی به‌صورت زیر است.}
-\begingroup\color{red}
+\begingroup
 \begin{equation}
 \begin{aligned}
 I(y^*)&=\int_0^{y^*}f^*(\xi)\,\mathrm d\xi,\\
@@ -408,7 +408,7 @@ v^*=-\partial_{x^*}\psi^*.
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=0.93\textwidth]{figs/deeponet-flow-forward.pdf}
-\caption{\color{red}دامنهٔ بی‌بعد و نگاشت پروفایل ورودی به میدان و مسیر ذره. نمادهای $\psi_{\mathrm b}^*$ و $p_{\mathrm b}^*$ پاسخ‌های پایهٔ معلوم را نشان می‌دهند.}
+\caption{دامنهٔ بی‌بعد و نگاشت پروفایل ورودی به میدان و مسیر ذره. نمادهای $\psi_{\mathrm b}^*$ و $p_{\mathrm b}^*$ پاسخ‌های پایهٔ معلوم را نشان می‌دهند.}
 \label{fig:forward-flow-operator}
 \end{figure}
 
@@ -951,7 +951,7 @@ $B_j$ پایه‌های اسپلاین مکعبی‌اند و $h$ تصحیح ا�
 اپراتور در هر ارزیابی، پروفایل نامزد و رینولدز نامزد را دریافت می‌کند.
 با $w^*=\|\mathbf v_p^*\|$، تصویر مماسی معادلهٔ استوکس چنین است.}
 
-\begingroup\color{red}
+\begingroup
 \begin{equation}
 w^*\frac{\mathrm dw^*}{\mathrm ds^*}
 =\frac{\mathbf u_\theta^*\cdot\boldsymbol{\tau}-w^*}{\mathrm{St}}.
@@ -961,7 +961,7 @@ w^*\frac{\mathrm dw^*}{\mathrm ds^*}
 \UntimedRevisionParagraph{سرعت آغازین از شرایط رهاسازی معلوم است.
 برای پاره‌خط $j$، زمان‌بندی با رابطهٔ مثبت زیر محاسبه می‌شود.}
 
-\begingroup\color{red}
+\begingroup
 \begin{equation}
 \begin{aligned}
 h_j&=\frac{\Delta s_j^*}{2\mathrm{St}},\qquad
@@ -991,7 +991,7 @@ t_0^*=0,\qquad t_{j+1}^*=t_j^*+\Delta t_j^*.
 برای انتگرال زمانی هر پاره‌خط، سرعت سیال ثابت و برابر مقدار مرکزی فرض می‌شود.
 خطای برداری مکان، تابع هزینهٔ برازش را تعیین می‌کند.}
 
-\begingroup\color{red}
+\begingroup
 \begin{equation}
 \begin{aligned}
 \mathcal J_{\mathrm{geo}}
@@ -1273,7 +1273,7 @@ $\mathcal I_{ij}^*$ بازهٔ حضور هم‌زمان جفت تا زمان ه�
 در این پژوهش، این معیار فقط برای مؤلفهٔ عرضی استفاده می‌شود.
 در روابط زیر، $U_{\mathrm{in}}$ سرعت متوسط ورودی همان کانال است.}
 
-\begingroup\color{red}
+\begingroup
 \begin{equation}
 \begin{aligned}
 E_v

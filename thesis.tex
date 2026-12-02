@@ -45,15 +45,15 @@
 \fi
 
 % Balance XeTeX's color stack inside an inline RTL box.
-\DeclareRobustCommand{\TransverseRevision}[1]{\leavevmode\vbox{{\color{red}\hbox{\beginR#1\endR}}}}
-\newcommand{\TransverseRevisionParagraph}[1]{\par{\color{red}#1\par}}
+\DeclareRobustCommand{\TransverseRevision}[1]{\leavevmode\vbox{{\hbox{\beginR#1\endR}}}}
+\newcommand{\TransverseRevisionParagraph}[1]{\par{#1\par}}
 
 \let\UntimedRevisionParagraph\TransverseRevisionParagraph
 \let\UntimedRevision\TransverseRevision
 \ifdefined\ReviewConcernMarker
 \definecolor{UntimedCountCaptionInk}{RGB}{140,91,0}
 \else
-\definecolor{UntimedCountCaptionInk}{RGB}{255,0,0}
+\definecolor{UntimedCountCaptionInk}{RGB}{0,0,0}
 \fi
 
 \begin{document}
