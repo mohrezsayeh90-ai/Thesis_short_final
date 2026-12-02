@@ -1,0 +1,77 @@
+% Chapter-local numerical citation ranges for citations extended in this revision.
+% The thesis uses numeric BibTeX labels. Keep all keys in the auxiliary file.
+\ExplSyntaxOn
+\seq_new:N \l__thesis_lit_cite_numbers_seq
+\prop_new:N \l__thesis_lit_cite_keys_prop
+\bool_new:N \l__thesis_lit_cite_known_bool
+\int_new:N \l__thesis_lit_cite_first_int
+\int_new:N \l__thesis_lit_cite_last_int
+\tl_new:N \l__thesis_lit_cite_separator_tl
+\cs_generate_variant:Nn \prop_put:Nnn { Nex }
+\cs_generate_variant:Nn \prop_item:Nn { Ne }
+\cs_new_protected:Npn \__thesis_lit_cite_link:n #1
+  {
+    \exp_args:Nee \hyperlink
+      { cite.\prop_item:Ne \l__thesis_lit_cite_keys_prop { \int_eval:n {#1} } }
+      { \int_eval:n {#1} }
+  }
+\cs_new_protected:Npn \__thesis_lit_cite_flush:
+  {
+    \tl_use:N \l__thesis_lit_cite_separator_tl
+    \__thesis_lit_cite_link:n { \l__thesis_lit_cite_first_int }
+    \int_compare:nNnT { \l__thesis_lit_cite_first_int } < { \l__thesis_lit_cite_last_int }
+      { -\__thesis_lit_cite_link:n { \l__thesis_lit_cite_last_int } }
+    \tl_set:Nn \l__thesis_lit_cite_separator_tl { ,\, }
+  }
+\cs_new_protected:Npn \__thesis_lit_cite_render:
+  {
+    \int_zero:N \l__thesis_lit_cite_last_int
+    \tl_clear:N \l__thesis_lit_cite_separator_tl
+    [
+    \seq_map_inline:Nn \l__thesis_lit_cite_numbers_seq
+      {
+        \int_compare:nNnTF { \l__thesis_lit_cite_last_int } = { 0 }
+          { \int_set:Nn \l__thesis_lit_cite_first_int {##1} }
+          {
+            \int_compare:nNnF {##1} = { \l__thesis_lit_cite_last_int + 1 }
+              {
+                \__thesis_lit_cite_flush:
+                \int_set:Nn \l__thesis_lit_cite_first_int {##1}
+              }
+          }
+        \int_set:Nn \l__thesis_lit_cite_last_int {##1}
+      }
+    \__thesis_lit_cite_flush:
+    ]
+  }
+\NewDocumentCommand \ChapterTwoCite { m }
+  {
+    \group_begin:
+    \seq_clear:N \l__thesis_lit_cite_numbers_seq
+    \prop_clear:N \l__thesis_lit_cite_keys_prop
+    \bool_set_true:N \l__thesis_lit_cite_known_bool
+    % Hyperref wraps each loaded BibTeX number in a link. Collect plain numbers.
+    \cs_set_eq:Nc \__thesis_lit_cite_saved_link: { hyper@@link }
+    \cs_set:cpn { hyper@@link } [##1]##2##3##4 {##4}
+    \clist_map_inline:nn {#1}
+      {
+        \cs_if_exist:cTF { b@##1 }
+          {
+            \seq_put_right:Nx \l__thesis_lit_cite_numbers_seq { \use:c { b@##1 } }
+            \prop_put:Nex \l__thesis_lit_cite_keys_prop { \use:c { b@##1 } } {##1}
+          }
+          { \bool_set_false:N \l__thesis_lit_cite_known_bool }
+      }
+    \cs_set_eq:cN { hyper@@link } \__thesis_lit_cite_saved_link:
+    \bool_if:NTF \l__thesis_lit_cite_known_bool
+      {
+        \nocite{#1}
+        \seq_remove_duplicates:N \l__thesis_lit_cite_numbers_seq
+        \seq_sort:Nn \l__thesis_lit_cite_numbers_seq
+          { \int_compare:nNnTF {##1} > {##2} { \sort_return_swapped: } { \sort_return_same: } }
+        \lr{\__thesis_lit_cite_render:}
+      }
+      { \cite{#1} }
+    \group_end:
+  }
+\ExplSyntaxOff

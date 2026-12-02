@@ -1,0 +1,26 @@
+{
+  "upload_zip_sha256": "93ac366319e52d9113c57cdafcd4750c834c2be42f8d652475e479af403d5261",
+  "reference_pdf_sha256": "636f5d7a7e54ee3b83e2249f1923914d4bda1a7433cd47ad77305db7332a0868",
+  "imported_files": {
+    "bibs/refs.bib": "25be1966e513d2130aea05515e8c2dca9f1f1ad577a7d6632afc334b76bfcf91",
+    "chapters/literature.tex": "5fe534fb20e80a7f52e4cfe0b2135e655048f038cc691df8e6f997b71aad487b",
+    "styles/chapter2-citations.tex": "898874a0203a8e65a0e73b06932f344160076cd9a716b1bac8e5b163dd79689f",
+    "figs/chapter2-literature/07_Wang_Magnetic_Tracking_Fig04.pdf": "b555080041f4557b5f857a2d64cca0ed56eb9b53d4fa36e748bf3680fe458e66",
+    "figs/chapter2-literature/Sources.tsv": "51565f092e9fda0f347b1a536300e54fbeb488f33bdf3d490b3449d65661d63c",
+    "figs/chapter2-literature/03_Onishi_Fig14.jpg": "06774ca029bf478b80c9a1790bd38791e0cf5fb085db64d21b4e523c52d333fb",
+    "figs/chapter2-literature/02_Wang_PI_DeepONet_Fig01.pdf": "5eb1dffd85df3187ff15ef714cf3f3d941835db1380fd190bc4e02c297bc3c33",
+    "figs/chapter2-literature/05_Erben_Fig02.pdf": "067132481bbe0d892214f4e2517884ab2b4995bccc449a69d973abeedcc5a7db",
+    "figs/chapter2-literature/01_Onishi_Fig05.jpg": "25c7e8d654be091eadf44d0005a9ff6d9e336d54d8c34918cccd215cd3ae6795",
+    "figs/chapter2-literature/04_Wong_Fig06.pdf": "1feadcdba9f88ee9f6425a15069f129a5baebfd616c82d07513189125eb16bcc",
+    "figs/chapter2-literature/06_Zhou_Grauer_Fig18.png": "02715224397888d7a2b489e4adfa8e69e411cd68102a828f7c86efdd537a6fd5"
+  },
+  "compatibility_edit": "Only three summary sentences about untimed inversion were updated to the existing frozen-operator/tangential-dynamics method; highlighted red. Other chapter content matches the supplied source.",
+  "verification": {
+    "cited_keys_resolved": 56,
+    "cross_reference_labels_resolved": 18,
+    "figures": 7,
+    "pdf_pages": 141,
+    "training_figures_preserved": 3,
+    "normal_and_marker_builds_passed": true
+  }
+}
