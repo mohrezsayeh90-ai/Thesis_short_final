@@ -4,7 +4,7 @@ from pathlib import Path
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
-from matplotlib.patches import FancyArrowPatch, FancyBboxPatch
+from matplotlib.patches import FancyArrowPatch, FancyBboxPatch, Circle
 import numpy as np
 
 DEST = Path(__file__).resolve().parent / 'figures'
@@ -190,10 +190,15 @@ def magnetic(ax, inverse=False):
     ax.hlines(MID,LEFT,RIGHT,color='#bac9d3',lw=.8,ls='--',zorder=2)
     ax.vlines([LEFT,RIGHT],BOT,TOP,lw=.9,color=MUTED,linestyles='dashed',zorder=2)
     color,fill = (AMBER,PALE_AMBER) if inverse else (BLUE,PALE_BLUE)
-    box(ax,.23,2.59,2.06,.38,fill=fill,edge=color);label(ax,1.26,2.78,r'R source  $a_R(\tau)$',size=10.5,color=color,bold=True)
-    box(ax,.23,.69,2.06,.38,fill=fill,edge=color);label(ax,1.26,.88,r'L source  $a_L(\tau)$',size=10.5,color=color,bold=True)
-    arrow(ax,(2.3,2.77),(4.39,2.41),color=color,head=8,bend=-.07)
-    arrow(ax,(2.3,.87),(4.39,.94),color=color,head=8,bend=.07)
+    for cy, side in [(2.77, 'R'), (.88, 'L')]:
+        for radius, alpha in [(.29,.25), (.22,.48), (.15,.78)]:
+            ax.add_patch(Circle((.52,cy), radius, facecolor='none',
+                                edgecolor=color, linewidth=1.2, alpha=alpha, zorder=5))
+        ax.add_patch(Circle((.52,cy), .065, facecolor=color, edgecolor=color, zorder=6))
+        box(ax,.91,cy-.19,1.52,.38,fill=fill,edge=color)
+        label(ax,1.67,cy,rf'{side} source  $a_{side}(\tau)$',size=10.1,color=color,bold=True)
+    arrow(ax,(2.46,2.77),(4.39,2.41),color=color,head=8,bend=-.07)
+    arrow(ax,(2.46,.88),(4.39,.94),color=color,head=8,bend=.07)
     label(ax,5.89,2.73,r'Stationary tube walls $X=\pm1$  |  $U_Z^*=0$',size=11.6,bold=True)
     ax.plot([6.65,6.65],[TOP+.05,2.54],lw=.9,color=INK)
     label(ax,10.66,2.14,'Prescribed flow',color=BLUE,bold=True)
