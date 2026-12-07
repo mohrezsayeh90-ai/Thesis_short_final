@@ -204,14 +204,6 @@ $t^*$ زمان سپری‌شده از رهاسازی همان ذره است.
 خروجی شبکه، مکان مرکز ذره در زمان $t^*$ است و
 سرعت و شتاب با مشتق‌گیری خودکار نسبت به زمان محاسبه می‌شوند~\cite{Baydin2018}.
 یک مجموعه وزن برای همهٔ رهاسازی‌های مجاز استفاده می‌شود.
-شکل~\ref{fig:formation-parametric-method} ساختار شبکه را نشان می‌دهد.
-
-\begin{figure}[htbp]
-\centering
-\includegraphics[width=\linewidth,height=.72\textheight,keepaspectratio]{figs/review_01_15/trajectory_architecture.pdf}
-\caption{لایه‌های محاسباتی مدل مسیر: $25$ ویژگی ثابت زمانی، پنج خروجی خطی $A$ تا $E$ با $125$ وزن آموزش‌پذیر و ساخت پاسخ با شرایط اولیهٔ دقیق. گره‌ها ساختار واقعی ویژگی و خروجی را نشان می‌دهند؛ لایهٔ پنهانِ آموزش‌پذیر به مدل افزوده نشده است.}
-\label{fig:formation-parametric-method}
-\end{figure}
 
 ویژگی‌های چبیشف پس از تبدیل لگاریتمی زمان ساخته می‌شوند.
 درجهٔ ویژگی‌ها ۲۴ است و ۲۵ تابع پایه به‌کار می‌رود.
@@ -244,6 +236,16 @@ b_y(t^*)&=E(t^*)w,\qquad \sigma=0.25,\qquad U_c^*=1 .
 آموزش بخش افقی با ۲۰۸ تکرار \lr{L-BFGS} ادامه یافت~\cite{LiuNocedal1989LBFGS}.
 وزن‌های گام ۴۸۰۸ برای اجرای نهایی انتخاب شدند.
 در همهٔ آزمون‌های طراحی رهاسازی، وزن‌های انتخاب‌شده ثابت ماندند.
+
+\ChapterThreeAdded{شکل~\ref{fig:formation-parametric-method} نگاشت ویژگی‌های ثابت زمانی به پنج خروجی خطی و مراحل آموزش با باقیماندهٔ معادلهٔ استوکس را نشان می‌دهد.}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth,height=.74\textheight,keepaspectratio]{figs/phase_architectures/01-release-pinn.pdf}
+\caption[معماری و آموزش شبکهٔ پارامتریک مسیر ذره.]{\ChapterThreeAdded{معماری و آموزش شبکهٔ پارامتریک مسیر ذره. $25$ ویژگی ثابت زمانی به پنج خروجی خطی بدون بایاس متصل‌اند. چهار خروجی $A$ تا $D$ تصحیح مسیر محوری و خروجی $E$ تصحیح مسیر عرضی را می‌سازد. در مجموع $125$ وزن آموزش‌پذیر وجود دارد.}}
+\label{fig:formation-parametric-method}
+\end{figure}
+\FloatBarrier
 
 \begin{table}[htbp]
 \centering
@@ -481,6 +483,16 @@ v^*=-\partial_{x^*}\psi^*.
 \end{equation}
 میانگین‌ها روی نقاط هم‌مکانی و نمونه‌های ورودی گرفته می‌شوند.
 حل اجزای محدود فقط برای ارزیابی میدان استفاده می‌شود.
+
+\ChapterThreeAdded{شکل~\ref{fig:ch3-inlet-architecture} معماری دو جفت شاخه و تنه، اعمال شرایط سرعت از طریق تابع پایه و آموزش با باقیمانده‌های مومنتوم و خروجی را نشان می‌دهد.}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth,height=.74\textheight,keepaspectratio]{figs/phase_architectures/02-inlet-pi-deeponet.pdf}
+\caption[معماری و آموزش عملگر ورودی متغیر.]{\ChapterThreeAdded{معماری و آموزش \lr{PI-DeepONet} برای پروفایل ورودی متغیر. ورودی شاخه $259$ و ورودی تنه $106$ مؤلفه دارد. هر شبکه چهار گام دروازه‌دار با عرض $128$ و خروجی خطیِ $64$مؤلفه‌ای دارد. دو جفت مستقل، اصلاح‌های تابع جریان و فشار را می‌سازند.}}
+\label{fig:ch3-inlet-architecture}
+\end{figure}
+\FloatBarrier
 
 برای محاسبهٔ مسیر، سرعت سیال در مکان لحظه‌ای ذره خوانده می‌شود.
 در این مطالعه، اینرسی ذره و درگ استوکس لحاظ می‌شوند.
@@ -1031,6 +1043,17 @@ E_a&=\frac{1}{17\,a_{\max}^2}
 \end{equation}
 
 مسیرهای حاصل از حل مستقل در آموزش وارد نمی‌شوند.
+
+\ChapterThreeAdded{معماری و آموزش عملگر دومنبعی در نمای الفِ شکل~\ref{fig:ch3-magnetic-architecture} آمده است. نمای بِ همان شکل به دو شبکهٔ مدل اینرسی‌دار در بخش~\ref{sec:inverse-magnetic-drive} اختصاص دارد.}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth,height=.74\textheight,keepaspectratio]{figs/phase_architectures/03-magnetic-networks.pdf}
+\caption[معماری و آموزش شبکه‌های فاز مغناطیسی.]{\ChapterThreeAdded{معماری و آموزش شبکه‌های فاز مغناطیسی. الف) شاخه و تنهٔ عملگر دومنبعی هرکدام سه لایهٔ پنهانِ $96$نورونی دارند. خروجی خطی هر شبکه به دو بردار $48$مؤلفه‌ای برای مختصات $X$ و $Z$ تقسیم می‌شود. ب) در مدل اینرسی‌دار، ابتدا شبکهٔ جریان حامل آموزش می‌بیند و با وزن ثابت در آموزش شبکهٔ ذره به‌کار می‌رود.}}
+\label{fig:ch3-magnetic-architecture}
+\end{figure}
+\FloatBarrier
+
 آموزش پنجره‌های بی‌بعد $0.00625\le h\le0.10$ را پوشش می‌دهد.
 پیش‌بینی پیوسته با انتقال مکان نهایی هر پنجره به پنجرهٔ بعد انجام می‌شود.
 طول پیش‌فرض پنجرهٔ پیش‌بینی $0.05$ است.
@@ -1056,6 +1079,9 @@ E_a&=\frac{1}{17\,a_{\max}^2}
 روش موجود، مسیر هدف $X_{\mathrm{tar}}(Z)$ را دریافت می‌کند.
 مختصات $X$، $Z$ و زمان $\tau$ مطابق بخش مغناطیسی بی‌بعد می‌شوند.
 مدل اینرسی‌دار، حالت بعدی را از مکان و سرعت فعلی پیش‌بینی می‌کند.
+
+\ChapterThreeAdded{در نمای بِ شکل~\ref{fig:ch3-magnetic-architecture}، شبکهٔ جریان حامل دو لایهٔ پنهانِ $32$نورونی و شبکهٔ ذره سه لایهٔ پنهانِ $96$نورونی دارد. خروجی دومؤلفه‌ای شبکهٔ ذره در ساخت پاسخ با شرایط اولیهٔ دقیقِ مکان و سرعت به‌کار می‌رود.}
+
 سرعت بی‌بعد $\mathbf V$ مشتق مکان $\mathbf q$ نسبت به $\tau$ است.
 تحریک مؤثر $c$ یک متغیر اسکالر و محدود است.
 علامت تحریک، منبع فعال و قدرمطلق آن اندازهٔ اثر را تعیین می‌کند.
@@ -1241,6 +1267,16 @@ T_y=\mathrm{Re}^{-1}\partial_{x^*}v^*=0.
 بهینه‌ساز این مرحله \lr{SOAP} بود و نرخ یادگیری ابتدا نرم افزایش و سپس به‌صورت کسینوسی کاهش یافت؛ روند آموزش در شکل~\ref{fig:training-wall-final} آمده است.}
 ارزیابی میدان در بخش~\ref{sec:results-wall-forward} گزارش می‌شود.
 این عملگر میدان نامزدهای طراحی معکوس دیواره را نیز فراهم می‌کند.
+
+\ChapterThreeAdded{شکل~\ref{fig:ch3-wall-architecture} ورودی‌های هندسی و مکانی، لایه‌های دو جفت شبکه و مسیر محاسبهٔ تابع هزینه را نشان می‌دهد.}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth,height=.74\textheight,keepaspectratio]{figs/phase_architectures/04-wall-pi-deeponet.pdf}
+\caption[معماری و آموزش عملگر هندسهٔ دیواره.]{\ChapterThreeAdded{معماری و آموزش \lr{PI-DeepONet} برای هندسهٔ دیواره. ورودی شاخه $515$ و ورودی تنه $6$ مؤلفه دارد. هر شبکه چهار گام دروازه‌دار با عرض $192$ و خروجی خطیِ $128$مؤلفه‌ای دارد. باقیمانده‌ها با مشتق‌گیری در مختصات فیزیکی محاسبه می‌شوند.}}
+\label{fig:ch3-wall-architecture}
+\end{figure}
+\FloatBarrier
 
 \subsubsection{طراحی معکوس دیواره برای هدایت ذره به خروجی}
 \label{sec:inverse-wall-design}
