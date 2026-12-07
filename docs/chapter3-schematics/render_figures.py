@@ -91,14 +91,17 @@ def channel(ax, *, curved=False, design=False, contact=False):
     return x, lower, upper
 
 
-def boundaries(ax, *, mode='profile'):
+def boundaries(ax, *, mode='profile', show_inlet=True):
     inlet = {'profile': r'$u^*=f^*(y^*)$', 'inverse': r'$u^*=f^*(y^*)$ (unknown)',
              'parabolic': r'$u^*=6y^*(1-y^*)$'}[mode]
     color = AMBER if mode=='inverse' else BLUE
-    label(ax, 1.10, 2.21, r'Inlet  $x^*=0$', color=color, bold=True)
-    label(ax, 1.10, 1.79, inlet+'\n'+r'$v^*=0$', color=color, size=11)
+    if show_inlet:
+        label(ax, 1.10, 2.21, r'Inlet  $x^*=0$', color=color, bold=True)
+        label(ax, 1.10, 1.79, inlet+'\n'+r'$v^*=0$', color=color, size=11)
     # Reserve the velocity profile glyph for problems with a prescribed inlet.
-    if mode=='inverse':
+    if not show_inlet:
+        pass
+    elif mode=='inverse':
         arrow(ax, (LEFT-.43, MID), (LEFT+.15, MID), color=color, head=8)
     else:
         stations = np.linspace(.13,.87,7)
@@ -150,13 +153,34 @@ def formation(ax):
 
 
 def direct_flow(ax):
-    channel(ax);boundaries(ax)
+    channel(ax)
+    boundaries(ax, show_inlet=False)
+    label(ax, 1.13, 2.88, 'Variable inlet', bold=True, color=BLUE)
+    label(ax, 1.14, 2.55, r'$u^*(0,y^*)=f_i^*(y^*),\ v^*=0$', size=10, color=BLUE)
+    profiles = ax.inset_axes([.43, BOT, 1.28, 1.20], transform=ax.transData)
+    eta = np.linspace(0, 1, 257)
+    # All three illustrative profiles have zero wall values and unit mean.
+    values = [6*eta*(1-eta), 630*eta**4*(1-eta)**4,
+              6*eta*(1-eta)*(1+.65*np.cos(np.pi*eta))]
+    for i, (value, color) in enumerate(zip(values, [BLUE, AMBER, GREEN], strict=True), 1):
+        profiles.plot(value, eta, color=color, lw=1.5)
+        label(ax, .47+(i-1)*.52, .59, rf'$f_{i}^*$', color=color, size=10)
+    profiles.set(xlim=(0, 2.7), ylim=(0, 1), xticks=[0, 1.5], yticks=[0, 1])
+    profiles.set_xlabel(r'$u^*$', labelpad=0, fontsize=9)
+    profiles.set_ylabel(r'$y^*$', labelpad=1, fontsize=9)
+    profiles.tick_params(labelsize=8, length=2, pad=2)
+    for side in ['top', 'right']:
+        profiles.spines[side].set_visible(False)
+    profiles.spines['left'].set_color(MUTED)
+    profiles.spines['bottom'].set_color(MUTED)
+    arrow(ax, (1.86, MID), (LEFT+.13, MID), color=BLUE, width=1.2, head=9)
+    label(ax, 2.17, 1.95, r'Select $f_i^*$', size=9.4, color=BLUE)
     xx=np.linspace(3.28,8.74,120); t=np.linspace(0,1,len(xx));yy=1.27+.54*(1-np.exp(-2.9*t))-.10*t
     trace(ax,xx,yy,color=AMBER);start(ax,xx[0],yy[0],dx=.31,dy=.13)
     label(ax,3.63,1.10,r'$(\mathbf{r}_0^*,\mathbf{v}_{p,0}^*)$',size=9.5,color=BLUE)
     label(ax,6.06,1.96,r'Steady flow solution $(u^*,v^*,p^*)$',size=12,color=AMBER,bold=True)
     label(ax,7.35,1.26,r'Stokes particle path $\mathbf{r}_p^*(t^*)$',color=AMBER,size=10)
-    badges(ax,r'$f^*(y^*),\ \mathrm{Re}$ and release state','Flow field and particle path','FEM fields and independent path')
+    badges(ax,r'$f_i^*(y^*),\ \mathrm{Re}$ and release state','Field and path for each inlet','FEM fields and independent path')
 
 
 def magnetic(ax, inverse=False):
