@@ -1,6 +1,6 @@
 """Render chapter-three network schematics and an old/new vector proof.
 
-Model widths and training settings follow plot_phase_architectures.py and
+Model widths and residual labels follow plot_phase_architectures.py and
 chapters/theory.tex. Run from any directory with Matplotlib; the comparison
 PDF also requires PyMuPDF.
 """
@@ -86,8 +86,11 @@ def layer_diagram(ax, x0, x1, cy, widths, descriptors, *, span=.86):
 
 def card(ax, x, y, w, h, title, body, *, dashed=False, fill=PALE, size=10.5):
     frame(ax, x, y, w, h, fill=fill, dashed=dashed)
-    label(ax, x + w / 2, y + .24, title, size=11.6)
-    label(ax, x + w / 2, y + (h + .24) / 2, body, size=size, color=GRAY)
+    if body:
+        label(ax, x + w / 2, y + .24, title, size=11.6)
+        label(ax, x + w / 2, y + (h + .24) / 2, body, size=size, color=GRAY)
+    else:
+        label(ax, x + w / 2, y + h / 2, title, size=11.6)
 
 
 def operator(ax, y, widths, branch, trunk, output, detail, *, gated):
@@ -114,14 +117,14 @@ def operator(ax, y, widths, branch, trunk, output, detail, *, gated):
     return 10.15, cy
 
 
-def training(ax, start, heading_y, blocks, optimizer, *, loss=r"$\mathcal{L}$"):
+def training(ax, start, heading_y, blocks, *, loss=r"$\mathcal{L}$"):
     label(ax, 13.24, heading_y, "Physics-informed training", color=BLUE, size=13.4)
     x, cy = start
     join_x = 10.74
     ax.plot([x, join_x], [cy, cy], color=INK, lw=.85, zorder=2)
-    for center, title, body, weighted in blocks:
-        card(ax, 11.02, center - .56, 2.61, 1.12, title, body,
-             dashed=weighted, fill="white", size=10.1)
+    for center, title, weighted in blocks:
+        card(ax, 11.02, center - .39, 2.61, .78, title, "",
+             dashed=weighted, fill="white")
         arrow(ax, (join_x, cy), (join_x, center), (10.98, center), dashed=weighted)
         if center == cy:
             arrow(ax, (13.63, cy), (14.06, cy))
@@ -131,46 +134,32 @@ def training(ax, start, heading_y, blocks, optimizer, *, loss=r"$\mathcal{L}$"):
     circle(ax, 14.33, cy, loss)
     arrow(ax, (14.57, cy), (15.36, cy))
     label(ax, 15.58, cy, r"$\theta^*$", size=14)
-    label(ax, 13.27, max(b[0] for b in blocks) + .91, optimizer, size=10.5, color=GRAY)
 
 
 def flow(wall=False):
     case = "variable wall geometry" if wall else "variable inlet profiles"
-    fig, ax = canvas(7.25, f"PI-DeepONet for {case}")
+    fig, ax = canvas(5.43, f"PI-DeepONet for {case}")
     width, rank = (192, 128) if wall else (128, 64)
-    branch = ("515 branch features\n257 samples per wall\n+ Re" if wall else
-              "259 branch features\n257 profile\ndifferences\nRe and profile mode")
-    trunk = ("6 trunk features\nMapped $(\\xi,\\eta)$\n4 local shape features" if wall else
-             "106 trunk features\n$(x^*,y^*)$, Fourier\nand axial features")
-    lift = "Geometry map" if wall else "Full spline lift"
+    branch = r"$b,h,\mathrm{Re}$" if wall else r"$\Delta f^*,\mathrm{Re},\kappa$"
+    trunk = r"$(\xi,\eta,c,g,b^{\prime},h^{\prime})$" if wall else r"$\mathbf{z}(x^*,y^*)$"
+    lift = "Geometry map" if wall else "Spline lift"
     y = 1.02
     start = operator(ax, y, [width] * 4 + [rank], branch, trunk,
                      r"$N_\psi,\ N_p$" + "\n" + lift + "\n" + r"$\psi^*,p^*\to u^*,v^*,p^*$",
                      detail=r"$\langle B,T\rangle/\sqrt{r}$", gated=True)
     training(ax, start, y, [
-        (y + 1.16, "Momentum residual", r"$\langle R_u^2+R_v^2\rangle$" if wall else
-         "Navier–Stokes residual\nscaled by inlet curvature", False),
-        (y + 3.01, "Natural outlet traction", r"$10\langle T_x^2+T_y^2\rangle$" if wall else
-         "10 × outlet residual loss", True),
-    ], "Adam stages, then SOAP\n" + ("Final warmup and cosine decay" if wall else "Final cosine decay"))
+        (y + 1.16, "Momentum residual", False),
+        (y + 3.01, "Natural outlet traction", True),
+    ])
     label(ax, 6.38, 4.89,
           r"Two independent branch–trunk pairs for $N_\psi$ and $N_p$", color=BLUE)
-    frame(ax, 2.45, 5.57, 7.87, 1.18, title="Gated branch and trunk")
-    label(ax, 4.09, 6.15, r"$U=\tanh(W_U x+b_U)$" + "\n" + r"$V=\tanh(W_V x+b_V)$", size=10.4)
-    label(ax, 7.37, 6.15, r"$Z_i=\tanh(W_iH_{i-1}+b_i)$" + "\n" +
-          r"$H_i=Z_i\odot U+(1-Z_i)\odot V$", size=10.4)
-    label(ax, 9.39, 6.15, r"$H_0=x$" + "\n" + r"$i=1,2,3,4$", size=10.1)
-    label(ax, 13.24, 6.15, ("Wall pairs and Re" if wall else "Inlet profiles and Re") +
-          "\nInterior and outlet collocation points", size=10.4, color=GRAY)
-    checkpoint, purpose = ("442400", "wall design") if wall else ("314000", "path-based inversion")
-    label(ax, 8, 7.02, f"Selected checkpoint {checkpoint}   |   Fixed weights for {purpose}", color=GRAY)
     return fig
 
 
 def formation():
-    fig, ax = canvas(5.58, "Parametric PINN for particle release")
+    fig, ax = canvas(4.93, "Parametric PINN for particle release")
     frame(ax, 2.45, 1.01, 7.87, 3.64, title="Particle trajectory PINN", dashed=True)
-    label(ax, 1.10, 2.24, r"Time $t^*$" + "\nLog scaling\nDegree-24 Chebyshev\nQR feature basis", size=10)
+    label(ax, 1.10, 2.24, r"$t^*$", size=13)
     arrow(ax, (2.13, 2.24), (3.17, 2.24))
     label(ax, 4.79, 1.43, "Fixed features and linear readouts", size=12)
     layer_diagram(ax, 3.29, 6.27, 2.24, [25, 5], ["Fixed", "Linear"])
@@ -178,40 +167,33 @@ def formation():
     arrow(ax, (6.40, 2.24), (7.53, 2.24))
     card(ax, 7.58, 1.50, 2.55, 1.49, "Exact initial-state map",
          r"$A,B,C,D\to b_x,\quad E\to b_y$" + "\n" + r"$\widehat{\mathbf{q}}^*(t^*)$ and $\partial_{t^*}\widehat{\mathbf{q}}^*$")
-    label(ax, 1.10, 3.83, "Initial position\nand velocity\n" + r"$\mathbf{q}_0^*,\mathbf{v}_0^*$", size=10.5)
+    label(ax, 1.10, 3.83, r"$\mathbf{q}_0^*,\mathbf{v}_0^*$", size=12)
     arrow(ax, (2.13, 3.83), (8.85, 3.83), (8.85, 3.03))
-    training(ax, (10.13, 2.24), 1.01, [
-        (2.24, "Stokes residual", "Velocity and acceleration\nfrom predicted position", False),
-    ], "Adam: 1600 transverse, 3000 axial\n208 more axial steps with L-BFGS")
-    label(ax, 13.23, 4.36, "Mean squared scaled residual\nTime and release-state collocation", size=10.4, color=GRAY)
-    label(ax, 8, 5.16, "Selected checkpoint 4808   |   Fixed weights for release design", color=GRAY)
+    training(ax, (10.13, 2.24), 1.01, [(2.24, "Stokes residual", False)])
     return fig
 
 
 def magnetic():
-    fig, ax = canvas(10.03, "Neural networks for magnetic particle motion")
+    fig, ax = canvas(9.83, "Neural networks for magnetic particle motion")
     label(ax, .33, .85, "آ", align="left", size=13, fontfamily="DejaVu Sans")
     label(ax, .67, .85, "Overdamped window operator", size=13.2, align="left", color=BLUE)
     y = 1.37
     start = operator(ax, y, [96] * 4,
-                     "40 branch features\n17 × 2 drive samples\n" + r"$\mathbf{q}_j$, fluid data and $h$",
-                     "1 trunk feature\n" + r"Local time $2s-1$",
-                     r"$\mathbf{q}_\theta(s)$" + "\nPhysics lift +\n" + r"$h^2s^2E_a\,\mathbf{C}_\theta$",
+                     r"$\mathbf{a},\mathbf{q}_j,\pi,h$",
+                     r"$2s-1$",
+                     r"$\mathbf{q}_\theta(s)$" + "\nPhysics lift",
                      detail="One dot per X, Z", gated=False)
-    label(ax, 6.36, 5.23, "Each 96-component output is split into two 48-component vectors", color=BLUE, size=10.6)
-    training(ax, start, y, [
-        (y + 2.09, "Overdamped residual", r"$\partial_s\mathbf{q}_\theta/h$ vs. RHS" + "\nScale residual by $h$\n" +
-         r"$\langle\|\mathbf{R}_m\|^2/2\rangle$", False),
-    ], "Adam with cosine decay\n24,000 updates · 1024 samples/update\nFixed operator for two-source command design")
+    label(ax, 6.36, 5.23, "Each output splits into two 48-component vectors", color=BLUE, size=10.6)
+    training(ax, start, y, [(y + 2.09, "Overdamped residual", False)])
     label(ax, .33, 6.03, "ب", align="left", size=13, fontfamily="DejaVu Sans")
     label(ax, .67, 6.03, "Inertial target tracking", size=13.2, align="left", color=BLUE)
     frame(ax, 2.45, 6.55, 7.87, 3.01, title="Separate carrier-flow and particle PINNs", dashed=True)
     label(ax, 13.23, 6.55, "Physics-informed training", color=BLUE, size=13.4)
-    for cy, title, inputs, widths, output, residual, optimizer in [
-        (7.41, "Carrier-flow PINN", "1 radial feature", [32, 32, 1],
-         "Carrier velocity", "Momentum residual\nand flux penalty", "Adam\n6000 updates"),
-        (8.82, "Particle PINN", "9 features\nTime, state,\ndrive and fluid", [96, 96, 96, 2],
-         "Particle position\nExact initial state", "Inertial residual\nFixed carrier network", "Adam + cosine\n15,000 updates"),
+    for cy, title, inputs, widths, output, residual, params in [
+        (7.41, "Carrier-flow PINN", r"$X$", [32, 32, 1],
+         "Carrier velocity", "Momentum and flux", r"$\theta_f^*$"),
+        (8.82, "Particle PINN", r"$\mathbf{z}_p$", [96, 96, 96, 2],
+         "Particle position\nExact initial state", "Inertial residual", r"$\theta_p^*$"),
     ]:
         label(ax, 1.10, cy - .35, title, size=11.4, color=BLUE)
         label(ax, 1.10, cy + .11, inputs, size=10.2)
@@ -220,13 +202,13 @@ def magnetic():
         arrow(ax, (6.86, cy), (7.53, cy))
         card(ax, 7.57, cy - .49, 2.57, .98, "Physical output", output, size=9.3)
         arrow(ax, (10.14, cy), (10.98, cy))
-        card(ax, 11.02, cy - .48, 2.61, .96, "Train carrier first" if cy < 8 else "Train particle second",
-             residual, size=9.8, fill="white")
+        card(ax, 11.02, cy - .39, 2.61, .78, residual, "", fill="white")
         arrow(ax, (13.63, cy), (14.07, cy))
         circle(ax, 14.33, cy, r"$\mathcal{L}$")
-        label(ax, 15.20, cy, optimizer, size=9.0, color=GRAY)
-    arrow(ax, (12.32, 7.92), (12.32, 8.31), dashed=True)
-    label(ax, 8, 9.81, "Inertial PINN weights are fixed during tracking", color=GRAY, size=10.5)
+        arrow(ax, (14.57, cy), (15.25, cy))
+        label(ax, 15.54, cy, params, size=13)
+    arrow(ax, (12.32, 7.82), (12.32, 8.41), dashed=True)
+    label(ax, 12.52, 8.12, "Fixed carrier", size=9.6, color=GRAY, align="left")
     return fig
 
 
