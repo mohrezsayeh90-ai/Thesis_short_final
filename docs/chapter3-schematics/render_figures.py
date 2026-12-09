@@ -41,18 +41,6 @@ def box(ax, x, y, width, height, *, fill, edge, radius=.10):
                                facecolor=fill, edgecolor=edge, lw=1.15, zorder=3))
 
 
-def badge(ax, x, y, word, detail, color, fill):
-    box(ax, x, y-.19, 3.64, .38, fill=fill, edge=fill)
-    label(ax, x+.12, y, word, size=9.4, bold=True, color=color, align='left')
-    label(ax, x+1.00, y, detail, size=9.4, align='left')
-
-
-def badges(ax, known, unknown, target):
-    badge(ax, .25, .31, 'GIVEN', known, BLUE, PALE_BLUE)
-    badge(ax, 4.18, .31, 'FIND', unknown, AMBER, PALE_AMBER)
-    badge(ax, 8.11, .31, 'CHECK', target, GREEN, PALE_GREEN)
-
-
 LEFT, RIGHT, BOT, TOP = 2.64, 9.40, 1.02, 2.29
 MID = (TOP + BOT) / 2
 
@@ -149,7 +137,7 @@ def formation(ax):
         goal(ax,xe,ye)
     label(ax,3.98,1.39,r'Release $(\mathbf{q}_{0,i}^*,\mathbf{v}_{0,i}^*,s_i^*)$',size=9.7,color=BLUE)
     label(ax,7.82,1.98,r'Assigned goals $\mathbf{g}_i^*$ at $T^*$',size=10.3,color=GREEN)
-    badges(ax,'Carrier flow and goal pattern','Release positions, velocities, times','Endpoint error and minimum gap')
+
 
 
 def direct_flow(ax):
@@ -180,7 +168,7 @@ def direct_flow(ax):
     label(ax,3.63,1.10,r'$(\mathbf{r}_0^*,\mathbf{v}_{p,0}^*)$',size=9.5,color=BLUE)
     label(ax,6.06,1.96,r'Steady flow solution $(u^*,v^*,p^*)$',size=12,color=AMBER,bold=True)
     label(ax,7.35,1.26,r'Stokes particle path $\mathbf{r}_p^*(t^*)$',color=AMBER,size=10)
-    badges(ax,r'$f_i^*(y^*),\ \mathrm{Re}$ and release state','Field and path for each inlet','FEM fields and independent path')
+
 
 
 def magnetic(ax, inverse=False):
@@ -213,11 +201,11 @@ def magnetic(ax, inverse=False):
         trace(ax,xx,base-.11*np.sin(np.pi*t),color=AMBER,head=False)
         goal(ax,xx[-1],base[-1]);label(ax,7.38,1.37,r'Dashed target $X_{\mathrm{tar}}(Z)$',size=9.7,color=GREEN)
         label(ax,5.65,2.07,'Solid candidate path',size=10,color=AMBER)
-        badges(ax,'Tube, flow, release and target','Admissible magnetic commands','Transverse error and reach')
+
     else:
         trace(ax,xx,base,color=AMBER);label(ax,7.09,1.29,r'Predicted path $\mathbf{q}(\tau)$',size=10,color=AMBER)
         label(ax,6.02,2.08,r'$|a_L|+|a_R|\leq\sqrt{0.5}$',size=11)
-        badges(ax,'Two drives, carrier and start','Path over consecutive windows','Independent ODE integration')
+
     start(ax,xx[0],base[0]);label(ax,3.20,1.25,r'$\mathbf{q}_0$',size=9.5,color=BLUE)
     arrow(ax,(.48,1.41),(.83,1.41),width=1,head=8);arrow(ax,(.48,1.41),(.48,1.86),width=1,head=8)
     label(ax,.96,1.41,r'$Z$',size=9);label(ax,.48,1.98,r'$X$',size=9)
@@ -234,14 +222,14 @@ def wall(ax, inverse=False):
         ax.scatter([RIGHT],[yy[-1]],s=27,color=AMBER,zorder=7)
         label(ax,8.89,1.48,r'$y_{\rm out}^*$',color=AMBER,size=9.7)
         arrow(ax,(9.04,1.58),(RIGHT-.035,yy[-1]-.035),color=AMBER,width=.95,head=7)
-        badges(ax,r'$\mathrm{Re}=30$, centre release, target','Wall-shape coefficients','Outlet error and no wall contact')
+
     else:
         for f in [.29,.50,.71]:
             xx=np.linspace(3.05,8.99,130);frac=(xx-LEFT)/(RIGHT-LEFT);z=np.clip((frac-.10)/.8,0,1)
             yy=BOT+(TOP-BOT)*f+.18*np.sin(np.pi*z)**2*np.sin(1.45*np.pi*z)
             trace(ax,xx,yy,color='#6ca8c6',linewidth=1.25)
         label(ax,6.0,2.07,r'Steady flow field $(u^*,v^*,p^*)$',color=AMBER,bold=True,size=11.6)
-        badges(ax,r'$b,h$ and $\mathrm{Re}$, fixed per case','Flow field on given geometry','Independent FEM field')
+
 
 
 def inverse_flow(ax, mode):
@@ -253,7 +241,7 @@ def inverse_flow(ax, mode):
             trace(ax,xx,yy,samples=6);start(ax,x0,y0,dx=.27,dy=.15 if off>0 else -.10)
         label(ax,6.51,2.12,r'Two timed tracks $\{\mathbf{r}_i^*(t_k^*)\}$',size=10.8,color=BLUE,bold=True)
         label(ax,6.17,1.18,r'Known $\mathbf{r}_{i,0}^*,\ \mathbf{v}_{p,i,0}^*,\ \mathrm{St}_i$',size=10.2,color=BLUE)
-        badges(ax,'Timed tracks and initial states','Inlet shape and mean speed','Track fit and independent replay')
+
     elif mode=='soap':
         ax.axvspan(LEFT+.02,LEFT+.92,ymin=BOT/3.15,ymax=TOP/3.15,facecolor='#e4f2e9',zorder=2)
         for x0,y0,end,off in [(4.42,1.31,8.77,.41),(5.28,2.11,8.73,-.37)]:
@@ -264,14 +252,14 @@ def inverse_flow(ax, mode):
         label(ax,3.19,2.55,'Near-inlet zone',size=10,color=GREEN,bold=True)
         label(ax,6.57,2.11,'Random launches shared across designs',size=10,color=BLUE)
         label(ax,4.76,1.14,'Added tracks in mixed design',size=9.3,color=GREEN)
-        badges(ax,'Timed tracks from two designs','Inlet shape and mean speed','Inlet error and held-out tracks')
+
     else:
         for x0,y0,end,off in [(2.99,1.16,7.41,.63),(3.28,2.15,7.91,-.44)]:
             xx=x0+(end-x0)*a**1.55;yy=y0+off*np.sin(1.52*a)
             trace(ax,xx,yy,samples=8);start(ax,x0,y0,dx=.04,dy=.22 if off>0 else -.20)
         label(ax,6.28,2.11,r'Untimed points $\{\mathbf{q}_{i,j}^*\}$',size=11.1,color=BLUE,bold=True)
         label(ax,6.40,1.22,'Observation: geometry and point order',size=10.2,color=MUTED)
-        badges(ax,'Ordered points and initial states','Inlet shape and mean speed','Inlet error and geometric replay')
+
 
 
 def card(ax,x,y,w,h,title,body,color,fill):
@@ -397,6 +385,6 @@ CASES = {
 if __name__ == '__main__':
     for name,draw in CASES.items():
         fig,ax=canvas(3.15,3.15)
-        draw(ax);fig.savefig(DEST/f'{name}-problem.pdf');plt.close(fig)
+        draw(ax);fig.savefig(DEST/f'{name}-problem.pdf', bbox_inches=matplotlib.transforms.Bbox.from_bounds(0, .45, 12, 2.70));plt.close(fig)
         fig,ax=canvas(1.65,1.65)
         workflow(ax,name);fig.savefig(DEST/f'{name}-method.pdf');plt.close(fig)
