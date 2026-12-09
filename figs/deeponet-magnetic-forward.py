@@ -41,14 +41,14 @@ def main():
              xlabel=r"$Z=z/D$", ylabel=r"$X=x/R$")
     # Longitudinal view of a circular tube. X and Z use different scales.
     for wall in (-1, 1):
-        tube.plot([-2.35, 2.05], [wall, wall], "k-", lw=1.4)
-    tube.add_patch(Rectangle((-2, -0.7), 3.7, 1.4, facecolor="0.95",
-                             edgecolor="0.45", lw=1.0, ls="--", hatch="///"))
+        tube.plot([-2.35, 2.05], [wall, wall], color="#29485F", lw=1.4)
+    tube.add_patch(Rectangle((-2, -0.7), 3.7, 1.4, facecolor="#F3F8FB",
+                             edgecolor="#2878A5", lw=1.0, ls="--", hatch="///"))
     tube.text(-0.15, 0.3, r"$|X|\leq0.7,\quad -2\leq Z\leq1.7$",
               ha="center", va="center", fontsize=10,
               bbox={"facecolor": "white", "edgecolor": "none", "pad": 2})
     tube.annotate("", xy=(0.9, -0.35), xytext=(-0.9, -0.35),
-                  arrowprops={"arrowstyle": "->", "color": "black", "lw": 1.0})
+                  arrowprops={"arrowstyle": "->", "color": "#248C85", "lw": 1.0})
     tube.text(0, -0.6, r"$\bar U^*(1-X^2)$", ha="center", va="center", fontsize=10,
               bbox={"facecolor": "white", "edgecolor": "none", "pad": 1})
     # Source coordinates are xi=-1 and +1, far beyond X=+-1/epsilon.
@@ -58,7 +58,7 @@ def main():
         tube.text(0, yy, rf"${side}:\ \xi={xi}\quad(\mathrm{{off\ scale}})$",
                   ha="center", va="center", fontsize=10)
         tube.add_patch(FancyArrowPatch((0, np.sign(yy)*1.55), (0, end), arrowstyle="->",
-                                       mutation_scale=10, lw=1.0, linestyle=":"))
+                                       mutation_scale=10, lw=1.0, linestyle=":", color="#C17B35"))
     tube.set_xticks([-2, 0, 1.7])
     tube.set_yticks([-1, -0.7, 0, 0.7, 1])
     tube.tick_params(labelsize=9, length=3)

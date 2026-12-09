@@ -23,9 +23,9 @@ def main():
     fig = plt.figure(figsize=(7.8, 3.1))
     geometry = fig.add_axes([0.07, 0.23, 0.41, 0.62])
     for y in (0, 1):
-        geometry.plot([0, 5], [y, y], "k-", lw=1.2)
-    geometry.plot(*vertices.T, color="black", lw=1.0)
-    geometry.plot(*points.T, "o", mfc="white", mec="black", ms=4.5)
+        geometry.plot([0, 5], [y, y], color="#29485F", lw=1.2)
+    geometry.plot(*vertices.T, color="#2878A5", lw=1.0)
+    geometry.plot(*points.T, "o", mfc="white", mec="#C17B35", ms=4.5)
     geometry.set(xlim=(0, 5), ylim=(0, 1), aspect="equal",
                   xlabel=r"$x^*$", ylabel=r"$y^*$")
     geometry.set_xticks([0, 1, 2, 3, 4, 5]); geometry.set_yticks([0, 1])
@@ -34,7 +34,7 @@ def main():
     for spine in geometry.spines.values():
         spine.set_visible(False)
     geometry.annotate("", xy=vertices[-1]-[0.10, -0.03], xytext=vertices[-1]-[0.7, -0.13],
-                       arrowprops={"arrowstyle": "->", "lw": 1.1})
+                       arrowprops={"arrowstyle": "->", "lw": 1.1, "color": "#248C85"})
     geometry.text(2.5, 0.1, r"$\Delta s^*=\mathrm{constant}$", ha="center", fontsize=10)
 
     clock = fig.add_axes([0.66, 0.23, 0.29, 0.62])

@@ -19,15 +19,15 @@ def main():
     fig = plt.figure(figsize=(7.3, 6.2))
     fig.text(0.02, 0.97, r"$(a)$", fontsize=13)
     channel = fig.add_axes([0.10, 0.78, 0.85, 0.19])
-    channel.plot([0, 5], [0, 0], "k-", lw=1.4)
-    channel.plot([0, 5], [1, 1], "k-", lw=1.4)
+    channel.plot([0, 5], [0, 0], color="#29485F", lw=1.4)
+    channel.plot([0, 5], [1, 1], color="#29485F", lw=1.4)
     y = np.linspace(0, 1, 201)
     inlet = 30 * y**2 * (1 - y)**2
     # Arrow lengths depict an illustrative profile, not particle trajectories.
-    channel.plot(0.35 * inlet, y, "k:", lw=0.9)
+    channel.plot(0.35 * inlet, y, ":", color="#2878A5", lw=0.9)
     for yy in np.linspace(0.125, 0.875, 7):
         channel.add_patch(FancyArrowPatch((0, yy), (0.35 * 30 * yy**2 * (1-yy)**2, yy),
-                                          arrowstyle="->", mutation_scale=8, lw=0.8))
+                                          arrowstyle="->", mutation_scale=8, lw=0.8, color="#248C85"))
     channel.text(1.1, 0.48, r"$f^*(y^*)=30(y^*)^2(1-y^*)^2$", va="center")
     channel.text(3.6, 0.92, r"$\mathbf{U}^*=\mathbf{0}$", va="top", fontsize=10)
     channel.set(xlim=(0, 5), ylim=(0, 1), aspect="equal",
