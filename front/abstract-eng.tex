@@ -1,24 +1,29 @@
-
-% -------------------------------------------------------
-%  English Abstract
-% -------------------------------------------------------
-
+% English abstract
 \begin{latin}
-
 \begin{center}
 \textbf{Abstract}
 \end{center}
+
+\begingroup
+\small
 \baselineskip=.8\baselineskip
+\setlength{\parskip}{0.35em}
 
-{
-Predicting particle motion in channel flows provides a basis for trajectory design and flow reconstruction. This study used physics-informed machine learning methods to solve these problems. A parametric physics-informed neural network predicted particle trajectories from release conditions. The predicted trajectories were used to design particle release positions, velocities, and times. The objective was to form a prescribed configuration at a common time. Numerical replay evaluated formation accuracy and interparticle separation throughout the motion.
+Predicting particle motion in fluid flow helps explain particle behavior, reconstruct the flow, and guide particles to prescribed positions or along prescribed paths. Conventional design and reconstruction methods often require repeated solutions of the governing equations. This study used physics-informed neural networks and physics-informed deep operator networks to predict particle motion, reconstruct flow, and design particle guidance in channels. The networks were trained using the governing equations and the initial and boundary conditions, without reference solutions from numerical simulations or experiments.
 
-For the forward problems, physics-informed deep operator networks were used to predict flow and particle motion. Two flow operators predicted velocity and pressure fields from the inlet profile or wall geometry. A magnetic operator predicted particle trajectories from the time-varying excitation of two sources. The flow fields were compared with finite-element solutions. Magnetic trajectories were evaluated by independent integration of the equation of motion.
+First, a parametric physics-informed neural network was developed to predict particle trajectories under different initial conditions. The network was used to design the release position, velocity, and time of each particle so that the particles formed a prescribed configuration at a common time. Independent numerical evaluation showed that, for four configurations with 70 to 83 particles, the maximum absolute dimensionless position error was below $2\times10^{-8}$. Interparticle separation remained above the prescribed threshold throughout the motion.
 
-In the inverse flow problem, the inlet velocity profile was reconstructed from time-stamped trajectories or path geometry. In comparative tests, selecting the release locations reduced the profile reconstruction error. Accurate trajectory replay could also coexist with a larger error in the inlet profile. In the inverse magnetic problem, the excitation of two sources was designed from the target path geometry. Independent replay quantified the agreement between the resulting and target paths. The channel wall geometry was also designed to guide a particle to a prescribed outlet height. Following finite-element evaluation and refinement of the designs, the outlet-position error in the final designs was less than one percent of the outlet width.
+Second, a physics-informed deep operator network predicted the velocity and pressure fields for different inlet velocity profiles. Compared with finite-element solutions, the relative velocity-vector error ranged from 0.30 to 2.32 percent in the ten examples presented. The network was also used to reconstruct inlet velocity profiles from trajectories with recorded times and from path geometry alone. Reconstruction accuracy depended on both the number of particles and their release locations, and adding particles did not consistently reduce the error. In tests with noisy synthetic trajectories, releasing eight particles within a narrower region gave the lowest median reconstruction error among the tested configurations. The median and maximum inlet profile errors were 2.10 and 3.84 percent, respectively.
 
-\bigskip\noindent\textbf{Keywords}:
-Physics-informed neural networks, operator learning, particle motion, release design, flow reconstruction, magnetic guidance
-}
+Third, a physics-informed deep operator network predicted the particle trajectory under the time-varying excitation of two magnetic sources. The network was then used to design the source excitations that would guide the particle along a prescribed path. Independent integration of the particle equation of motion showed a maximum transverse deviation of 0.132 micrometers across nine test paths, equivalent to 0.088 percent of the channel diameter.
 
+Fourth, a physics-informed deep operator network predicted flow in channels with different wall geometries. The network was used in fifteen inverse design problems to find wall shapes that guided particles to target positions at the outlet. Finite-element evaluation showed that, for all fifteen final designs, the particle reached the outlet without contacting the wall and the outlet position error was below one percent of the outlet width.
+
+The numerical results show that these physics-informed networks can predict flow fields and particle motion and serve as surrogate models for flow reconstruction and particle guidance design.
+
+\smallskip\noindent\textbf{Keywords}:
+Physics-informed neural networks, operator learning, particle motion in fluids, flow reconstruction, magnetic guidance, inverse design
+
+\par
+\endgroup
 \end{latin}
