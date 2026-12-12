@@ -101,8 +101,11 @@
 
 \pagenumbering{arabic}
 
+% Figure captions in the introduction and literature review use regular 11pt type.
+\captionsetup[figure]{font={normalfont,small},labelfont=normalfont,textfont=normalfont}
 \include{chapters/introduction}
 \include{chapters/literature}
+\captionsetup[figure]{font={small,bf},labelfont=bf,textfont=normalfont}
 \include{chapters/theory}
 \include{chapters/results}
 \include{chapters/conclusions}
