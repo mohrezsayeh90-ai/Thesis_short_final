@@ -59,6 +59,9 @@
 \DeclareRobustCommand{\PanelRevision}[1]{\textcolor{black}{#1}}
 \DeclareRobustCommand{\PanelRevisionInline}[1]{\leavevmode\vbox{\hbox{\beginR\textcolor{black}{#1}\endR}}}
 
+\newfontfamily\PersianDecimalFont[Script=Arabic,Path=styles/fonts/]{NotoNaskhArabic-Regular.ttf}
+\DeclareRobustCommand{\PersianDecimal}[1]{\mbox{\beginL{\PersianDecimalFont #1}\endL}}
+
 \begin{document}
 
 
@@ -81,11 +84,12 @@
 
 \pagestyle{plain}
 % Persian letters for front matter, with the full spelling of the first letter.
-\pagenumbering{harfi}
-\renewcommand{\thepage}{\ifnum\value{page}=1 الف\else\harfi{page}\fi}
+\pagenumbering{abjad}
+\renewcommand{\thepage}{\ifnum\value{page}=1 الف\else\abjad{page}\fi}
 
 \include{front/acknowledge}  % صفحه سپاس
 \include{front/abstract}
+\include{front/symbols}
 
 
 % -------------------- Table of Contents --------------------
