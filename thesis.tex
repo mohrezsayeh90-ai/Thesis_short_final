@@ -80,7 +80,9 @@
 %\include{front/template/declaration}  % صفحه اظهارنامه
 
 \pagestyle{plain}
-\pagenumbering{tartibi}
+% Persian letters for front matter, with the full spelling of the first letter.
+\pagenumbering{harfi}
+\renewcommand{\thepage}{\ifnum\value{page}=1 الف\else\harfi{page}\fi}
 
 \include{front/acknowledge}  % صفحه سپاس
 \include{front/abstract}
