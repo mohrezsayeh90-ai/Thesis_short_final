@@ -1,0 +1,316 @@
+{
+  "iterations": 1200,
+  "checkpoint_interval": 200,
+  "parameters": 940,
+  "training_seconds": {
+    "11": 15.582453286999908,
+    "29": 15.658130518999997,
+    "47": 14.820563493000009
+  },
+  "datasets": {
+    "original_test": {
+      "states": 10400,
+      "releases": 160,
+      "samples_per_trajectory": 65,
+      "valid_at_five_in_both_flows": 14,
+      "reference_events": {
+        "poiseuille": {
+          "events": 128,
+          "valid_at_five": 14
+        },
+        "coupled_2d": {
+          "events": 124,
+          "valid_at_five": 18
+        }
+      },
+      "analytic_dop853_max_abs_state_difference": 1.554312234475219e-14,
+      "coupled_dop853_refinement_max_abs_state_difference": 6.593769974472252e-11,
+      "poiseuille_closed_form_endpoints_ms": 0.03126299998257309,
+      "coupled_dop853_endpoints_ms_single_batched_campaign": 1473.1162770001447
+    },
+    "fresh_test": {
+      "states": 10400,
+      "releases": 160,
+      "samples_per_trajectory": 65,
+      "valid_at_five_in_both_flows": 12,
+      "reference_events": {
+        "poiseuille": {
+          "events": 134,
+          "valid_at_five": 16
+        },
+        "coupled_2d": {
+          "events": 132,
+          "valid_at_five": 17
+        }
+      },
+      "analytic_dop853_max_abs_state_difference": 1.7763568394002505e-14,
+      "coupled_dop853_refinement_max_abs_state_difference": 7.626677067662513e-11,
+      "poiseuille_closed_form_endpoints_ms": 0.031184000135908718,
+      "coupled_dop853_endpoints_ms_single_batched_campaign": 1341.929467
+    }
+  },
+  "methods": {
+    "original_test": {
+      "Taylor control": {
+        "position_rms": {
+          "median": 0.0002948187575354931,
+          "minimum": 0.0002948187575354931,
+          "maximum": 0.0002948187575354931
+        },
+        "terminal_rms": {
+          "median": 0.000472747940235645,
+          "minimum": 0.000472747940235645,
+          "maximum": 0.000472747940235645
+        },
+        "position_max": {
+          "median": 0.0019071421635622106,
+          "minimum": 0.0019071421635622106,
+          "maximum": 0.0019071421635622106
+        },
+        "velocity_rms": {
+          "median": 0.0012082437272458461,
+          "minimum": 0.0012082437272458461,
+          "maximum": 0.0012082437272458461
+        },
+        "broad_position_rms": {
+          "median": 0.0003296059363385391,
+          "minimum": 0.0003296059363385391,
+          "maximum": 0.0003296059363385391
+        },
+        "slow_position_rms": {
+          "median": 5.495989031922352e-06,
+          "minimum": 5.495989031922352e-06,
+          "maximum": 5.495989031922352e-06
+        }
+      },
+      "Field-evaluation control": {
+        "position_rms": {
+          "median": 3.871034608186467e-07,
+          "minimum": 3.871034608186467e-07,
+          "maximum": 3.871034608186467e-07
+        },
+        "terminal_rms": {
+          "median": 6.997412841111161e-07,
+          "minimum": 6.997412841111161e-07,
+          "maximum": 6.997412841111161e-07
+        },
+        "position_max": {
+          "median": 5.573976573319405e-06,
+          "minimum": 5.573976573319405e-06,
+          "maximum": 5.573976573319405e-06
+        },
+        "velocity_rms": {
+          "median": 2.341298762552559e-06,
+          "minimum": 2.341298762552559e-06,
+          "maximum": 2.341298762552559e-06
+        },
+        "broad_position_rms": {
+          "median": 4.327932710111568e-07,
+          "minimum": 4.327932710111568e-07,
+          "maximum": 4.327932710111568e-07
+        },
+        "slow_position_rms": {
+          "median": 2.3205944758222294e-09,
+          "minimum": 2.3205944758222294e-09,
+          "maximum": 2.3205944758222294e-09
+        }
+      },
+      "Original PINN": {
+        "position_rms": {
+          "median": 0.000615609947213086,
+          "minimum": 0.0005565746918899953,
+          "maximum": 0.0008713625433194555
+        },
+        "terminal_rms": {
+          "median": 0.0012173981490001288,
+          "minimum": 0.0012118716342239325,
+          "maximum": 0.0019338242030705244
+        },
+        "position_max": {
+          "median": 0.0047839185723082545,
+          "minimum": 0.004479656712424619,
+          "maximum": 0.007482312546541241
+        },
+        "velocity_rms": {
+          "median": 0.00036213659002695627,
+          "minimum": 0.0003282830755712405,
+          "maximum": 0.0005043587705234739
+        },
+        "broad_position_rms": {
+          "median": 0.0001544790633484853,
+          "minimum": 9.740711757809525e-05,
+          "maximum": 0.0001701313240946922
+        },
+        "slow_position_rms": {
+          "median": 0.0013338288367649126,
+          "minimum": 0.0012291966287143504,
+          "maximum": 0.0019237744892394869
+        }
+      },
+      "Revised PINN": {
+        "position_rms": {
+          "median": 2.6548845429854474e-07,
+          "minimum": 2.632888872480158e-07,
+          "maximum": 2.704694076154037e-07
+        },
+        "terminal_rms": {
+          "median": 4.4943023498336287e-07,
+          "minimum": 4.4268206105702655e-07,
+          "maximum": 4.648521670833548e-07
+        },
+        "position_max": {
+          "median": 2.57241760362263e-06,
+          "minimum": 2.463900788592276e-06,
+          "maximum": 2.65297753743235e-06
+        },
+        "velocity_rms": {
+          "median": 1.3634960861024147e-06,
+          "minimum": 1.3557981578742549e-06,
+          "maximum": 1.3689634075687221e-06
+        },
+        "broad_position_rms": {
+          "median": 2.9675117209767865e-07,
+          "minimum": 2.9428429571775595e-07,
+          "maximum": 3.023057178119908e-07
+        },
+        "slow_position_rms": {
+          "median": 1.386376273272799e-08,
+          "minimum": 1.3250066557114691e-08,
+          "maximum": 1.461212482307327e-08
+        }
+      }
+    },
+    "fresh_test": {
+      "Taylor control": {
+        "position_rms": {
+          "median": 0.0002198784042426692,
+          "minimum": 0.0002198784042426692,
+          "maximum": 0.0002198784042426692
+        },
+        "terminal_rms": {
+          "median": 0.00038681691541369125,
+          "minimum": 0.00038681691541369125,
+          "maximum": 0.00038681691541369125
+        },
+        "position_max": {
+          "median": 0.001609951408797618,
+          "minimum": 0.001609951408797618,
+          "maximum": 0.001609951408797618
+        },
+        "velocity_rms": {
+          "median": 0.0013076690906312866,
+          "minimum": 0.0013076690906312866,
+          "maximum": 0.0013076690906312866
+        },
+        "broad_position_rms": {
+          "median": 0.00024581867496241026,
+          "minimum": 0.00024581867496241026,
+          "maximum": 0.00024581867496241026
+        },
+        "slow_position_rms": {
+          "median": 5.02786439880254e-06,
+          "minimum": 5.02786439880254e-06,
+          "maximum": 5.02786439880254e-06
+        }
+      },
+      "Field-evaluation control": {
+        "position_rms": {
+          "median": 3.053212452220229e-07,
+          "minimum": 3.053212452220229e-07,
+          "maximum": 3.053212452220229e-07
+        },
+        "terminal_rms": {
+          "median": 5.271974656094363e-07,
+          "minimum": 5.271974656094363e-07,
+          "maximum": 5.271974656094363e-07
+        },
+        "position_max": {
+          "median": 3.268874896275983e-06,
+          "minimum": 3.268874896275983e-06,
+          "maximum": 3.268874896275983e-06
+        },
+        "velocity_rms": {
+          "median": 2.252208604601207e-06,
+          "minimum": 2.252208604601207e-06,
+          "maximum": 2.252208604601207e-06
+        },
+        "broad_position_rms": {
+          "median": 3.4135713719872454e-07,
+          "minimum": 3.4135713719872454e-07,
+          "maximum": 3.4135713719872454e-07
+        },
+        "slow_position_rms": {
+          "median": 2.5560621271614265e-09,
+          "minimum": 2.5560621271614265e-09,
+          "maximum": 2.5560621271614265e-09
+        }
+      },
+      "Original PINN": {
+        "position_rms": {
+          "median": 0.0005884217833343865,
+          "minimum": 0.00048781670476652766,
+          "maximum": 0.000904470436840982
+        },
+        "terminal_rms": {
+          "median": 0.0011630920071135304,
+          "minimum": 0.0010701976966903848,
+          "maximum": 0.00200288198886353
+        },
+        "position_max": {
+          "median": 0.00428206283274163,
+          "minimum": 0.00416031334626478,
+          "maximum": 0.007182523824751885
+        },
+        "velocity_rms": {
+          "median": 0.00034710586300335997,
+          "minimum": 0.0002951145082304201,
+          "maximum": 0.0005103818145969412
+        },
+        "broad_position_rms": {
+          "median": 7.459341968480749e-05,
+          "minimum": 6.989202536073248e-05,
+          "maximum": 0.000142791683800133
+        },
+        "slow_position_rms": {
+          "median": 0.0012843843333138994,
+          "minimum": 0.0010817976272899969,
+          "maximum": 0.002016947481357779
+        }
+      },
+      "Revised PINN": {
+        "position_rms": {
+          "median": 2.2829589263043858e-07,
+          "minimum": 2.2434596725550564e-07,
+          "maximum": 2.313389518068652e-07
+        },
+        "terminal_rms": {
+          "median": 4.0352517813115256e-07,
+          "minimum": 4.009821707494205e-07,
+          "maximum": 4.072406257138524e-07
+        },
+        "position_max": {
+          "median": 1.93701029552353e-06,
+          "minimum": 1.9123684972300716e-06,
+          "maximum": 1.9398333786575e-06
+        },
+        "velocity_rms": {
+          "median": 1.7319124684561336e-06,
+          "minimum": 1.7146587810158282e-06,
+          "maximum": 1.7447379663712578e-06
+        },
+        "broad_position_rms": {
+          "median": 2.5514669376369155e-07,
+          "minimum": 2.5073804614158366e-07,
+          "maximum": 2.5854335694667217e-07
+        },
+        "slow_position_rms": {
+          "median": 1.3990411197374901e-08,
+          "minimum": 1.331517883643326e-08,
+          "maximum": 1.4487354157272544e-08
+        }
+      }
+    }
+  },
+  "accepted_formations": 9,
+  "formations": 9
+}
