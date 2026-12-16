@@ -113,7 +113,7 @@ def main():
 
 def plot_history(out,rows):
     fig,axes=plt.subplots(1,3,figsize=(11.4,3.55),layout="constrained")
-    labels={"poiseuille":"Poiseuille · closed-form reference","coupled_2d":"Coupled 2-D · DOP853 reference"}
+    labels={"poiseuille":"Direct PINN · Poiseuille","coupled_2d":"Direct PINN · Coupled 2-D"}
     colors={"poiseuille":"#247299","coupled_2d":"#a65026"}
     for ax,(key,label) in zip(axes,[
         ("validation_residual_mse","Scaled physics residual MSE"),

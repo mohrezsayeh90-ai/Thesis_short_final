@@ -192,7 +192,7 @@ def summarize(rows, keys):
 def plot_history(out, rows):
     fig, axes = plt.subplots(1,3,figsize=(11.4,3.55),layout="constrained")
     colors = {"poiseuille":"#247299","coupled_2d":"#a65026"}
-    labels = {"poiseuille":"Poiseuille · closed-form reference","coupled_2d":"Coupled 2-D · DOP853 reference"}
+    labels = {"poiseuille":"Local PINN · Poiseuille","coupled_2d":"Local PINN · Coupled 2-D"}
     plot_metrics = [("residual_validation_mse","Scaled physics residual MSE"),
                     ("position_rms","Trajectory position RMS"),
                     ("terminal_rms","Terminal position RMS")]
