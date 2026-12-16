@@ -1,0 +1,147 @@
+{
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "iterations": 3000,
+  "checkpoint_interval": 250,
+  "batch_size": 640,
+  "parameters": 9156,
+  "inference_step": 0.075,
+  "threads": 2,
+  "position_rms_targets": [
+    0.0001,
+    2.5e-05
+  ],
+  "python": "3.12.14",
+  "torch": "2.15.0+cpu",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "common_reference": {
+    "states": 10400,
+    "releases": 160,
+    "samples_per_trajectory": 65,
+    "valid_at_five_in_both_flows": 14,
+    "reference_events": {
+      "poiseuille": {
+        "events": 128,
+        "valid_at_five": 14
+      },
+      "coupled_2d": {
+        "events": 124,
+        "valid_at_five": 18
+      }
+    },
+    "analytic_dop853_max_abs_state_difference": 1.554312234475219e-14,
+    "coupled_dop853_refinement_max_abs_state_difference": 6.593769974472252e-11,
+    "poiseuille_closed_form_endpoints_ms": 0.031239999998433632,
+    "coupled_dop853_endpoints_ms_single_batched_campaign": 2809.975882999879
+  },
+  "fields": {
+    "poiseuille": {
+      "train_s": {
+        "median": 41.0339349620001,
+        "minimum": 41.02928524199979,
+        "maximum": 47.30052149400035
+      },
+      "residual_validation_mse": {
+        "median": 0.004169505516849695,
+        "minimum": 0.002005463598334402,
+        "maximum": 0.00436594660804805
+      },
+      "position_rms": {
+        "median": 3.1719964923225325e-05,
+        "minimum": 1.8463259090429442e-05,
+        "maximum": 4.6365912633612265e-05
+      },
+      "terminal_rms": {
+        "median": 5.839002921851393e-05,
+        "minimum": 3.246140916656369e-05,
+        "maximum": 8.223000295926503e-05
+      },
+      "position_max": {
+        "median": 0.0001740238352447941,
+        "minimum": 0.00011632204492759618,
+        "maximum": 0.00022217741089007386
+      },
+      "terminal_max": {
+        "median": 0.0001740238352447941,
+        "minimum": 0.00011632204492759618,
+        "maximum": 0.00022217741089007386
+      },
+      "velocity_rms": {
+        "median": 2.7502371995359174e-05,
+        "minimum": 1.7603572961818392e-05,
+        "maximum": 3.822397151917975e-05
+      },
+      "endpoint_inference_ms": {
+        "median": 58.96190100020249,
+        "minimum": 57.19948099999783,
+        "maximum": 89.2966690000776
+      },
+      "broad_position_rms": {
+        "median": 2.3122142788510264e-05,
+        "minimum": 1.3861553112910211e-05,
+        "maximum": 3.124847372656227e-05
+      },
+      "slow_position_rms": {
+        "median": 5.377961440103672e-05,
+        "minimum": 3.059230397327903e-05,
+        "maximum": 8.272315776601023e-05
+      }
+    },
+    "coupled_2d": {
+      "train_s": {
+        "median": 46.85122017100002,
+        "minimum": 38.454052545000195,
+        "maximum": 49.956669562000116
+      },
+      "residual_validation_mse": {
+        "median": 0.1676069825614415,
+        "minimum": 0.16343816915874373,
+        "maximum": 0.18469704798992562
+      },
+      "position_rms": {
+        "median": 0.000615609947213086,
+        "minimum": 0.0005565746918899953,
+        "maximum": 0.0008713625433194555
+      },
+      "terminal_rms": {
+        "median": 0.0012173981490001288,
+        "minimum": 0.0012118716342239325,
+        "maximum": 0.0019338242030705244
+      },
+      "position_max": {
+        "median": 0.0047839185723082545,
+        "minimum": 0.004479656712424619,
+        "maximum": 0.007482312546541241
+      },
+      "terminal_max": {
+        "median": 0.0047839185723082545,
+        "minimum": 0.004479656712424619,
+        "maximum": 0.007482312546541241
+      },
+      "velocity_rms": {
+        "median": 0.00036213659002695627,
+        "minimum": 0.0003282830755712405,
+        "maximum": 0.0005043587705234739
+      },
+      "endpoint_inference_ms": {
+        "median": 32.58650499992655,
+        "minimum": 31.15866799998912,
+        "maximum": 41.07430999988537
+      },
+      "broad_position_rms": {
+        "median": 0.0001544790633484853,
+        "minimum": 9.740711757809525e-05,
+        "maximum": 0.0001701313240946922
+      },
+      "slow_position_rms": {
+        "median": 0.0013338288367649126,
+        "minimum": 0.0012291966287143504,
+        "maximum": 0.0019237744892394869
+      }
+    }
+  }
+}
